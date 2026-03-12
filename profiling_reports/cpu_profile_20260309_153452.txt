@@ -1,0 +1,581 @@
+         25721 function calls (25087 primitive calls) in 0.374 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     38/1    0.001    0.000    0.319    0.319 <frozen importlib._bootstrap>:1349(_find_and_load)
+     38/1    0.001    0.000    0.319    0.319 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     31/1    0.001    0.000    0.314    0.314 <frozen importlib._bootstrap>:911(_load_unlocked)
+     22/1    0.000    0.000    0.314    0.314 <frozen importlib._bootstrap_external>:989(exec_module)
+     74/2    0.000    0.000    0.299    0.150 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+     23/1    0.000    0.000    0.299    0.299 {built-in method builtins.exec}
+        1    0.000    0.000    0.299    0.299 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/threads_collector.py:1(<module>)
+        1    0.000    0.000    0.192    0.192 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/__init__.py:1(<module>)
+        1    0.000    0.000    0.155    0.155 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:1(<module>)
+       38    0.001    0.000    0.095    0.003 <frozen importlib._bootstrap>:1240(_find_spec)
+      168    0.094    0.001    0.094    0.001 {built-in method posix.stat}
+       32    0.000    0.000    0.093    0.003 <frozen importlib._bootstrap_external>:1520(find_spec)
+       32    0.001    0.000    0.093    0.003 <frozen importlib._bootstrap_external>:1491(_get_spec)
+       22    0.001    0.000    0.089    0.004 <frozen importlib._bootstrap_external>:1062(get_code)
+       99    0.009    0.000    0.086    0.001 <frozen importlib._bootstrap_external>:1593(find_spec)
+      161    0.000    0.000    0.084    0.001 <frozen importlib._bootstrap_external>:140(_path_stat)
+        1    0.000    0.000    0.067    0.067 /usr/lib/python3.12/pathlib.py:1(<module>)
+       33    0.001    0.000    0.063    0.002 /usr/lib/python3.12/re/__init__.py:280(_compile)
+       24    0.000    0.000    0.062    0.003 /usr/lib/python3.12/re/__init__.py:226(compile)
+       25    0.001    0.000    0.060    0.002 /usr/lib/python3.12/re/_compiler.py:740(compile)
+        1    0.000    0.000    0.055    0.055 /usr/lib/python3.12/traceback.py:178(print_exc)
+        1    0.000    0.000    0.055    0.055 /usr/lib/python3.12/traceback.py:111(print_exception)
+        1    0.000    0.000    0.054    0.054 /usr/lib/python3.12/traceback.py:718(__init__)
+  103/101    0.007    0.000    0.049    0.000 {built-in method builtins.__build_class__}
+       22    0.000    0.000    0.046    0.002 <frozen importlib._bootstrap_external>:1183(get_data)
+        1    0.001    0.001    0.036    0.036 /usr/lib/python3.12/urllib/parse.py:1(<module>)
+       25    0.000    0.000    0.034    0.001 /usr/lib/python3.12/re/_parser.py:969(parse)
+    55/25    0.001    0.000    0.033    0.001 /usr/lib/python3.12/re/_parser.py:452(_parse_sub)
+    76/30    0.022    0.000    0.033    0.001 /usr/lib/python3.12/re/_parser.py:512(_parse)
+        1    0.000    0.000    0.032    0.032 /usr/lib/python3.12/json/__init__.py:1(<module>)
+        1    0.000    0.000    0.028    0.028 /usr/lib/python3.12/traceback.py:1067(_compute_suggestion_error)
+       32    0.012    0.000    0.027    0.001 /usr/lib/python3.12/traceback.py:1129(_levenshtein_distance)
+       25    0.000    0.000    0.026    0.001 /usr/lib/python3.12/re/_compiler.py:573(_code)
+        1    0.000    0.000    0.025    0.025 /usr/lib/python3.12/traceback.py:399(_extract_from_extended_frame_gen)
+       12    0.000    0.000    0.025    0.002 /usr/lib/python3.12/traceback.py:318(line)
+        1    0.000    0.000    0.025    0.025 /usr/lib/python3.12/argparse.py:1(<module>)
+        2    0.000    0.000    0.025    0.012 /usr/lib/python3.12/linecache.py:26(getline)
+        2    0.000    0.000    0.025    0.012 /usr/lib/python3.12/linecache.py:36(getlines)
+        2    0.000    0.000    0.025    0.012 /usr/lib/python3.12/linecache.py:80(updatecache)
+       37    0.000    0.000    0.025    0.001 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+        1    0.000    0.000    0.023    0.023 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:1(<module>)
+       22    0.023    0.001    0.023    0.001 {built-in method _io.open_code}
+       22    0.001    0.000    0.022    0.001 <frozen importlib._bootstrap_external>:751(_compile_bytecode)
+       34    0.000    0.000    0.022    0.001 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        1    0.000    0.000    0.021    0.021 /usr/lib/python3.12/pathlib.py:812(PureWindowsPath)
+       22    0.021    0.001    0.021    0.001 {built-in method marshal.loads}
+        1    0.000    0.000    0.021    0.021 <frozen importlib._bootstrap>:1171(exec_module)
+   113/25    0.009    0.000    0.021    0.001 /usr/lib/python3.12/re/_compiler.py:37(_compile)
+        1    0.000    0.000    0.021    0.021 <frozen ntpath>:1(<module>)
+        1    0.000    0.000    0.021    0.021 /usr/lib/python3.12/json/decoder.py:1(<module>)
+       15    0.000    0.000    0.020    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:14(make_regex)
+        3    0.000    0.000    0.019    0.006 {built-in method builtins.__import__}
+        1    0.000    0.000    0.019    0.019 /usr/lib/python3.12/tempfile.py:1(<module>)
+        1    0.000    0.000    0.018    0.018 /usr/lib/python3.12/gettext.py:1(<module>)
+       22    0.000    0.000    0.017    0.001 <frozen importlib._bootstrap_external>:1202(path_stats)
+        1    0.000    0.000    0.016    0.016 /usr/lib/python3.12/ipaddress.py:1(<module>)
+        4    0.000    0.000    0.016    0.004 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+     1419    0.014    0.000    0.014    0.000 {built-in method builtins.min}
+        1    0.001    0.001    0.014    0.014 /usr/lib/python3.12/shutil.py:1(<module>)
+        1    0.000    0.000    0.014    0.014 /usr/lib/python3.12/json/scanner.py:1(<module>)
+       22    0.013    0.001    0.013    0.001 {method 'read' of '_io.BufferedReader' objects}
+       25    0.012    0.000    0.012    0.000 {method '__exit__' of '_io._IOBase' objects}
+        1    0.000    0.000    0.012    0.012 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:383(load_dotenv)
+        6    0.004    0.001    0.011    0.002 /usr/lib/python3.12/collections/__init__.py:355(namedtuple)
+        2    0.008    0.004    0.009    0.004 {method 'readlines' of '_io._IOBase' objects}
+        3    0.008    0.003    0.008    0.003 {built-in method _io.open}
+        2    0.000    0.000    0.008    0.004 /usr/lib/python3.12/tokenize.py:445(open)
+        1    0.000    0.000    0.008    0.008 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:97(set_as_environment_variables)
+        2    0.000    0.000    0.008    0.004 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:75(dict)
+        1    0.000    0.000    0.008    0.008 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:289(resolve_variables)
+        3    0.000    0.000    0.008    0.003 <frozen importlib._bootstrap_external>:1644(_fill_cache)
+        3    0.007    0.002    0.007    0.002 {built-in method posix.listdir}
+        2    0.000    0.000    0.007    0.004 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:91(parse)
+        1    0.000    0.000    0.007    0.007 /usr/lib/python3.12/ipaddress.py:2314(_IPv6Constants)
+       34    0.001    0.000    0.007    0.000 /usr/lib/python3.12/ipaddress.py:2238(__init__)
+      508    0.004    0.000    0.006    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+       36    0.003    0.000    0.006    0.000 /usr/lib/python3.12/re/_compiler.py:243(_optimize_charset)
+        1    0.000    0.000    0.006    0.006 /usr/lib/python3.12/json/encoder.py:1(<module>)
+        6    0.006    0.001    0.006    0.001 {built-in method builtins.eval}
+      123    0.000    0.000    0.006    0.000 <frozen importlib._bootstrap_external>:1469(_path_importer_cache)
+2251/2125    0.006    0.000    0.006    0.000 {built-in method builtins.len}
+     1444    0.006    0.000    0.006    0.000 {method 'append' of 'list' objects}
+        3    0.000    0.000    0.006    0.002 <frozen importlib._bootstrap_external>:1456(_path_hooks)
+       50    0.001    0.000    0.005    0.000 /usr/lib/python3.12/ipaddress.py:1920(__init__)
+   135/47    0.002    0.000    0.005    0.000 /usr/lib/python3.12/re/_parser.py:178(getwidth)
+        1    0.000    0.000    0.005    0.005 /usr/lib/python3.12/bz2.py:1(<module>)
+       31    0.000    0.000    0.005    0.000 <frozen importlib._bootstrap>:806(module_from_spec)
+        1    0.000    0.000    0.005    0.005 /usr/lib/python3.12/ipaddress.py:1569(_IPv4Constants)
+       25    0.001    0.000    0.005    0.000 /usr/lib/python3.12/re/_compiler.py:511(_compile_info)
+        1    0.000    0.000    0.004    0.004 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:332(find_dotenv)
+        4    0.000    0.000    0.004    0.001 {built-in method builtins.next}
+        2    0.000    0.000    0.004    0.002 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:60(_get_stream)
+       21    0.001    0.000    0.004    0.000 /usr/lib/python3.12/ipaddress.py:1502(__init__)
+       34    0.003    0.000    0.004    0.000 /usr/lib/python3.12/ipaddress.py:1651(_ip_int_from_string)
+       38    0.000    0.000    0.004    0.000 <frozen importlib._bootstrap>:416(__enter__)
+        1    0.000    0.000    0.004    0.004 /usr/lib/python3.12/contextlib.py:132(__enter__)
+        3    0.000    0.000    0.004    0.001 <frozen genericpath>:27(isfile)
+       44    0.001    0.000    0.003    0.000 <frozen importlib._bootstrap_external>:482(cache_from_source)
+       31    0.001    0.000    0.003    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+        1    0.000    0.000    0.003    0.003 /usr/lib/python3.12/random.py:1(<module>)
+      565    0.001    0.000    0.003    0.000 /usr/lib/python3.12/traceback.py:1059(_substitution_cost)
+        2    0.000    0.000    0.003    0.002 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:468(_is_file_or_fifo)
+        1    0.000    0.000    0.003    0.003 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:1(<module>)
+        3    0.000    0.000    0.003    0.001 <frozen importlib._bootstrap_external>:1685(path_hook_for_FileFinder)
+       31    0.000    0.000    0.003    0.000 /usr/lib/python3.12/ipaddress.py:1286(__init__)
+        2    0.000    0.000    0.003    0.001 /usr/lib/python3.12/typing.py:2780(__new__)
+       40    0.001    0.000    0.003    0.000 <frozen importlib._bootstrap>:304(acquire)
+        3    0.000    0.000    0.003    0.001 <frozen zipimport>:64(__init__)
+        2    0.000    0.000    0.003    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:32(with_warn_for_invalid_lines)
+        2    0.000    0.000    0.003    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:179(parse_stream)
+        2    0.000    0.000    0.003    0.001 /usr/lib/python3.12/typing.py:2761(_make_nmtuple)
+    70/68    0.000    0.000    0.003    0.000 /usr/lib/python3.12/typing.py:392(inner)
+       22    0.000    0.000    0.003    0.000 /usr/lib/python3.12/re/_parser.py:98(closegroup)
+        3    0.000    0.000    0.003    0.001 <frozen importlib._bootstrap_external>:164(_path_isdir)
+       22    0.001    0.000    0.002    0.000 /usr/lib/python3.12/ipaddress.py:1187(_ip_int_from_string)
+        2    0.000    0.000    0.002    0.001 <frozen genericpath>:16(exists)
+      576    0.002    0.000    0.002    0.000 {method 'join' of 'str' objects}
+       47    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap>:632(cached)
+       25    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:611(_get_cached)
+        1    0.000    0.000    0.002    0.002 /usr/lib/python3.12/lzma.py:1(<module>)
+       88    0.000    0.000    0.002    0.000 {built-in method from_bytes}
+     1094    0.002    0.000    0.002    0.000 {method 'lower' of 'str' objects}
+        2    0.000    0.000    0.002    0.001 /usr/lib/python3.12/tokenize.py:352(detect_encoding)
+      920    0.001    0.000    0.002    0.000 /usr/lib/python3.12/re/_parser.py:261(get)
+        1    0.000    0.000    0.002    0.002 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:70(__init__)
+        1    0.002    0.002    0.002    0.002 {method 'read' of '_io.TextIOWrapper' objects}
+       88    0.001    0.000    0.002    0.000 /usr/lib/python3.12/ipaddress.py:1213(_parse_octet)
+        2    0.000    0.000    0.002    0.001 /usr/lib/python3.12/tokenize.py:376(read_or_stop)
+        2    0.002    0.001    0.002    0.001 {method 'readline' of '_io.BufferedReader' objects}
+       40    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:162(__enter__)
+       20    0.000    0.000    0.001    0.000 /usr/lib/python3.12/enum.py:1551(__or__)
+       18    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:1242(__init__)
+     1062    0.001    0.000    0.001    0.000 {method 'rstrip' of 'str' objects}
+       70    0.000    0.000    0.001    0.000 /usr/lib/python3.12/enum.py:726(__call__)
+       11    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:1449(__getitem__)
+     1117    0.001    0.000    0.001    0.000 /usr/lib/python3.12/re/_parser.py:240(__next)
+       15    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:1458(copy_with)
+       70    0.000    0.000    0.001    0.000 /usr/lib/python3.12/enum.py:1129(__new__)
+        1    0.000    0.000    0.001    0.001 /usr/lib/python3.12/traceback.py:1045(print)
+        1    0.000    0.000    0.001    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:142(parse_binding)
+       40    0.001    0.000    0.001    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+      140    0.001    0.000    0.001    0.000 {method 'find' of 'bytearray' objects}
+       40    0.001    0.000    0.001    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        4    0.001    0.000    0.001    0.000 /usr/lib/python3.12/enum.py:1414(_missing_)
+        5    0.000    0.000    0.001    0.000 /usr/lib/python3.12/traceback.py:944(format)
+      542    0.001    0.000    0.001    0.000 /usr/lib/python3.12/re/_parser.py:168(__getitem__)
+       38    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:420(__exit__)
+        1    0.000    0.000    0.001    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:42(DotEnv)
+       40    0.001    0.000    0.001    0.000 <frozen importlib._bootstrap>:372(release)
+       55    0.000    0.000    0.001    0.000 /usr/lib/python3.12/ipaddress.py:533(_split_addr_prefix)
+       25    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1588(_get_spec)
+     1919    0.001    0.000    0.001    0.000 {built-in method builtins.isinstance}
+        1    0.000    0.000    0.001    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:128(parse_value)
+        1    0.000    0.000    0.001    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:123(parse_unquoted_value)
+        3    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1287(create_module)
+       44    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+        1    0.000    0.000    0.001    0.001 /usr/lib/python3.12/re/__init__.py:179(sub)
+        3    0.001    0.000    0.001    0.000 {built-in method _imp.create_dynamic}
+        1    0.000    0.000    0.001    0.001 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:314(_walk_to_root)
+        1    0.000    0.000    0.001    0.001 /usr/lib/python3.12/contextlib.py:141(__exit__)
+       36    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:175(_type_check)
+       50    0.000    0.000    0.001    0.000 /usr/lib/python3.12/enum.py:1562(__and__)
+       25    0.001    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:802(spec_from_file_location)
+        9    0.000    0.000    0.001    0.000 <frozen abc>:105(__new__)
+      5/3    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:508(__getitem__)
+      110    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:1188(__setattr__)
+      116    0.001    0.000    0.001    0.000 {method 'split' of 'str' objects}
+       55    0.001    0.000    0.001    0.000 {built-in method __new__ of type object at 0xa43b40}
+        3    0.000    0.000    0.001    0.000 /usr/lib/python3.12/typing.py:687(Union)
+      218    0.001    0.000    0.001    0.000 {method 'rpartition' of 'str' objects}
+       55    0.000    0.000    0.001    0.000 /usr/lib/python3.12/ipaddress.py:156(_split_optional_netmask)
+        1    0.000    0.000    0.001    0.001 /usr/lib/python3.12/traceback.py:525(format)
+       34    0.000    0.000    0.001    0.000 /usr/lib/python3.12/ipaddress.py:1631(_make_netmask)
+        2    0.000    0.000    0.001    0.000 /usr/lib/python3.12/traceback.py:460(format_frame_summary)
+        9    0.000    0.000    0.001    0.000 <frozen codecs>:319(decode)
+       22    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:666(_classify_pyc)
+    28/17    0.000    0.000    0.001    0.000 /usr/lib/python3.12/re/_compiler.py:436(_get_literal_prefix)
+       36    0.000    0.000    0.001    0.000 /usr/lib/python3.12/re/_compiler.py:216(_compile_charset)
+        9    0.000    0.000    0.001    0.000 /usr/lib/python3.12/functools.py:518(decorating_function)
+       77    0.000    0.000    0.001    0.000 {built-in method builtins.max}
+      313    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+      103    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+       18    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:262(_collect_parameters)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1548(__getitem__)
+      122    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1134(_is_dunder)
+      132    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:176(append)
+       45    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:312(_class_escape)
+       18    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1147(__init__)
+        9    0.000    0.000    0.000    0.000 {built-in method _codecs.utf_8_decode}
+      251    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:35(update_wrapper)
+        7    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:386(_mk_bitmap)
+       21    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1161(_make_netmask)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1280(IPv4Address)
+        7    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:665(emit)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tempfile.py:824(SpooledTemporaryFile)
+      189    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1567(__init__)
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:699(_validate_timestamp_pyc)
+       46    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1755(_parse_hextet)
+       30    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:372(_escape)
+       14    0.000    0.000    0.000    0.000 {method 'update' of 'dict' objects}
+      210    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:1544(_get_value)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:740(Optional)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1295(exec_module)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:997(exec_module)
+       31    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:449(_uniq)
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+       66    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+      530    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+       82    0.000    0.000    0.000    0.000 {built-in method builtins.ord}
+        3    0.000    0.000    0.000    0.000 {built-in method _imp.exec_dynamic}
+        5    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:291(PurePath)
+        8    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:97(read_regex)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:18(Atom)
+      326    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:256(match)
+       88    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+       36    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/bisect.py:1(<module>)
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:1404(_iter_member_by_def_)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:474(_prefix_from_prefix_string)
+        3    0.000    0.000    0.000    0.000 {built-in method builtins.compile}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:671(_BaseNetwork)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:826(Path)
+       33    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:463(_lock_unlock_module)
+        9    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:723(<genexpr>)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/textwrap.py:470(indent)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:383(_IPAddressBase)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1139(_BaseV4)
+       52    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+       24    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1454(<genexpr>)
+       22    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:86(opengroup)
+      117    0.000    0.000    0.000    0.000 {method 'isascii' of 'str' objects}
+       35    0.000    0.000    0.000    0.000 <frozen os>:680(__getitem__)
+      113    0.000    0.000    0.000    0.000 {method 'isdigit' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.sorted}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:996(_StoreConstAction)
+      119    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1914(IPv6Address)
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_abspath)
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.12/textwrap.py:482(prefixed_lines)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:989(create_module)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1178(__getattr__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:589(_extract_caret_anchors_from_line_segment)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1611(_BaseV6)
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+        9    0.000    0.000    0.000    0.000 {built-in method _abc._abc_init}
+       34    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1885(_split_scope_id)
+       64    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:274(getuntil)
+       36    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:166(_type_convert)
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:1394(_iter_member_by_value_)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/_compression.py:1(<module>)
+        5    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        5    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:467(_get_charset_prefix)
+       80    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+       47    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+       25    0.000    0.000    0.000    0.000 {built-in method _sre.compile}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ast.py:34(parse)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/fnmatch.py:74(translate)
+       34    0.000    0.000    0.000    0.000 {built-in method fromkeys}
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:643(_check_name_wrapper)
+       36    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+       36    0.000    0.000    0.000    0.000 {method 'setdefault' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:69(Reader)
+      223    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:164(__len__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:885(__init__)
+       28    0.000    0.000    0.000    0.000 {built-in method sys.intern}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:662(spec_from_loader)
+       11    0.000    0.000    0.000    0.000 {method 'insert' of 'list' objects}
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1557(<genexpr>)
+        8    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:60(advance)
+      151    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:293(tell)
+       66    0.000    0.000    0.000    0.000 <frozen os>:766(decode)
+       80    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+       36    0.000    0.000    0.000    0.000 {method 'isidentifier' of 'str' objects}
+       46    0.000    0.000    0.000    0.000 {method 'issuperset' of 'frozenset' objects}
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:479(lru_cache)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/random.py:110(Random)
+       25    0.000    0.000    0.000    0.000 {method 'add' of 'set' objects}
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:351(_walk_tb_with_full_positions)
+       48    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/__init__.py:209(findall)
+       35    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:398(_simple)
+       37    0.000    0.000    0.000    0.000 <frozen os>:762(encode)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:365(_get_code_position)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:869(format_exception_only)
+      103    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+      9/2    0.000    0.000    0.000    0.000 <frozen abc>:121(__subclasscheck__)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:231(__init__)
+       34    0.000    0.000    0.000    0.000 <frozen _collections_abc>:868(__iter__)
+      121    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:113(__init__)
+       27    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        2    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:307(<genexpr>)
+       39    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+      9/2    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1754(ArgumentParser)
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:431(_ip_int_from_prefix)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:188(total_ordering)
+       89    0.000    0.000    0.000    0.000 {built-in method builtins.setattr}
+       72    0.000    0.000    0.000    0.000 {method 'decode' of 'bytes' objects}
+       34    0.000    0.000    0.000    0.000 <frozen os>:703(__iter__)
+       23    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:166(HelpFormatter)
+        2    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:70(parse_variables)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:2149(getLogger)
+      103    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+      181    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:2147(IPv6Interface)
+       12    0.000    0.000    0.000    0.000 {method 'match' of 're.Pattern' objects}
+        1    0.000    0.000    0.000    0.000 <frozen abc>:117(__instancecheck__)
+       38    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:1377(getLogger)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:77(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/random.py:126(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method _abc._abc_instancecheck}
+        2    0.000    0.000    0.000    0.000 <frozen posixpath>:71(join)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1487(IPv4Network)
+       16    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1573(__hash__)
+       34    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+       40    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+       28    0.000    0.000    0.000    0.000 {method '__contains__' of 'frozenset' objects}
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:345(_remove_dups_flatten)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/random.py:135(seed)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1420(IPv4Interface)
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:117(_iter_bits_lsb)
+       94    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:83(groups)
+      181    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.dir}
+       37    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:172(__setitem__)
+       50    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:570(isstring)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1374(_ActionsContainer)
+       72    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1565(__eq__)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:304(checkgroupname)
+        2    0.000    0.000    0.000    0.000 <frozen _collections_abc>:811(__contains__)
+       41    0.000    0.000    0.000    0.000 {method 'encode' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:272(contextmanager)
+        1    0.000    0.000    0.000    0.000 <frozen abc>:110(register)
+       33    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:651(cache)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/linecache.py:147(lazycache)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1188(_SubParsersAction)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:22(_load_dotenv_disabled)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:152(_NetlocResultMixinBase)
+        1    0.000    0.000    0.000    0.000 {built-in method _abc._abc_register}
+        7    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:407(_generate_overlap_table)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:112(parse_key)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:265(getwhile)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tokenize.py:382(find_cookie)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:563(_BaseAddress)
+        2    0.000    0.000    0.000    0.000 <frozen posixpath>:413(abspath)
+    35/31    0.000    0.000    0.000    0.000 {built-in method builtins.hash}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tempfile.py:999(TemporaryDirectory)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_parser.py:953(fix_flags)
+      110    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:574(__int__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/bz2.py:26(BZ2File)
+    13/11    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1258(__hash__)
+       99    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:573(_byte_offset_to_character_offset)
+       28    0.000    0.000    0.000    0.000 /usr/lib/python3.12/collections/__init__.py:429(<genexpr>)
+       78    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/lzma.py:38(LZMAFile)
+       14    0.000    0.000    0.000    0.000 {method 'strip' of 'str' objects}
+        7    0.000    0.000    0.000    0.000 {method 'translate' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/__init__.py:255(escape)
+        4    0.000    0.000    0.000    0.000 {built-in method sys._getframemodulename}
+       20    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:202(__get__)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:29(Literal)
+       65    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1252(__eq__)
+       40    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+       39    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:31(_combine_flags)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/json/decoder.py:284(__init__)
+       24    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1573(<genexpr>)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:317(_deduplicate)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1684(_ArgumentGroup)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:415(_check_int_address)
+        1    0.000    0.000    0.000    0.000 <frozen os>:688(__setitem__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:361(_fix_result_transcoding)
+        1    0.000    0.000    0.000    0.000 <frozen posixpath>:179(dirname)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:48(Variable)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:1428(_fixupParents)
+        1    0.000    0.000    0.000    0.000 {function Random.seed at 0x7593181f7b00}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1103(_resolve_filename)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/_compression.py:33(DecompressReader)
+        8    0.000    0.000    0.000    0.000 {method 'groups' of 're.Match' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method math.exp}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/gettext.py:266(NullTranslations)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:856(_load_lines)
+       22    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:299(helper)
+        2    0.000    0.000    0.000    0.000 <frozen posixpath>:405(normpath)
+       38    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        1    0.000    0.000    0.000    0.000 <frozen os>:1087(__subclasshook__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:501(_requires_builtin_wrapper)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/json/decoder.py:254(JSONDecoder)
+        8    0.000    0.000    0.000    0.000 {method 'findall' of 're.Pattern' objects}
+        1    0.000    0.000    0.000    0.000 {method 'translate' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:904(BooleanOptionalAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1726(_MutuallyExclusiveGroup)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:841(__getattr__)
+        5    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+        2    0.000    0.000    0.000    0.000 <frozen posixpath>:60(isabs)
+        3    0.000    0.000    0.000    0.000 <frozen codecs>:309(__init__)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:944(__hash__)
+        2    0.000    0.000    0.000    0.000 {built-in method maketrans}
+        2    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:52(start)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:2222(IPv6Network)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/gettext.py:324(GNUTranslations)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:1497(__init__)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:40(Binding)
+       11    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:295(_check_generic)
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:47(Position)
+       47    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:1246(<genexpr>)
+       38    0.000    0.000    0.000    0.000 /usr/lib/python3.12/re/_compiler.py:428(_get_iscased)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/json/encoder.py:74(JSONEncoder)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:81(get_marked)
+        4    0.000    0.000    0.000    0.000 {method 'splitlines' of 'str' objects}
+        5    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+        8    0.000    0.000    0.000    0.000 {method 'end' of 're.Match' objects}
+        2    0.000    0.000    0.000    0.000 {method 'startswith' of 'bytes' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:104(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:150(_Selector)
+        8    0.000    0.000    0.000    0.000 {method 'start' of 're.Match' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/linecache.py:52(checkcache)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1158(create_module)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:234(_acquireLock)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:965(__init__)
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:104(_check_methods)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:353(_is_debugger)
+        1    0.000    0.000    0.000    0.000 {method 'sub' of 're.Pattern' objects}
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1153(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tempfile.py:571(_TemporaryFileCloser)
+        5    0.000    0.000    0.000    0.000 <frozen posixpath>:41(_get_sep)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tempfile.py:271(_RandomNameSequence)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/tempfile.py:614(_TemporaryFileWrapper)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:312(_original_line)
+        3    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:75(has_next)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:343(_is_interactive)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:850(_Quoter)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:190(_NetlocResultMixinStr)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:806(Action)
+        1    0.000    0.000    0.000    0.000 {built-in method posix.putenv}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/random.py:222(__init_subclass__)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:638(_display_width)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:262(_PathParents)
+        2    0.000    0.000    0.000    0.000 {method 'seek' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:243(_releaseLock)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/random.py:876(SystemRandom)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:220(_NetlocResultMixinBytes)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:65(wraps)
+       20    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:1292(value)
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:819(keys)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/threads_collector.py:455(resolve_cookies)
+       31    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1299(FileType)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:78(set_mark)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/_compression.py:9(BaseStream)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/json/decoder.py:20(JSONDecodeError)
+        9    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:935(__eq__)
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1178(get_filename)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:118(_AttributeHolder)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1354(Namespace)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:170(_safe_string)
+       32    0.000    0.000    0.000    0.000 {built-in method builtins.chr}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1160(_VersionAction)
+        2    0.000    0.000    0.000    0.000 {built-in method posix._path_normpath}
+        1    0.000    0.000    0.000    0.000 {method 'finditer' of 're.Pattern' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1141(_HelpAction)
+        2    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:96(_parse_value_tb)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:961(_StoreAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1053(_AppendAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:222(_RecursiveWildcardSelector)
+        9    0.000    0.000    0.000    0.000 /usr/lib/python3.12/enum.py:1411(<lambda>)
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:986(create_module)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1118(_CountAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:162(_format_final_exc_line)
+        1    0.000    0.000    0.000    0.000 {built-in method posix.register_at_fork}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:179(_ParentSelector)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:240(_DoubleRecursiveWildcardSelector)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1091(_AppendConstAction)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/functools.py:970(__set_name__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:777(ArgumentError)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:190(_WildcardSelector)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:323(DefragResult)
+        3    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:87(peek)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:216(_Section)
+        2    0.000    0.000    0.000    0.000 {built-in method math.log}
+        1    0.000    0.000    0.000    0.000 <string>:1(<lambda>)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/main.py:43(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:1427(WindowsPath)
+        3    0.000    0.000    0.000    0.000 {built-in method _stat.S_ISREG}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:743(MetavarTypeHelpFormatter)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:1415(PosixPath)
+        2    0.000    0.000    0.000    0.000 {method 'co_positions' of 'code' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:136(_ResultMixinStr)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1019(_StoreTrueAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1190(_ChoicesPseudoAction)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:2846(_namedtuple_mro_entries)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:265(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:657(__init__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:487(__repr__)
+        8    0.000    0.000    0.000    0.000 <frozen _collections_abc>:341(__subclasshook__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:1131(_BaseConstants)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:331(SplitResult)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:35(Original)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1036(_StoreFalseAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:342(DefragResultBytes)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:24(NetmaskValueError)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:144(_ResultMixinBytes)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:350(SplitResultBytes)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:662(indent)
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.get_frozen_object}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:336(ParseResult)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:173(_TerminatingSelector)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:714(ArgumentDefaultsHelpFormatter)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/profile_scraper.py:118(TestArgs)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:692(RawDescriptionHelpFormatter)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:1288(_ExtendAction)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/json/encoder.py:105(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/parse.py:355(ParseResultBytes)
+        1    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:1317(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:703(RawTextHelpFormatter)
+        2    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:48(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'items' of 'collections.OrderedDict' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:440(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method sys._getframe}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:208(_checkLevel)
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:845(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/ipaddress.py:20(AddressValueError)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.12/typing.py:2786(<genexpr>)
+        1    0.000    0.000    0.000    0.000 <string>:1(<module>)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/pathlib.py:802(PurePosixPath)
+        1    0.000    0.000    0.000    0.000 {method 'release' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 <frozen abc>:7(abstractmethod)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:811(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1014(is_package)
+        7    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:676(<lambda>)
+        3    0.000    0.000    0.000    0.000 <frozen codecs>:260(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1276(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.id}
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.callable}
+        1    0.000    0.000    0.000    0.000 {built-in method math.sqrt}
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:30(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:77(ExecError)
+        1    0.000    0.000    0.000    0.000 {built-in method sys.gettrace}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:73(SpecialFileError)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:70(SameFileError)
+        1    0.000    0.000    0.000    0.000 {built-in method sys.exception}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:67(Error)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:87(_GiveupOnFastCopy)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:56(set)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/urllib/__init__.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:80(ReadError)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/argparse.py:797(ArgumentTypeError)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:443(__enter__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/shutil.py:83(RegistryError)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/parser.py:65(Error)
+        1    0.000    0.000    0.000    0.000 /mnt/c/Users/ptwclin.NB338/Projects/threads-scraper/venv/lib/python3.12/site-packages/dotenv/variables.py:44(resolve)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.12/traceback.py:673(<lambda>)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.12/contextlib.py:446(__exit__)
+
+

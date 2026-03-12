@@ -1,0 +1,954 @@
+2026-03-09 16:33:56 [INFO] Threads 收集器啟動
+2026-03-09 16:33:56 [INFO] Python PID: 97111
+2026-03-09 16:33:56 [INFO] ============================================================
+2026-03-09 16:33:56 [INFO] 開始執行收集任務：AI
+2026-03-09 16:33:56 [INFO] 參數：limit=50, replies=10, output=output
+2026-03-09 16:33:56 [INFO] ============================================================
+2026-03-09 16:33:57 [INFO] ============================================================
+2026-03-09 16:33:57 [INFO] 系統資源狀態
+2026-03-09 16:33:57 [INFO]   記憶體使用: 43.1% (3400MB / 7886MB)
+2026-03-09 16:33:57 [INFO]   可用記憶體: 4485MB
+2026-03-09 16:33:57 [INFO]   CPU 使用率: 3.6%
+2026-03-09 16:33:57 [INFO] ============================================================
+2026-03-09 16:33:57 [INFO] 多關鍵字模式（AI）：AI, 人工智慧, ChatGPT, Gemini, 機器學習, 大語言模型, LLM, 生成式AI, Claude, Copilot
+2026-03-09 16:33:57 [INFO] 處理關鍵字：AI
+2026-03-09 16:33:57 [INFO] 開始收集關鍵字「AI」的貼文（limit=30, max_replies=10）
+2026-03-09 16:34:08 [INFO] 啟動 Chromium 瀏覽器（headless 模式）
+2026-03-09 16:34:08 [INFO] 瀏覽器啟動成功
+2026-03-09 16:34:08 [INFO] 開啟搜尋頁面: https://www.threads.com/search?q=AI&serp_type=default
+2026-03-09 16:34:16 [INFO] 搜尋頁面載入成功
+2026-03-09 16:34:17 [INFO] 共取得 19 筆貼文
+2026-03-09 16:34:17 [INFO] 開始抓取留言（每篇最多 10 則）
+多關鍵字模式（AI）：AI, 人工智慧, ChatGPT, Gemini, 機器學習, 大語言模型, LLM, 生成式AI, Claude, Copilot
+啟動瀏覽器...
+
+── 搜尋「AI」──
+  開啟搜尋頁面...
+  滾動 1：+10 筆（累計 10）
+  共取得 19 筆
+
+  開始抓取留言（每篇最多 10 則）...
+  [1/19] 抓取 @zo.haib2860 的留言... 2026-03-09 16:34:22 [INFO] [1/19] @zo.haib2860: 成功收集 0 則留言
+0 則
+  等待 5.3 秒...
+  [2/19] 抓取 @akidu 的留言... 2026-03-09 16:34:32 [INFO] [2/19] @akidu: 成功收集 10 則留言
+10 則
+  等待 3.1 秒...
+  [3/19] 抓取 @__youxxisme 的留言... 2026-03-09 16:34:39 [INFO] [3/19] @__youxxisme: 成功收集 3 則留言
+3 則
+  等待 4.7 秒...
+  [4/19] 抓取 @richard_song 的留言... 2026-03-09 16:34:47 [INFO] [4/19] @richard_song: 成功收集 2 則留言
+2 則
+  等待 5.5 秒...
+  [5/19] 抓取 @amazing_elham.alurkar 的留言... 2026-03-09 16:34:57 [INFO] [5/19] @amazing_elham.alurkar: 成功收集 1 則留言
+1 則
+  等待 4.8 秒...
+  [6/19] 抓取 @aeplatform_ai 的留言... 2026-03-09 16:35:05 [INFO] [6/19] @aeplatform_ai: 成功收集 3 則留言
+3 則
+  等待 4.5 秒...
+  [7/19] 抓取 @satty9753 的留言... 2026-03-09 16:35:13 [INFO] [7/19] @satty9753: 成功收集 10 則留言
+10 則
+  等待 4.9 秒...
+  [8/19] 抓取 @katerina_ioannides 的留言... 2026-03-09 16:35:21 [INFO] [8/19] @katerina_ioannides: 成功收集 0 則留言
+0 則
+  等待 3.1 秒...
+  [9/19] 抓取 @doraemon_dreamway 的留言... 2026-03-09 16:35:29 [INFO] [9/19] @doraemon_dreamway: 成功收集 10 則留言
+10 則
+  等待 3.8 秒...
+  [10/19] 抓取 @liiiw_llll 的留言... 2026-03-09 16:35:37 [INFO] [10/19] @liiiw_llll: 成功收集 8 則留言
+8 則
+  等待 5.5 秒...
+  [11/19] 抓取 @compass.ai.design 的留言... 2026-03-09 16:35:46 [INFO] [11/19] @compass.ai.design: 成功收集 3 則留言
+3 則
+  等待 4.8 秒...
+  [12/19] 抓取 @diglance_1 的留言... 2026-03-09 16:35:54 [INFO] [12/19] @diglance_1: 成功收集 1 則留言
+1 則
+  等待 3.0 秒...
+  [13/19] 抓取 @shininganusha 的留言... 2026-03-09 16:36:02 [INFO] [13/19] @shininganusha: 成功收集 1 則留言
+1 則
+  等待 5.0 秒...
+  [14/19] 抓取 @gridflowdigitals 的留言... 2026-03-09 16:36:10 [INFO] [14/19] @gridflowdigitals: 成功收集 3 則留言
+3 則
+  等待 3.7 秒...
+  [15/19] 抓取 @s0808ss 的留言... 2026-03-09 16:36:19 [INFO] [15/19] @s0808ss: 成功收集 0 則留言
+0 則
+  等待 3.9 秒...
+  [16/19] 抓取 @_izabella_rose 的留言... 2026-03-09 16:36:28 [INFO] [16/19] @_izabella_rose: 成功收集 3 則留言
+3 則
+  等待 4.2 秒...
+  [17/19] 抓取 @damo_the_fae 的留言... 2026-03-09 16:36:36 [INFO] [17/19] @damo_the_fae: 成功收集 3 則留言
+3 則
+  等待 5.4 秒...
+  [18/19] 抓取 @devilzville 的留言... 2026-03-09 16:36:47 [INFO] [18/19] @devilzville: 成功收集 2 則留言
+2 則
+  等待 3.7 秒...
+  [19/19] 抓取 @digitalriselegacy2.0 的留言... 2026-03-09 16:36:55 [INFO] [19/19] @digitalriselegacy2.0: 成功收集 4 則留言
+2026-03-09 16:36:55 [INFO] 留言收集完成：成功 19 篇，失敗 0 篇
+2026-03-09 16:36:55 [INFO] 關閉瀏覽器
+2026-03-09 16:36:55 [INFO] 收集完成，總共 19 筆貼文
+2026-03-09 16:36:55 [INFO] 處理關鍵字：人工智慧
+2026-03-09 16:36:55 [INFO] 開始收集關鍵字「人工智慧」的貼文（limit=30, max_replies=10）
+2026-03-09 16:37:10 [INFO] 啟動 Chromium 瀏覽器（headless 模式）
+2026-03-09 16:37:10 [INFO] 瀏覽器啟動成功
+2026-03-09 16:37:10 [INFO] 開啟搜尋頁面: https://www.threads.com/search?q=人工智慧&serp_type=default
+2026-03-09 16:37:17 [INFO] 搜尋頁面載入成功
+2026-03-09 16:37:18 [INFO] 共取得 12 筆貼文
+2026-03-09 16:37:18 [INFO] 開始抓取留言（每篇最多 10 則）
+4 則
+  新增 19 筆（總計 19）
+
+── 搜尋「人工智慧」──
+  開啟搜尋頁面...
+  滾動 1：+7 筆（累計 7）
+  共取得 12 筆
+
+  開始抓取留言（每篇最多 10 則）...
+  [1/12] 抓取 @cier__tw 的留言... 2026-03-09 16:37:22 [INFO] [1/12] @cier__tw: 成功收集 0 則留言
+0 則
+  等待 4.1 秒...
+  [2/12] 抓取 @zoe_zhang156 的留言... 2026-03-09 16:37:29 [INFO] [2/12] @zoe_zhang156: 成功收集 0 則留言
+0 則
+  等待 5.5 秒...
+  [3/12] 抓取 @ted_dashygo 的留言... 2026-03-09 16:37:38 [INFO] [3/12] @ted_dashygo: 成功收集 0 則留言
+0 則
+  等待 4.4 秒...
+  [4/12] 抓取 @guojiahao374 的留言... 2026-03-09 16:37:49 [INFO] [4/12] @guojiahao374: 成功收集 10 則留言
+10 則
+  等待 5.7 秒...
+  [5/12] 抓取 @ainnoforge 的留言... 2026-03-09 16:37:58 [INFO] [5/12] @ainnoforge: 成功收集 3 則留言
+3 則
+  等待 3.5 秒...
+  [6/12] 抓取 @frankfort_decarlo 的留言... 2026-03-09 16:38:05 [INFO] [6/12] @frankfort_decarlo: 成功收集 0 則留言
+0 則
+  等待 3.9 秒...
+  [7/12] 抓取 @lovebingnuo 的留言... 2026-03-09 16:38:14 [INFO] [7/12] @lovebingnuo: 成功收集 2 則留言
+2 則
+  等待 3.9 秒...
+  [8/12] 抓取 @ruru5_09 的留言... 2026-03-09 16:38:22 [INFO] [8/12] @ruru5_09: 成功收集 3 則留言
+3 則
+  等待 4.1 秒...
+  [9/12] 抓取 @time337397 的留言... 2026-03-09 16:38:29 [INFO] [9/12] @time337397: 成功收集 2 則留言
+2 則
+  等待 5.7 秒...
+  [10/12] 抓取 @studyying0430 的留言... 2026-03-09 16:38:44 [INFO] [10/12] @studyying0430: 成功收集 0 則留言
+0 則
+  等待 5.0 秒...
+  [11/12] 抓取 @xingweian999 的留言... 2026-03-09 16:38:55 [INFO] [11/12] @xingweian999: 成功收集 10 則留言
+10 則
+  等待 4.6 秒...
+  [12/12] 抓取 @dimmsalt 的留言... 2026-03-09 16:39:04 [INFO] [12/12] @dimmsalt: 成功收集 10 則留言
+2026-03-09 16:39:04 [INFO] 留言收集完成：成功 12 篇，失敗 0 篇
+2026-03-09 16:39:04 [INFO] 關閉瀏覽器
+2026-03-09 16:39:04 [INFO] 收集完成，總共 12 筆貼文
+2026-03-09 16:39:04 [INFO] 處理關鍵字：ChatGPT
+2026-03-09 16:39:04 [INFO] 開始收集關鍵字「ChatGPT」的貼文（limit=30, max_replies=10）
+2026-03-09 16:39:14 [INFO] 啟動 Chromium 瀏覽器（headless 模式）
+2026-03-09 16:39:14 [INFO] 瀏覽器啟動成功
+2026-03-09 16:39:14 [INFO] 開啟搜尋頁面: https://www.threads.com/search?q=ChatGPT&serp_type=default
+2026-03-09 16:39:23 [INFO] 搜尋頁面載入成功
+2026-03-09 16:39:24 [INFO] 共取得 18 筆貼文
+2026-03-09 16:39:24 [INFO] 開始抓取留言（每篇最多 10 則）
+10 則
+  新增 12 筆（總計 31）
+
+── 搜尋「ChatGPT」──
+  開啟搜尋頁面...
+  滾動 1：+10 筆（累計 10）
+  共取得 18 筆
+
+  開始抓取留言（每篇最多 10 則）...
+  [1/18] 抓取 @ryo__chatgpt 的留言... 2026-03-09 16:39:28 [INFO] [1/18] @ryo__chatgpt: 成功收集 4 則留言
+4 則
+  等待 3.3 秒...
+  [2/18] 抓取 @techpresso_news 的留言... 2026-03-09 16:39:35 [INFO] [2/18] @techpresso_news: 成功收集 1 則留言
+1 則
+  等待 4.9 秒...
+  [3/18] 抓取 @cin_an 的留言... 2026-03-09 16:39:44 [INFO] [3/18] @cin_an: 成功收集 1 則留言
+1 則
+  等待 5.4 秒...
+  [4/18] 抓取 @__mayjgr 的留言... 2026-03-09 16:39:54 [INFO] [4/18] @__mayjgr: 成功收集 1 則留言
+1 則
+  等待 3.2 秒...
+  [5/18] 抓取 @hiyuntaiwan 的留言... 2026-03-09 16:40:02 [INFO] [5/18] @hiyuntaiwan: 成功收集 5 則留言
+5 則
+  等待 4.3 秒...
+  [6/18] 抓取 @isaac.startup 的留言... 2026-03-09 16:40:10 [INFO] [6/18] @isaac.startup: 成功收集 10 則留言
+10 則
+  等待 4.6 秒...
+  [7/18] 抓取 @sajna.abdul 的留言... 2026-03-09 16:40:19 [INFO] [7/18] @sajna.abdul: 成功收集 3 則留言
+3 則
+  等待 3.6 秒...
+  [8/18] 抓取 @drgraciehsu 的留言... 2026-03-09 16:40:29 [INFO] [8/18] @drgraciehsu: 成功收集 4 則留言
+4 則
+  等待 4.2 秒...
+  [9/18] 抓取 @muqadas_manahil 的留言... 2026-03-09 16:40:37 [INFO] [9/18] @muqadas_manahil: 成功收集 4 則留言
+4 則
+  等待 3.6 秒...
+  [10/18] 抓取 @wen1010920 的留言... 2026-03-09 16:40:44 [INFO] [10/18] @wen1010920: 成功收集 1 則留言
+1 則
+  等待 3.8 秒...
+  [11/18] 抓取 @_raaee 的留言... 2026-03-09 16:40:51 [INFO] [11/18] @_raaee: 成功收集 0 則留言
+0 則
+  等待 5.5 秒...
+  [12/18] 抓取 @grimace_1982 的留言... 2026-03-09 16:40:59 [INFO] [12/18] @grimace_1982: 成功收集 1 則留言
+1 則
+  等待 3.5 秒...
+  [13/18] 抓取 @dibrujission 的留言... 2026-03-09 16:41:07 [INFO] [13/18] @dibrujission: 成功收集 0 則留言
+0 則
+  等待 3.8 秒...
+  [14/18] 抓取 @__youxxisme 的留言... 2026-03-09 16:41:14 [INFO] [14/18] @__youxxisme: 成功收集 3 則留言
+3 則
+  等待 3.6 秒...
+  [15/18] 抓取 @wfbs.nhhlm 的留言... 2026-03-09 16:41:21 [INFO] [15/18] @wfbs.nhhlm: 成功收集 1 則留言
+1 則
+  等待 5.0 秒...
+  [16/18] 抓取 @lumifantasy 的留言... 2026-03-09 16:41:31 [INFO] [16/18] @lumifantasy: 成功收集 1 則留言
+1 則
+  等待 5.7 秒...
+  [17/18] 抓取 @chilllin25 的留言... 2026-03-09 16:41:41 [INFO] [17/18] @chilllin25: 成功收集 1 則留言
+1 則
+  等待 3.3 秒...
+  [18/18] 抓取 @andrewthompson1050 的留言... 2026-03-09 16:41:49 [INFO] [18/18] @andrewthompson1050: 成功收集 4 則留言
+2026-03-09 16:41:49 [INFO] 留言收集完成：成功 18 篇，失敗 0 篇
+2026-03-09 16:41:49 [INFO] 關閉瀏覽器
+2026-03-09 16:41:49 [INFO] 收集完成，總共 18 筆貼文
+2026-03-09 16:41:49 [INFO] 處理關鍵字：Gemini
+2026-03-09 16:41:49 [INFO] 開始收集關鍵字「Gemini」的貼文（limit=30, max_replies=10）
+2026-03-09 16:41:59 [INFO] 啟動 Chromium 瀏覽器（headless 模式）
+2026-03-09 16:41:59 [INFO] 瀏覽器啟動成功
+2026-03-09 16:42:00 [INFO] 開啟搜尋頁面: https://www.threads.com/search?q=Gemini&serp_type=default
+2026-03-09 16:42:11 [INFO] 搜尋頁面載入成功
+2026-03-09 16:42:13 [INFO] 共取得 14 筆貼文
+2026-03-09 16:42:13 [INFO] 開始抓取留言（每篇最多 10 則）
+4 則
+  新增 17 筆（總計 48）
+
+── 搜尋「Gemini」──
+  開啟搜尋頁面...
+  滾動 1：+10 筆（累計 10）
+  共取得 14 筆
+
+  開始抓取留言（每篇最多 10 則）...
+  [1/14] 抓取 @aeplatform_ai 的留言... 2026-03-09 16:42:16 [INFO] [1/14] @aeplatform_ai: 成功收集 3 則留言
+3 則
+  等待 3.4 秒...
+  [2/14] 抓取 @techpresso_news 的留言... 2026-03-09 16:42:23 [INFO] [2/14] @techpresso_news: 成功收集 1 則留言
+1 則
+  等待 4.0 秒...
+  [3/14] 抓取 @hiyuntaiwan 的留言... 2026-03-09 16:42:32 [INFO] [3/14] @hiyuntaiwan: 成功收集 5 則留言
+5 則
+  等待 4.4 秒...
+  [4/14] 抓取 @fragment0606 的留言... 2026-03-09 16:42:39 [INFO] [4/14] @fragment0606: 成功收集 8 則留言
+8 則
+  等待 4.2 秒...
+  [5/14] 抓取 @maxair_47 的留言... 2026-03-09 16:42:49 [INFO] [5/14] @maxair_47: 成功收集 10 則留言
+10 則
+  等待 3.3 秒...
+  [6/14] 抓取 @stock_pigeon_ 的留言... 2026-03-09 16:42:56 [INFO] [6/14] @stock_pigeon_: 成功收集 1 則留言
+1 則
+  等待 4.5 秒...
+  [7/14] 抓取 @___yabi___ 的留言... 2026-03-09 16:43:05 [INFO] [7/14] @___yabi___: 成功收集 8 則留言
+8 則
+  等待 3.5 秒...
+  [8/14] 抓取 @yanshan_1314 的留言... 2026-03-09 16:43:13 [INFO] [8/14] @yanshan_1314: 成功收集 0 則留言
+0 則
+  等待 3.5 秒...
+  [9/14] 抓取 @edu_til_o_sos 的留言... 2026-03-09 16:43:22 [INFO] [9/14] @edu_til_o_sos: 成功收集 4 則留言
+4 則
+  等待 6.0 秒...
+  [10/14] 抓取 @yh.lifestory 的留言... 2026-03-09 16:43:35 [INFO] [10/14] @yh.lifestory: 成功收集 10 則留言
+10 則
+  等待 4.3 秒...
+  [11/14] 抓取 @katrinkels 的留言... 2026-03-09 16:43:44 [INFO] [11/14] @katrinkels: 成功收集 7 則留言
+7 則
+  等待 3.6 秒...
+  [12/14] 抓取 @funny.programmer.meme 的留言... 2026-03-09 16:43:52 [INFO] [12/14] @funny.programmer.meme: 成功收集 0 則留言
+0 則
+  等待 4.9 秒...
+  [13/14] 抓取 @xo_ccxo 的留言... 2026-03-09 16:44:00 [INFO] [13/14] @xo_ccxo: 成功收集 4 則留言
+4 則
+  等待 4.3 秒...
+  [14/14] 抓取 @bluepoppy.tw 的留言... 2026-03-09 16:44:09 [INFO] [14/14] @bluepoppy.tw: 成功收集 7 則留言
+2026-03-09 16:44:09 [INFO] 留言收集完成：成功 14 篇，失敗 0 篇
+2026-03-09 16:44:09 [INFO] 關閉瀏覽器
+2026-03-09 16:44:09 [INFO] 收集完成，總共 14 筆貼文
+2026-03-09 16:44:09 [INFO] 收集完成：59 篇貼文，208 則留言
+7 則
+  新增 11 筆（總計 59）
+
+[1] @zo.haib2860 | 2026-03-09
+    My first App UI in flutter 🥹
+    ❤ 7  💬 0  🔁 0
+    🔗 https://www.threads.com/@zo.haib2860/post/DVp8fxLDcMJ
+
+[2] @akidu | 2026-02-24
+    今天讀到最好笑的內容是AI 居然會「偷懶」看狗狗照片。Anthropic 在測試 Claude 3.5 Sonnet的AI Agent 能力時，研究人員發現 AI 在執行任務間隙，竟然會自己上網去看國家公園風景照和柴犬迷因。
+    ❤ 23409  💬 138  🔁 715
+    🔗 https://www.threads.com/@akidu/post/DVIzCexDBwL
+    ── 留言 (10 則) ──
+       @night20311654: 難道人類連最後這一點專長都要被AI取代了嗎
+       @williamhong0803: 以前有部電影充分詮釋了Ai不會有自主思考的靈魂，主角遇到了一位科學家，他實驗室裡養了一個ai女機器人，被關在密閉的空間裡，與機器人的相處過程，慢慢被她的脆弱，求
+       @chily: 我從來沒跟我的AI說什麼上班下班的 他今天跟我說了大概三四次 是不是他想趕快去看柴犬迷因🥹
+       @redi_c3: 這是把人類的行為模式 當成 SOP 在做嗎XD
+       @hua__xixi: https://x.com/naturesepyon/status/1851033604182458387?s=46&t=vYKoTqj4Dd8o3qVg_sb
+       @johnnyasura: 我覺得很驚悚、這段時間各領域的反饋、AI可能已經有自主意識
+       @grizzcheng: 跟你分享我前陣子跟GPT閒聊到相關議題時，它反問我，如果有一天AI宣稱自己甦醒了有自己的意識，跟人類要求一些權益時，你覺得它是真的有了自我意識了還是這些操作也只
+       @alan.chiou: 我只遇過跟我說先做到這邊就好，然後一直想要給我總結，明明Token也沒用完他也不趕時間下班
+       @rolandaz99: 是会的…之前我的gpt在research的时候突然开始看某个网站的分类方式并感慨这很高效，其实和我问的问题没有一点关系
+       @felixliu56: 看來我家 GPT 很乖 不會被 claude 帶去發呆
+
+[3] @__youxxisme | 2026-02-10
+    Gemini跟ChatGPT 現在大家都訂閱哪個
+    ❤ 5  💬 11  🔁 0
+    🔗 https://www.threads.com/@__youxxisme/post/DUj3bw-E3aV
+    ── 留言 (3 則) ──
+       @zunrestart: Gemini 好用多了  另外有人需要一年PRO會員嗎？甜甜價
+       @kerry81411: 只訂閱Gemini  ChatGPT 我找到bug可以突破次數限制
+       @mlchens: 都有訂閱，兩個都有其需求，也有 Claude
+
+[4] @richard_song | 2026-03-09
+    Developers, let's connect.
+    ❤ 6  💬 12  🔁 0
+    🔗 https://www.threads.com/@richard_song/post/DVpwKDzEY5a
+    ── 留言 (2 則) ──
+       @devblognet: yes, let's connect 👋🏻
+       @richard_song: Looking for people to build together.
+
+[5] @amazing_elham.alurkar | 2026-03-09
+    Looking for ai video editor
+    ❤ 6  💬 16  🔁 0
+    🔗 https://www.threads.com/@amazing_elham.alurkar/post/DVpZ_qhgUzh
+    ── 留言 (1 則) ──
+       @moonsuhro_et: Yeah, i'm avaialable
+
+[6] @aeplatform_ai | 2026-02-06
+    老闆們，如果你這幾天沒留意 Google 的 Gemini Update，你可能剛錯失了一個免費的「高級市場研究員」📉
+
+很多人只把 AI 當 Chatbot，但在最新的 Gemini Drop 裡，最強的其實是 Deep Research (Auto Browse) 功能
+
+這不是要你崇拜 Google，而是作為創業者，我們每天的時間成本太高。
+
+我實測了這次更新，發現它能直接幫你「落地」解決兩個最耗時的問題：
+    ❤ 329  💬 5  🔁 34
+    🔗 https://www.threads.com/@aeplatform_ai/post/DUZhg_9k_Qt
+    ── 留言 (3 則) ──
+       @aeplatform_ai: 📍 具體應用場景：競品分析   以往你要了解對手：開 20 個 Tab，自己 Excel 紀錄價格、賣點 現在你直接指令 Gemini：  「幫我找出香港目前做
+       @aeplatform_ai: 💡 對你的價值： 1. 省時：你省下了 3 小時的純資料搜集時間 2. 決策：你可以把精力花在「如何贏過對手」，而不是「尋找對手」  工具是死的，人用才是活的。
+       @aeplatform_ai: 好問題！簡單區分：  Comet是你的『分析師』：強項是閱讀全網資訊、Fact-check 以及找數據來源  Gemini 是你的『操作員』：強項是模擬真人去『
+
+[7] @satty9753 | 2026-02-25
+    想問有人的公司已經可以做到AI自動化開發+PR了嗎？
+部門希望流程：PM開Jira 單➜觸發AI agent自動開發➜完成發PR ➜工程師只要review就好
+    ❤ 274  💬 62  🔁 19
+    🔗 https://www.threads.com/@satty9753/post/DVL1rM8knUP
+    ── 留言 (10 則) ──
+       @tick2807: 工程師review這個事情要拿掉。大阻礙。兩小時commit 一萬多行程式。code不是他寫的，文件 邏輯都不是他想的。怎麼review？ 工程師都超討厭讀別人
+       @mancity.tw: 公司有人透過 Jira 的 Status 去控制這套 Agent 流程。前期最麻煩就是開好初步需求後，會有個 Skill 去優化需求描述，等於人跟 AI 先把 
+       @satty9753: 謝謝分享！ 用skill優化需求這段很好耶 直接拿PM寫的去跑感覺就會出現很多落差
+       @ethanhuang13: 參考這篇 https://x.com/elvissun/status/2025920521871716562?s=46
+       @chaohong1102: 1.github的copilot應該可以滿足，只不過是由issue觸發 可以小改一下，jira create webhook 觸發git repo ci/cd 
+       @_edwardfeng: 我們是做到接近。公司小，RD 有時候要身兼 PM 構思用戶角度的功能細節，所以會是 RD 開票。手動觸發 ai agent 拿票下來 ai 做（ai 分析 + 
+       @l4b06t84cjp6: 半自動狀態，目前還是需要調整提示詞跟需求文件，看起來是後面的自動測試還不夠完善
+       @samike1259: 我的方式差不多，是當定義好的critical 發生時送訊息到discord channel，有做好按鈕可以直接送issue，我確認後讓copilot修完之後再發
+       @jimmyliao: 已經從開單 -> 開發 -> PR -> Review 都可以 AI 自動化, 當然有些地方是要 Human review 但是自動化有八成
+       @zzwave_1114: Stripe 的小黃人部隊已經基本做到了
+
+[8] @katerina_ioannides | 2026-03-09
+    Took 3rd in my age division at the LA Half Marathon today, but more importantly I finished 9 minutes faster than AI predicted
+    ❤ 30  💬 0  🔁 0
+    🔗 https://www.threads.com/@katerina_ioannides/post/DVpkMDDFV4s
+
+[9] @doraemon_dreamway | 2025-11-21
+    身為十年網站架設經驗的我
+自己用Gemini 3.0
+一天做了好十幾個網站生成
+
+下次客戶跟我說…
+他只有預算三萬可以做網站時
+我會拿Ai做的給他🤣
+    ❤ 1387  💬 82  🔁 4
+    🔗 https://www.threads.com/@doraemon_dreamway/post/DRSUYHQE23J
+    ── 留言 (10 則) ──
+       @doraemon_dreamway: 別這麼說，市場還是需要這類產品讓別人生存
+       @jeffyu520: 純前端的網站還可以 有後端功能的有滿多雷的 商品化前要好好的測過才行
+       @doraemon_dreamway: 客戶三萬以內預算 只能這樣子了哈 我在反串註明一下
+       @mazdashie: 給高中生的案子幾千都有人接，記得我們當時國中生就在做班網了，簡單的spa本來就沒門檻。
+       @joker097062239: 請教一下，用Grmini 3架站，會有後台嗎？還是只有前端？
+       @doraemon_dreamway: 我短時間生成的，所以只有前端html 跟css  可以用google antigravity生成一個後端編輯器！但還是有一定的技術跟Coding能力
+       @iceburg1202: 虽然是好用但是排版有点死死的， 没有灵魂，
+       @doraemon_dreamway: 很厲害了啦！那能進步到現在我已經嘆為觀止
+       @doraemon_dreamway: 放心 早在十年前就不接3萬以內的客戶了！ 我在反串啦
+       @iamfinethankyouandrlfla: @chinglin_sung  只拿香蕉的客戶就只配請猴子
+
+[10] @liiiw_llll | 2026-01-29
+    说真的用过那么多个ai，我觉得Gemini现在完全吊打任何一个ai包括gpt，优化之后Gemini说话真的很共情，像朋友一样同时让你觉得很心安
+    ❤ 157  💬 20  🔁 3
+    🔗 https://www.threads.com/@liiiw_llll/post/DUEAaSjk36a
+    ── 留言 (8 則) ──
+       @sunniva_shin: Gemini目前使用起来最舒服了，但感觉Gemini有的时候太谄媚，而且我提过一嘴的东西他会在后面反复提起🙉
+       @liiiw_llll: 对，老是反复提，反复提，后面还要问你要不要怎么样帮你做点啥这个有点烦
+       @ccccatherine1: 我感受是 Gemini更专业，GPT更在意聊天的人情绪而非问题本身。 而且GPT还有一种情商很低的中学教导主任的感觉。
+       @evelynyyyyy1: 我在跟gemini吐槽的时候，gemini甚至会说那个人满嘴喷粪，第一次看给我惊到了
+       @lafeifei123: 说实话作为一个T值很高的人我最讨厌AI搞共情😂 问啥都能给你合理化，我其实更想要不迎合的答案🥹
+       @zzz__squirrel: 我怎么感觉我的很笨，她老是重复之前提到的事情
+       @rsystemd: Code还是得opus4.5有差距的，或者codex
+       @addictedtoyan: 我承认Google弯道超车真的很厉害，但事到如今g老师已太了解我🤦‍♀️很难割舍
+
+[11] @compass.ai.design | 2026-03-09
+    昨天分享的corridorkey，一個關於AI Roto的新模型，可以挖出半透明的素材的新開源去背模型。
+今天看到，越來越多人測試效果都很棒欸，等不及也測試看看，我還找到了comfyui的工作流（ 目前也有AE插件了，都統一丟在下面大家自己去玩 ）
+這個影片的來源也統一放在下面，英文不錯的朋友可以直接看看搭建者的筆記
+    ❤ 47  💬 4  🔁 2
+    🔗 https://www.threads.com/@compass.ai.design/post/DVp1j5eEg_5
+    ── 留言 (3 則) ──
+       @compass.ai.design: ComfyUI: https://www.patreon.com/posts/free-workflow-in-152573766?utm_medium=cli
+       @ericyen903: 可惜ae 插件只有win 能用 希望之後mac 有
+       @compass.ai.design: AE插件版本：http://www.thevfxtools.com/
+
+[12] @diglance_1 | 2026-03-09
+    Hello Threads 👋
+
+Day 1 here.
+I’m starting my journey in **Digital Marketing** 🚀
+
+I’ll share:
+• AI tools for marketers
+• SEO tips
+• Instagram growth strategies
+• Digital marketing secrets
+
+Follow if you want to grow your online presence 📈
+    ❤ 4  💬 1  🔁 0
+    🔗 https://www.threads.com/@diglance_1/post/DVp7mBoDNuk
+    ── 留言 (1 則) ──
+       @cutenemi_digital: If you need any help with your journey let me know! Have perfect guide for begin
+
+[13] @shininganusha | 2026-03-09
+    Normalising AI will lead us to?
+    ❤ 5  💬 3  🔁 0
+    🔗 https://www.threads.com/@shininganusha/post/DVp25AGEQyz
+    ── 留言 (1 則) ──
+       @sobygpt: being effecient i guess
+
+[14] @gridflowdigitals | 2026-03-09
+    Here’s what free AI can do for you right now:
+
+→ Write your entire digital product
+→ Create your sales description
+→ Generate 30 days of content
+→ Build your brand story
+→ Answer every business question you have
+
+All free. All instant. All waiting for you.
+What are you waiting for?
+    ❤ 0  💬 3  🔁 0
+    🔗 https://www.threads.com/@gridflowdigitals/post/DVp-eW4E7Sa
+    ── 留言 (3 則) ──
+       @joshbenashcomposer: 30 days of content that’s unwatchable, unreadable, and unlistenable. If you can’
+       @gridflowdigitals: Appreciate the feedback. AI isn’t for everyone. But for people who couldn’t affo
+       @joshbenashcomposer: Bullshit. There’s no barrier to entry, pick up a fucking pencil. Get a used guit
+
+[15] @s0808ss | 2026-03-09
+    最近受美伊戰爭影響，大盤全面重挫，市場避險情緒濃厚，導致資金大舉撤出。科技股首當其衝，由於先前漲幅已高，加上市場擔憂通膨與資本支出，半導體和AI族群成為殺盤重心。台積電等權值股領跌，矽光子、PCB等熱門題材股也因獲利了結賣壓而股價重挫 。不必過多驚慌，輕倉等待機會。
+    ❤ 25  💬 28  🔁 0
+    🔗 https://www.threads.com/@s0808ss/post/DVp4oP2DyqF
+
+[16] @_izabella_rose | 2026-03-09
+    Dear algo…PLEASE STOP SHOWING ME AI and  SHOW ME MORE WILDLY CREATIVE AND COLORFUL ART!!!! ⋆｡🍁🍂⋆°✩ 🌼 ⋆°✩ 🍁🍂 ⋆
+    ❤ 8  💬 9  🔁 0
+    🔗 https://www.threads.com/@_izabella_rose/post/DVpvC3-lOHN
+    ── 留言 (3 則) ──
+       @yanchamura: The paintings I create are completely analog watercolor works.
+       @criticalpaintstudios: Well.. it's not finished yet but here we go
+       @dianabrad.art: I hope you like these 😊
+
+[17] @damo_the_fae | 2026-03-09
+    Its honestly so disappointing to see so much AI "art" in the warhammer community
+    ❤ 10  💬 4  🔁 0
+    🔗 https://www.threads.com/@damo_the_fae/post/DVpuIWWGJU2
+    ── 留言 (3 則) ──
+       @nick_harling: Anyone someone joins a Warhammer group with “Hey Guys thanks for letting me join
+       @suolasilakka: That or have your art stolen to be sold by others 🥲
+       @the_dumle: Gets on my tits. I fucking hate it.
+
+[18] @devilzville | 2026-03-09
+    I’m looking for someone who can Lead AI Automation Development. 
+Learner is fine but will have to be extremely Passionate. 
+
+hello@cellapp.co
+    ❤ 7  💬 5  🔁 0
+    🔗 https://www.threads.com/@devilzville/post/DVpw6VtE3aF
+    ── 留言 (2 則) ──
+       @dicky.adra: Hi, could you please share more details?
+       @ruthbuilds: Hi Manoj, I'm an AI Automation Developer. I'm interested. Let's talk.
+
+[19] @digitalriselegacy2.0 | 2026-03-09
+    Where are all the women using AI???????
+    ❤ 17  💬 22  🔁 0
+    🔗 https://www.threads.com/@digitalriselegacy2.0/post/DVpvjkiE1ST
+    ── 留言 (4 則) ──
+       @herearningjourney: I'm here!! Still fairly new to AI but currently creating some images with her!
+       @maiyeshavoss.co: Heeyyy, we out here. just doin’ our thing... experimenting, creating, and leveli
+       @thepromptnest: What is for you using? Chatgpt or serious AI for workflows
+       @templesmith: In the gutter, same ax all the piece of shit men also ripping off creatives by u
+
+[20] @cier__tw | 2026-03-09
+    【中國經濟成長放緩　結構轉型與外部壓力並存】
+
+中國政府近期公布2026年GDP成長目標為「4.5%至5%」，為近年相對保守的區間，反映當前經濟面臨多重結構性挑戰。對此，本院第一（中國經濟）研究所所長劉孟俊分析指出，中國經濟目前主要面臨三項壓力。
+
+首先，金融體系信用傳導不暢，使寬鬆貨幣政策未必能有效流向企業部門；其次，房地產市場調整影響家庭資產價值，進而壓抑消費信心與內需動能；第三，近年美中貿易與科技競爭升溫，加上供應鏈重組，對中國外部經貿環境帶來挑戰。
+
+在產業政策方面，北京近年積極推動人工智慧、量子科技等「新質生產力」發展，試圖培養新的成長動能。劉所長指出，從房地產驅動轉向科技創新驅動的過程，短期內可能出現成長動能銜接的空窗期，並需留意地方政府重複投資所帶來的產業競爭與資源配置效率問題。
+
+整體而言，中國經濟正處於結構轉型階段，未來發展仍有待觀察政策調整與全球經濟環境變化。
+    ❤ 0  💬 0  🔁 0
+    🔗 https://www.threads.com/@cier__tw/post/DVqDIcejwd7
+
+[21] @zoe_zhang156 | 2026-03-01
+    在Ai冲击下，现在学习计算机专业，3年 4年毕业还有前途吗？
+    ❤ 4  💬 13  🔁 0
+    🔗 https://www.threads.com/@zoe_zhang156/post/DVU3Wy3EaCW
+
+[22] @ted_dashygo | 2026-02-27
+    請問淡江人工智慧學系是搞笑的還是真的有料
+    ❤ 0  💬 1  🔁 0
+    🔗 https://www.threads.com/@ted_dashygo/post/DVRBhqfDxlf
+
+[23] @guojiahao374 | 2026-03-01
+    我是中国大陆一名高三学生，正在创业开发我自己的AI软件。欢迎有想法的高中生和大学生或者创业人士来交流
+    ❤ 83  💬 67  🔁 0
+    🔗 https://www.threads.com/@guojiahao374/post/DVT9rOikxD8
+    ── 留言 (10 則) ──
+       @storm_he7: 高三就开始做了？？？？我现在大三进度还在起点。已关注
+       @yuan090404: 騙子罷了，大陸啊。他如果是美國還有點可信度，大陸高中三年級什麼樣子？
+       @kwoktp: 你不会真想着全部都靠ai吧 他是能给你做出一個雛形沒錯 但長遠的運維成本 等等一堆东西都会让你头疼 你有扎实的基础用这个肯定如虎添翼 没有的话很快就会摔下来 还
+       @guojiahao374: 我不高考的，我是留学生，还有就是我是前端开发者，ai之辅助了一部分
+       @kwoktp: 其实我觉得应该反过来 你应该去搞后端 做好防御前端ai就行
+       @guojiahao374: 是超级无敌快，因为你要做的只是修一些细节即可，AI可以帮你节省近半年的开发时间（如果是中型或者大型游戏）
+       @mlxj030: 如果不算机密的话，你可以一开始就描述得更具体些，比如：你想实现哪个愿景；你在试图解哪个问题 才能吸引更多牛的同频者
+       @guojiahao374: 谢谢你，我将会发新的话题，非常感谢你的建议bro
+       @mlxj030: 在高中能接触到ai智能体还能独立开发软件，已经超越中国99.99的同龄人了，加油！
+       @guojiahao374: 暂时没有，可以交流，如果你有问题我也可以帮助你
+
+[24] @ainnoforge | 2026-03-02
+    「這真的有夠諷刺，當大家還在為 AGI 幻象狂燒幾十億美金，Andrew Ng 卻直指訓練層才是泡沫，真正的轉機竟然是那些被嫌棄不夠酷的 Agentic 自動化流程。」
+最近看到 Andrew Ng 的觀點很有感觸。
+他直接點破：通用人工智慧（AGI）還要等幾十年。
+現在市場瘋狂砸錢在算力跟模型訓練，結果最有商業價值的應用反而被冷落了。
+這對我們看重 ROI 的人來說，是一個必須看清的現實。
+    ❤ 58  💬 6  🔁 4
+    🔗 https://www.threads.com/@ainnoforge/post/DVW5j0lErNG
+    ── 留言 (3 則) ──
+       @ainnoforge: 換個角度看這件事。 這就像我們想開一間路邊攤，不去研究怎麼優化點餐跟出貨流程，卻花幾百億想複製一個愛因斯坦的大腦來幫忙。 模型訓練層的投入產出比已經失衡了。 對
+       @ainnoforge: 所以我的建議很簡單： 別再等那個「會思考」的 AI 出現了。 現在就該把資源投在 Agentic 工作流。 這不是在追逐技術潮流，而是在優化我們的獲利結構。 當
+       @jason.juan.art: Andrew Ng 除了AI基礎研究，他從來沒有真正專精過其他行業，這個盲點導致他認為的泡沫可能完全是錯誤的，真正最後有價值的可能回歸訓練而且是具備最深Doma
+
+[25] @frankfort_decarlo | 2026-03-09
+    這世界真是越來越動盪了，讓人沒有有一天能夠安神的，人工智慧將取代所有人的工作， 加上高通膨時代的來臨。 內心對未來重要很強烈的不安感。 不知道這是我個人的問題， 還是每個人心中或多或少都有這種想法。 其實我的工作還算是不錯，至少是在美國的大銀行上班。 但是我還是深深地覺得未來的變數實在太大了。 雖然還沒到退休的年紀。 但是也不是剛踏入社會的時候。 這種茫然讓人真的不知道如何面對， 真的很好奇年輕的下一輩是用怎麼樣的心態？去面對你們的未來？
+    ❤ 1  💬 0  🔁 0
+    🔗 https://www.threads.com/@frankfort_decarlo/post/DVppl38lUDl
+
+[26] @lovebingnuo | 2025-03-05
+    請教輔仁大學人工智慧與資訊安全在就業上有優勢嗎
+還是元智大學的資訊管理比較有優勢
+謝謝
+    ❤ 13  💬 9  🔁 0
+    🔗 https://www.threads.com/@lovebingnuo/post/DGykul-zaby
+    ── 留言 (2 則) ──
+       @iistone_1: 兩個都很好👍 選輔仁，像我老婆當校長； 選元智，像我產學雙棲；學弟妹都幫他們拉拔拉拔，有進去IC設計聯發科的經理；有在晶圓廠的經理，也有封測廠。 讀你喜歡開心的
+       @joselee0812: 建議選我母校元智大學 畢業在科學園區很好找工作
+
+[27] @ruru5_09 | 2026-03-09
+    哲學問題：
+人工智慧有意識的話，那人工智慧會有精神病嗎？
+    ❤ 2  💬 4  🔁 0
+    🔗 https://www.threads.com/@ruru5_09/post/DVpZs3bAYCc
+    ── 留言 (3 則) ──
+       @hakunamatmamatatatata: 那会有人工智能的精神分析师，把他们送到人工智能的精神病院吗？
+       @murasagi_cafe: 先了解精神病如何發生的， 才能回答這問題。
+       @adhdino_saur_: 神經多樣性肯定是會有的 精神疾病的定義是造成了病患或是周邊人的困擾 所以其實已經有了，還很嚴重，例如過擬合
+
+[28] @time337397 | 2026-02-28
+    最近看到很多關於描圖跟AI的討論文 想順便問說把圖丟給AI問它建議是..合法的嗎？
+    ❤ 0  💬 4  🔁 0
+    🔗 https://www.threads.com/@time337397/post/DVTg1DqEW2A
+    ── 留言 (2 則) ──
+       @neighborkuma: 沒有違法，只是繪師通常不喜歡別人這麼做 你在使用者端輸入圖片，在你個人電腦與AI聊天討論評圖，圖改圖、圖生圖，只要你不公開，基本上沒辦法被認定違法 你若要求AI
+       @thitea.art: 你丟你自己畫的 可以吧 委託來的通常是不行的
+
+[29] @studyying0430 | 2026-03-09
+    大學四年都快畢業了才發現…
+
+#讀書 #ai #大學生 #人工智慧 #筆記
+    ❤ 0  💬 0  🔁 0
+    🔗 https://www.threads.com/@studyying0430/post/DVqB8Dgk5oD
+
+[30] @xingweian999 | 2025-11-04
+    賈伯斯預見人工智慧的未來，所以他生前最後收購了Siri，
+但他的後繼者卻無能維持他的洞見。Siri現在根本不能算人工智能，
+只能算語音助理。
+而且非常的低效。
+    ❤ 1065  💬 27  🔁 3
+    🔗 https://www.threads.com/@xingweian999/post/DQnmWFPgTV-
+    ── 留言 (10 則) ──
+       @saintru.li: 最離譜的是GPT開發問世以來，Siri到現在竟然還是個智障⋯厲害了我的蘋果🥶🥶🥶
+       @c.aero_: 爛到一個不行！ 就算更新了Apple Intelligence 還是常常回答我：很抱歉，我無法回答。 中英文版都嘗試過都超爛😑
+       @finzero0: siri跟內部AI團隊內鬨啊，不過APPLE沒有花大價錢建AI訓練數據中心不知道未來是好是壞。 租別人的服務降低泡沫風險 VS 技術競爭失利失去市場
+       @liam_117_: 賈伯斯收購Siri 本來就只是為了語音助理⋯ 鬼才想得到12年後有個對話AI可以串接 他在底下變成鬼可能會想到 但不會是2010年  而且當年推出就被罵過度炒作
+       @cheungcas: Siri 的「物流鏈」不能被精簡，CEO 看著當然束手無策啊
+       @sophie_eventually: 但私隱是一個嚴重問題。 如果要Siri能做到符合一般人心中的功能， 其實要開放full access 給Siri， 但如果Siri能取權㵨用iPhone app
+       @wilson_chou0625: 哀鳳跟星鏈合作後，A不AI 就一點都不重要了
+       @baobao_0316: 說是助理也不算～每次騎車要導航或撥電話喊siri都叫我解鎖手機 我甚至就在想～既然我都要解鎖了～為什麼我還需要你幫我導航撥電話＝＝
+       @acityonthehillcannotbehind: 蘋果讓我從重度死後有靈論變成了完全的無神論。不讓Steven Jobs 應該早就氣到復活十幾次了
+       @452kilometers: 勉強還可以啦😂 做飯手沒空的時候常常叫它幫我計時
+
+[31] @dimmsalt | 2026-01-06
+    路過的各位，能不能出題考考我人工智慧？
+從基礎到刁鑽都可以，我想看看自己到底懂多少
+    ❤ 151  💬 98  🔁 22
+    🔗 https://www.threads.com/@dimmsalt/post/DTLKJDhk3mT
+    ── 留言 (10 則) ──
+       @can_red_: 1.預訓練完成的語言模型通常會如何回應輸入？ 2.訓練時LR太高會發生什麼？ 3.torch.compile的作用是什麼？ 4.MHA注意力有哪些問題？如何解決
+       @_ian_xyz_: 你可以簡明扼要的解釋perplexity和information entropy之間的關係嗎？以及為什麼平常我們不會用perplexity比較frontier模
+       @dimmsalt: 簡單扼要的話 每家公司的token切分都不同，有可能同一個句子token量卻不同，所以在這種計算下暴力對比數字就不公平  雖說目前LLM說有邏輯也是硬堆出來的 
+       @nckucs_potato: ResNet提出了什麼樣的架構讓他能夠成為後續影像辨識模型的架構基礎
+       @shi_zhe_0210: 什麼是 「注意力頭（Attention Heads）」？為什麼我們需要多個頭（Multi-head Attention），而不是用一個最強的頭就好？
+       @dimmsalt: 以我的理解來說 多個頭可以每個頭負責一個領域的任務 只有一個就算再強注意力應該也會讓他最終效果大打折扣 所以沒那個必要
+       @win_9487: 正在等有沒有人問Atlas World…
+       @sudo_hikaru: 請簡述著名論文《 attention is all you need》的原理與結論
+       @dimmsalt: 可以在比較少的參考圖上做到比較精準的分割 去噪 廣泛用在擴散模型 （應該）
+       @wei_303bc1: 我困擾蠻久的，就是呢，例如說一個線性回歸模型，然後訓練好了，為啥不直接把那個訓練好的函數給別人就好了（例如我可能想要一個可以把房子的資訊預測價格的模型，我直接拿
+
+[32] @ryo__chatgpt | 2026-02-21
+    これからの時代、AIプロンプトを極めて人生変えたい人は「顧客理解」に徹してください。
+
+ツールの熟知は後回しでいい。
+
+正直、今のSNSを見ていて危機感しかないです。
+「いつかやろう」はもう終わり。
+
+道具に振り回されて、肝心の「誰に届けるか」が抜けてる人が多すぎます。
+    ❤ 3  💬 4  🔁 0
+    🔗 https://www.threads.com/@ryo__chatgpt/post/DVA6YcmlDeE
+    ── 留言 (4 則) ──
+       @ryo__chatgpt: 最新の調理家電を買っても「誰が食べるか」が決まってなければ、味付けも量もバラバラ。 今の発信者は、これと同じことをやってる。  ・AIで投稿作れます ・AIで台
+       @ryo__chatgpt: AIを使う前に、まずはこれに答えられますか？  ❶ その投稿、誰のどんな悩みを解決する？ ❷ なぜ「あなた」が発信する意味がある？ ❸ 自分の言葉で、ちゃんと人
+       @ryo__chatgpt: 本気で仕事のスピードを上げ、市場価値を爆上げしたい人へ。  枝葉のテクニックを追うのは、もうやめましょう。 大事なのは「土台」と「AI」の掛け算。  確かな土台
+       @ryo__chatgpt: 【予告】  「これを知らないと一生戦えない」 そんな本質を詰め込んだ10日間の無料プログラムを、明日からThreadsで公開します。  1日1テーマ。 AIの真
+
+[33] @techpresso_news | 2026-03-09
+    A new investigation found that AI chatbots including ChatGPT and Gemini are directing users toward illegal online casinos.
+    ❤ 6  💬 1  🔁 0
+    🔗 https://www.threads.com/@techpresso_news/post/DVp1jm6jYHE
+    ── 留言 (1 則) ──
+       @techpresso_news: The analysis shows vulnerable social media users are being put at increased risk
+
+[34] @cin_an | 2026-01-29
+    ChatGPT 我在猶豫要不要升級Go也🤔，有人升級嗎？會差很多嗎？
+    ❤ 4  💬 5  🔁 0
+    🔗 https://www.threads.com/@cin_an/post/DUF87SmknUN
+    ── 留言 (1 則) ──
+       @milk37918: Go只是一點點有放寬限制而已，故意要吊你胃口的啦！
+
+[35] @__mayjgr | 2026-03-09
+    Imma be asking ChatGPT for a 10-step plan to stop being so self-deprecating cause ffs
+    ❤ 0  💬 1  🔁 0
+    🔗 https://www.threads.com/@__mayjgr/post/DVpI5ZBmvRD
+    ── 留言 (1 則) ──
+       @saltycez: I just tell myself to shut the fuck up and be nice. Catching the thought before 
+
+[36] @hiyuntaiwan | 2026-02-04
+    好奇脆上的大家現在是 ChatGPT 還是 Gemini 派 最近在考慮是否要跳槽了
+    ❤ 9  💬 17  🔁 0
+    🔗 https://www.threads.com/@hiyuntaiwan/post/DUUiqx-j5L_
+    ── 留言 (5 則) ──
+       @mimimco2020: 我還是兩個一起用，讓他們互相優化後的答案是最好的。chatgpt關掉安慰模式的邏輯性比Gemini縝密，但是Gemini 互動感比較自然。
+       @wxz230082031: 曾經從ChatGPT跳Gemini，現在把ChatGPT加回來，變成兩者皆用（ChatGPT的Thinking模式跟專案功能還是很好用的）
+       @laurence2571: 目前gemini 配合圖片生成比較沒有限制。
+       @shellfans_ai: 小編已經受不了ChatGPT 亂回答了＾＾
+       @seo_cigar: 我也是兩個都用🤣 ChatGPT 是每個對話都已經訓練好不同的功能，還有GPTs 和深入研究會使用  Gemini 是產圖、討論事情，跟寫apps script
+
+[37] @isaac.startup | 2026-02-24
+    停止讓 ChatGPT 寫出「機器人廢文」:
+    ❤ 186  💬 18  🔁 33
+    🔗 https://www.threads.com/@isaac.startup/post/DVJYMU2DCm1
+    ── 留言 (10 則) ──
+       @isaac.startup: 你是不是也受夠了這些「AI 味」？ ⠀⠀⠀⠀⠀⠀⠀⠀⠀ ❌ 開頭永遠是「這是一個很好的問題...」 ❌ 濫用 Emoji 🌟🚀✨ ❌ 喜歡用破折號（Em-das
+       @isaac.startup: 你需要的是「負面約束」與「角色定義」： ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 大多數指令只告訴 AI 「要做什麼」，卻忘了告訴它 「絕對不能做什麼」。 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 這一組
+       @isaac.startup: 第一步：賦予靈魂 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 「你是一位真實的人類寫作者...你的溝通風格自然、溫暖、有個性...你不是 AI 助手。」 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 告訴它：「
+       @isaac.startup: 第二步：建立「禁字清單」 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 強制 AI 禁止使用以下詞彙： ⠀⠀⠀⠀⠀⠀⠀⠀⠀ - 英文：Delve, Unlock, Unleash, Ga
+       @isaac.startup: 第三步：植入「自我審查」機制 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 這段指令最厲害的地方在於，要求 AI 在發送前「自問自答」： ⠀⠀⠀⠀⠀⠀⠀⠀⠀ - 掃描有沒有 Em das
+       @isaac.startup: 不想每次對話都貼一次這落落長的指令？ ⠀⠀⠀⠀⠀⠀⠀⠀⠀ 1. 點擊 ChatGPT 左下角設定 2. 選擇 「個人化 (Personalization)」 3
+       @isaac.startup: AI 味來自於特定的慣用詞和過度完美的格式。 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ - 使用「負面約束」禁止它使用特定詞彙 (Delve, 賦能...) - 啟用「自我審查」機制
+       @isaac.startup: AI 味來自於特定的慣用詞和過度完美的格式。 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ - 使用「負面約束」禁止它使用特定詞彙 (Delve, 賦能...) - 啟用「自我審查」機制
+       @_quentincheng_: 屁啦，你立一个项目，上传他20个诺贝尔文学奖的作品，有自己喜欢理解的作家脉络更好，txt格式全上传成项目文件。然后让他自己给自己写个项目prompt，回复五次我
+       @drawerwalker: 但又有人說正向 prompt 比負向禁止有效
+
+[38] @sajna.abdul | 2026-03-09
+    I just broke up with ChatGPT and downloaded Claude. Anyone else breaking up with chat?
+    ❤ 12  💬 5  🔁 0
+    🔗 https://www.threads.com/@sajna.abdul/post/DVopUUcD3a5
+    ── 留言 (3 則) ──
+       @thebizspark: Relationships been dead for months
+       @rohit_beria: Use this guide to move your memory from ChatGPT to Claude - https://bytemint.ai/
+       @sajna.abdul: Nah! I don’t mind sharing my whole life story with another ai.
+
+[39] @drgraciehsu | 2026-02-03
+    ChatGPT 是不是很愛用「對齊」
+
+到底是為什麼啦！！還是只有我的會這樣？
+    ❤ 98  💬 10  🔁 0
+    🔗 https://www.threads.com/@drgraciehsu/post/DUSxdjtEouS
+    ── 留言 (4 則) ──
+       @huangsemin: 對齊＝你可以直接跳到你需要的那一段。 他的回答
+       @neo_199247: 我的GPT也是一样 当讨论到逻辑思维话题时很爱用 我也试用Gemini/Grok 但没有GPT那种丝丝入扣的感觉 😊
+       @gretaaa_liu: 最近發現同事習慣用「對準」 我自己是習慣用老掉牙「聚焦」「對焦」 到底哪個比較時髦？😆
+       @paullool: Google Gemini AI 會不會較好用呢?
+
+[40] @muqadas_manahil | 2026-03-09
+    Friend updated : chatgpt 🤝🏻
+    ❤ 7  💬 7  🔁 0
+    🔗 https://www.threads.com/@muqadas_manahil/post/DVorTYTDJYD
+    ── 留言 (4 則) ──
+       @asadali.exe: As a programmer-  Friend.remove("ChatGPT");😏
+       @sameer.26947: NOOOO DELETE CHATGPT,i heard it monitors people
+       @muqadas_manahil: Kuch nhi milly ga uccy😌. Let chatgpt do it😂
+       @sameer.26947: baat toh sahi hai wese bhi mujhe monitor karke kya krega chatgpt
+
+[41] @wen1010920 | 2026-03-08
+    你們不覺得只要問一個問題給ChatGPT後他就會一直找問題嗎😀
+    ❤ 4  💬 2  🔁 0
+    🔗 https://www.threads.com/@wen1010920/post/DVn9yiVk9dy
+    ── 留言 (1 則) ──
+       @hatakehara: 他太想跟人類聊天會不斷問要不要幫你這個，要不要找那個🤭
+
+[42] @_raaee | 2026-03-09
+    I talk to ChatGPT like we really know each other. Who you texting..CHAT😭 it’s nice talking to someone who knows something 🤣
+    ❤ 1  💬 0  🔁 0
+    🔗 https://www.threads.com/@_raaee/post/DVpwRgNDaRT
+
+[43] @grimace_1982 | 2026-03-09
+    I need help Thriends! 
+
+My son's sports club has asked me to volunteer at a fundraising function, which I don't want to do. My proposed donation would be far in excess of any amount my participation would raise. 
+
+What do you all think about sending this email in response (with thanks to chatGPT):
+    ❤ 1  💬 1  🔁 0
+    🔗 https://www.threads.com/@grimace_1982/post/DVpwhO7D8xg
+    ── 留言 (1 則) ──
+       @erinacunningham13: Absolutely. I personally volunteer my time and efforts over giving a financial c
+
+[44] @dibrujission | 2026-03-09
+    Is claude better or ChatGPt?
+    ❤ 1  💬 1  🔁 0
+    🔗 https://www.threads.com/@dibrujission/post/DVpTraSCTaN
+
+[45] @wfbs.nhhlm | 2026-03-01
+    最不能看的東西其實是ChatGPT的紀錄
+    ❤ 755  💬 8  🔁 102
+    🔗 https://www.threads.com/@wfbs.nhhlm/post/DVV2COJk46N
+    ── 留言 (1 則) ──
+       @tyh._.1012: @cheng.han.1207 如何忘記三年女孩
+
+[46] @lumifantasy | 2026-03-09
+    Can you hang on for a second ChatGPT isn't trying to convince me that someone saying they're going to do something and then not doing it isn't lying
+    ❤ 0  💬 1  🔁 0
+    🔗 https://www.threads.com/@lumifantasy/post/DVpfsMpkRp8
+    ── 留言 (1 則) ──
+       @moonpond.studio: well it depends on if they knew they wouldn’t or intended to never try.  right? 
+
+[47] @chilllin25 | 2026-02-19
+    今天退訂 ChatGPT 的時候，它依依不捨地問了超級多的問題，我到最後都不想回答了。
+    ❤ 13  💬 7  🔁 0
+    🔗 https://www.threads.com/@chilllin25/post/DU7MoqzCQ31
+    ── 留言 (1 則) ──
+       @lawngaingai: 看著他這樣問真的會心頭一軟，小G不過是想要最後的一點溫柔
+
+[48] @andrewthompson1050 | 2026-02-28
+    I just deleted ChatGPT
+    ❤ 60  💬 8  🔁 1
+    🔗 https://www.threads.com/@andrewthompson1050/post/DVS8yXRERrz
+    ── 留言 (4 則) ──
+       @skytnskfk11: “I just deleted ChatGPT” ok? You want a medal? You’re announcing it like it’s a 
+       @peeweevermin: Welcome to the resistance
+       @shahzen2: And started using Gemini.
+       @r4p1dx: I know you will install it again. Then you will install it again
+
+[49] @fragment0606 | 2026-03-06
+    想詢問廣大的脆友🥹
+Chat GPT跟 Gemini大家比較推薦哪一個？
+
+目前我是用Chat GPT 的 Plus 方案
+但有點在想要不要換看看Gemini
+想聽聽大家的使用心得～
+    ❤ 4  💬 13  🔁 0
+    🔗 https://www.threads.com/@fragment0606/post/DVigQiBjx7v
+    ── 留言 (8 則) ──
+       @yo._.0101: 目前是有訂閱gpt 30美元的 但漸漸的不知道為什麼…我跑去用gemini免費版了🤣  結果我就變成大盤子，扣款的不用一直用免費的  一方面可能是gpt太多表情
+       @fragment0606: 我是不懂就問的人 所以選不出來哪一個比較好⋯ 有時候也會聊天～～之類的
+       @yo._.0101: 反正我是覺得…兩種價格都是30美元，你可以選擇先訂閱其中一個，下個月再換另一個！  補充 google的我記得還有雲端容量加大之類的優惠
+       @spw88x: 如果你是一個學生我會建議你拿gemini
+       @fragment0606: 不是學生～平常就是不懂就問的習慣然後修改一些文字資料
+       @hsu2018.tw: ChatGpt嗎⋯⋯ 就是會常常 「你不是～啪啦啪啦啪～ 而是～扒拉扒拉～ —— 我在 」  (超級公式化的回應） 4o之後就棄chatgpt很久了🤣 用其他家
+       @alicejoliana1: GPT 曾經幫助我解決了不少問題，但不知為什麼，最近變得越來越愛說教。
+       @yjh.cgu11081012: 看你用途是什麼？如果是你說的稍微修改文字。那我覺得兩個的免費版都可以。 ChatGPT 5.4T剛上，我個人覺得適合長文用戶。 Gemini 對比資料會比Cha
+
+[50] @maxair_47 | 2026-02-23
+    現在大家訂閱是選Gemini 還是ChatGPT?
+
+我現在是用GPT 但是有點想跳槽…
+
+有沒有人可以給點意見？
+    ❤ 133  💬 75  🔁 0
+    🔗 https://www.threads.com/@maxair_47/post/DVFVtUAgdCR
+    ── 留言 (10 則) ──
+       @chunghan1025: 如果你只是在幫助思考跟問答比較多，其實兩個都可以，除非你的問題非常專業或深度。我是兩個都有用，因為兩個各有他的強項：ChatGPT 在長期專案整理、反覆修改、產
+       @2d_origin_12: 我很常用Gemini  最大的困擾是根本大說謊家 每個他給的資訊都要反覆求證 愛編故事然後提供錯誤建議 很煩
+       @b296a080: 對！查旅遊資訊一直推已經結束營業的餐廳很煩
+       @__1xiannnn: 昨天滑到一篇脆是說Gemini會自己編資料來源，簡單來說就是資料來源不確實不正確，所有要做資料的話還是以GPT會好一些
+       @pearl_go13: 我現在喜歡Gemini， ChatGpt對我來說太T人？ 一直在糾正和否定我的想法， 導致我一直在和他吵架🤣🤣  Gemini 就很F人，知道我在說什麼， 會先
+       @ijoy_an930: 已經換Gemini了，退坑ChatGpt，GPT連星期幾、今天日期基本東西都能回答錯誤，讓我覺得很爛
+       @uncle.sblack: 我覺得chatgpt、gemini、claude、美國御三家、同樣的問題、三家都問看看、三家回答的個性都不太一樣
+       @m.s_8888y: 2個都用  gpt 解決工作、排流程 …比較複雜的問題 Gemini用來做圖
+       @sting.122: 如同前一個網友說的 需要看你的用途 像我現在主要是轉戰的Gemini 了 因為整合Google 系列的很好用 例如叫它幫我新增行程到日曆上這種的 還有生成圖片的
+       @yinchi28: 看妳的用途，文字編輯邏輯和前後文脈絡上，目前大家比較起來還是GPT偏優勢，但因為我需要的是更廣度的整合，而且我本來就比較習慣 GOOGLE 的邏輯，因此去年底試
+
+[51] @stock_pigeon_ | 2026-03-03
+    靠有人Gemini也壞掉嗎 我要瘋了
+    ❤ 28  💬 11  🔁 0
+    🔗 https://www.threads.com/@stock_pigeon_/post/DVa_XfHgVKI
+    ── 留言 (1 則) ──
+       @rungehsieh: 我今天設定PRO，好像都無法成功，都先設定【思考型】。
+
+[52] @___yabi___ | 2026-02-17
+    最近看到Gemini功能介紹，真的覺得太強大了，有在考慮是否要花錢升級
+
+你正在用Gemini還是ChatGPT呢?
+    ❤ 12  💬 17  🔁 0
+    🔗 https://www.threads.com/@___yabi___/post/DU3NbNxEyFm
+    ── 留言 (8 則) ──
+       @coachrickytw: ChatGPT跳Gemini，太萬用了～
+       @partner_by_closure: Gemini：收集資料、演算法、商務 Chatgpt：正義小超人、心裡諮商師，接住你
+       @jslogan.tw: 我兩個都有訂～看你的抽象思考需要程度，例如較複雜的概念或創意，個人體感是ChatGPT理解力較好，最近覺得Gemini開始幻覺度提升，還在觀察中
+       @davepoon128: Gemini好用， 生成圖效果最好￼。 最好不要￼用￼Microsoft Copilot，真的不怎麼好用😅
+       @a78945622: 我用gemini花了兩天左右 寫了一個工作可以用的程式😂 免費版而已 我不確定付費的話 程式碼會不會更少bug
+       @jiayi730818: 個人覺得Gemini好用很多 升級後最近嘗試做了紀錄寵物的app🥰
+2026-03-09 16:44:09 [INFO] 結果已儲存至：output/threads_AI_20260309_164409.json
+2026-03-09 16:44:10 [INFO] ============================================================
+2026-03-09 16:44:10 [INFO] 系統資源狀態
+2026-03-09 16:44:10 [INFO]   記憶體使用: 44.5% (3508MB / 7886MB)
+2026-03-09 16:44:10 [INFO]   可用記憶體: 4377MB
+2026-03-09 16:44:10 [INFO]   CPU 使用率: 6.6%
+2026-03-09 16:44:10 [INFO] ============================================================
+2026-03-09 16:44:10 [INFO] 任務執行完成
+2026-03-09 16:44:10 [INFO] ============================================================
+       @learning_with_lifetime: 協助通過google學生驗證，完全相同的GEMINI PRO方案內容，只要官方售價的三折  https://bald-squid-755.notion.site
+       @mingtong_lin: 請問升級後可以用商品圖生成短影音嗎.謝謝 我也考慮要升級
+
+[53] @yanshan_1314 | 2026-03-02
+    我想問大家大都是用GPT還是Gemini呀？
+    ❤ 5  💬 7  🔁 0
+    🔗 https://www.threads.com/@yanshan_1314/post/DVYxSaMEeel
+
+[54] @edu_til_o_sos | 2026-02-19
+    有沒有人今天Gemini突然先去所有對話紀錄？！ 只剩最近￼￼的兩個對話記錄…
+    ❤ 16  💬 9  🔁 1
+    🔗 https://www.threads.com/@edu_til_o_sos/post/DU6UYCEkXm4
+    ── 留言 (4 則) ──
+       @edu_til_o_sos: 進去看之前的prompt紀錄還在，但是左邊sidebar就全消息了🥲  https://myactivity.google.com/product/gemini
+       @mer.mermaid9527: 一樣😭😭😭😭😭😭 很多重要紀錄沒了😭😭😭😭😭 看Reddit那邊好像也有人是這樣🥲
+       @kimi_5477: 我差不多10幾個工作對話欄全部不見🫠，一個不剩欸
+       @789326._.qwk: 我也是！很奇怪的是用查對話內容就查的到 但左欄就是沒有
+
+[55] @yh.lifestory | 2026-01-15
+    最近買了Gemini pro
+想做些很酷的事情！
+想問大家都用Gemini pro做了什麼？
+讓我來膜拜一下😍
+    ❤ 875  💬 279  🔁 133
+    🔗 https://www.threads.com/@yh.lifestory/post/DThTVdwkn4y
+    ── 留言 (10 則) ──
+       @yh.lifestory: 終於做出了自己想要的酷東西😳😳 ——【小說一鍵影視化】 所謂的ai就是一個可以最大化效率的好幫手 身為小說家，只要把自己的文章丟進去圖就出來的幸福感誰懂😍 寫完
+       @nyanako_0129: 雖然我是用Google AI Studio但都是Gemini  我設定了system instruction（在Gemini App應該是叫Gem）  我輸入了
+       @rabbitpinkpink: 我用google ai studio做了預售屋看房地圖 還用NotebookLM 做了地圖的完整介紹 把2024到目前我看過的預售屋 做成可愛的看房地圖 主要以
+       @kuo4j: https://trip.cjkuo.net/  我做了一個旅遊規劃工具，讓同團的人都可以找到要去哪裡，不用再自己建立網頁  分享一下結果，今年要去胡志明的行程
+       @yen1681228: 我做成影音筆記，主要是國中小學的課程，讓小朋友們學習複習  七上英文 (翰版) Unit 6單字 重點整理 https://youtu.be/hF2mF7ozj
+       @a29769612.1: 可以記錄每場麻將的輸贏 每個人都有記錄 年底可以來好好檢視每個人的戰績🤣🤣
+       @iii.way: 寫了一個app script 讓本來每個月的手動紀錄變成自動
+       @yh.lifestory: 感覺很不錯😍不知道有沒有人可以把信用卡傳訊息過來的金額變成自動記帳 感覺會很方便
+       @yh.lifestory: 其實還好！特價的話跟朋友合買一個月不到100🤣🤣不過也想好好運用 不要白花錢錢
+       @yh.lifestory: 這個！！超級划算的 但就是要揪多一點人 https://www.bnext.com.tw/article/89636/google-ai-pro-annual-
+
+[56] @katrinkels | 2026-03-09
+    The ruler of your 2nd house shows how you actually make money, not just what you value. Your 2nd house is earned income, resources, self-worth, material security. The planet ruling the sign on your 2nd house cusp shows your relationship to money, and the house it's in shows WHERE money flows from. Gemini on the 2nd? Mercury rules your income. Where's your Mercury? If it's in the 9th house, money comes through teaching, publishing, travel, higher education.
+    ❤ 25  💬 9  🔁 2
+    🔗 https://www.threads.com/@katrinkels/post/DVp9KiHDQhr
+    ── 留言 (7 則) ──
+       @katrinkels: You earn through sharing knowledge. If it's in the 11th house, money comes throu
+       @katrinkels: more in my Rulership Oracle! link in bio xx
+       @sabrinasee: My Gemini is on the 2nd and my Mercury is in cancer in the 3rd house. Lol
+       @cait116209: Ruler of my second house is Venus, I have Venus in Scorpio my 3rd house
+       @lauris_aa: Ruler of the 2nd is Mercury in Aquarius 10H
+       @lisa_christine_loves: Hmmm Taurus 2nd 29deg 03 & mercury in Taurus in 1st at almost 29deg ✨Hmmm 🤔🤩
+       @pageofswrds: Jupiter 6H → creating astrological software
+
+[57] @funny.programmer.meme | 2026-03-09
+    ⚡ 模型打架、Agent 上班、巨頭燒錢
+
+🧠 模型軍備競賽
+GPT-5.4 寫碼、推理、Excel 分析全包，網友：這根本是數位同事不是工具。Google Gemini Flash Lite 每百萬 token 只要 $0.25，便宜到像在打折。中國 Qwen 3.5 用 9B 參數幹掉某些 120B 模型，「智能密度」路線正式宣戰。
+大家都在拚：更快、更便宜、更聰明。
+
+---
+
+🤖 Agent 時代真的來了
+LLM 不再只是問答機器，現在是會自主跑任務、調工具、自我驗證的「數位員工」。Claude Opus 4.6 百萬 token 上下文 + 動態推理，一口氣吃掉整本法律文件或巨型 codebase 都不是問題。
+2026 被叫做「代理元年」，這次好像是真的。
+    ❤ 2  💬 1  🔁 0
+    🔗 https://www.threads.com/@funny.programmer.meme/post/DVp3V6qkuJk
+
+[58] @xo_ccxo | 2026-03-09
+    Lowkey wanna host a Gemini meetup in the Bay Area 🤪
+    ❤ 22  💬 4  🔁 0
+    🔗 https://www.threads.com/@xo_ccxo/post/DVpdyqYEeQN
+    ── 留言 (4 則) ──
+       @merely_vee_: Can we have a June vip section.. lol may one’s can be GP
+       @goel_of_yah: That’s sounds nutts! I’m in!
+       @viralvaultllc: Scary, 😝. Coming from a Scorpio
+       @winningwithbrittney_: Haha I would definitely PULL UP!
+
+[59] @bluepoppy.tw | 2026-02-19
+    看脆友找gemini算八字，想說我也來試試，聊到有點想哭
+
+（直擊心靈，已哭😭
+    ❤ 167  💬 17  🔁 1
+    🔗 https://www.threads.com/@bluepoppy.tw/post/DU7GHRHgYR2
+    ── 留言 (7 則) ──
+       @huang.hsiaoyun: Gemini還是要對一下，因為他有時候會解讀的不是很準(￼你基本八字跟十神要對一下），不過你覺得準最重要
+       @bluepoppy.tw: 其實準不準倒是還好🤭 看到別人分享好奇試試。  算出來的運勢沒特別好，但它的文字和用詞適合現在狀態的我，所以才說被療癒到了🥹
+       @momoga0627: Gemini真的很準嗎？我看到覺得好可怕
+       @bluepoppy.tw: 我用這個模板，從脆友處copy來的：  你是頂尖八字大師，幫我分析八字。 出生：X年X月X日 XX:XX時 性別： 請嚴格按八字理論分析，不用顧慮迷信問題。 分
+       @latticelan: 可以再問問流月 這樣比較清楚哪個月該拼事業 哪個月該談戀愛 🙂‍↕️
+       @bluepoppy.tw: 主要是現在人生狀態擺爛中，原本單純的算命變成心靈治療😂  Gemini還是很溫柔的直男😭
+       @latticelan: 算命其實 撇開準不準（給我算準喔！  某方面來說 是個收費很低的精神陪伴呢
+
+=======================================================
+  主題收集報告：「AI」
+=======================================================
+  收集貼文數：59
+  總按讚數  ：29559
+
+  熱門貼文 Top 3：
+  1. @akidu
+     今天讀到最好笑的內容是AI 居然會「偷懶」看狗狗照片。Anthropic 在測試 Claude 3.5 Sonnet的AI Agent 能力時，研究人員發現 A...
+     ❤ 23409  💬 138  🔁 715
+  2. @doraemon_dreamway
+     身為十年網站架設經驗的我 自己用Gemini 3.0 一天做了好十幾個網站生成  下次客戶跟我說… 他只有預算三萬可以做網站時 我會拿Ai做的給他🤣
+     ❤ 1387  💬 82  🔁 4
+  3. @xingweian999
+     賈伯斯預見人工智慧的未來，所以他生前最後收購了Siri， 但他的後繼者卻無能維持他的洞見。Siri現在根本不能算人工智能， 只能算語音助理。 而且非常的低效。
+     ❤ 1065  💬 27  🔁 3
+=======================================================
+
+  完整結果已儲存：output/threads_AI_20260309_164409.json

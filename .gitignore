@@ -1,0 +1,12 @@
+venv/
+  __pycache__/
+  .env
+  *.db
+  logs/
+  output/
+  output_reply/
+  output_reply_T/
+  output_taipei/
+  profiling_reports/
+  *.log
+  *.tar.gz

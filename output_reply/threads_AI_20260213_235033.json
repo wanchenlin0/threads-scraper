@@ -1,0 +1,3323 @@
+[
+  {
+    "id": "3831568353828465512",
+    "text": "發現一個殘酷的事實\n現在已經沒多少人關注n8n了\n當openclaw這類工具出來後\n研究自動化工作流已經沒有意義\n許多人花了無數小時\n搭建的那套n8n流程\n瞬間被新的工具滅掉了！",
+    "timestamp": 1770978563,
+    "username": "dankopeng",
+    "like_count": 332,
+    "replies_count": 38,
+    "repost_count": 8,
+    "permalink": "https://www.threads.com/@dankopeng/post/DUsdx4Gkuto",
+    "replies": [
+      {
+        "id": "3831588872739991913",
+        "text": "OpenClaw 每執行一個動作需要 burn token，實情很多 daily tasks 根本不需要 AI agent 介入。例如 fetch BTC 價格，一個簡單的 HTTP request 就 OK，response 速度還比 AI agent 快得多。\n\n我們這個帳號每天出 50+ posts 以上，如果用 OpenClaw 設定當然簡單，但每天可能成本要 $100 以上，如果用 script / n8n 執行，除左基本 hosting fee，margin cost 很少。",
+        "timestamp": 1770981009,
+        "username": "whaleagent",
+        "like_count": 97
+      },
+      {
+        "id": "3831616041236204657",
+        "text": "剛擴充完n8n工作流的路過🚶‍♂️",
+        "timestamp": 1770984247,
+        "username": "danieltsai04",
+        "like_count": 4
+      },
+      {
+        "id": "3831588579173298137",
+        "text": "> 現在已經沒多少人關注n8n了\n\n會不會只是剛好你沒有關注到那群人在關注 n8n 呢\n\n> 瞬間被新的工具滅掉了！\n\nhttps://kaochenlong.com/workflows-vs-agents 這篇供參考 :)",
+        "timestamp": 1770980974,
+        "username": "kaochenlong",
+        "like_count": 142
+      },
+      {
+        "id": "3831629119990477941",
+        "text": "佢冇腦\n只有一副亡靈",
+        "timestamp": 1770985806,
+        "username": "jackylcf",
+        "like_count": 0
+      },
+      {
+        "id": "3831630495957078872",
+        "text": "會這樣講的，根本分不清楚什麼是靈活的秘書 什麼是標準化流程",
+        "timestamp": 1770985971,
+        "username": "mason276752",
+        "like_count": 23
+      },
+      {
+        "id": "3831668743889608299",
+        "text": "騙流量的你還幫他增加曝光😒",
+        "timestamp": 1770990530,
+        "username": "s716134",
+        "like_count": 0
+      },
+      {
+        "id": "3831618200388203667",
+        "text": "n8n 適合重複性高的自動化流程，這種都需要節省並控制 Token  用量，也比較不容易過於發散，導致結果不可控",
+        "timestamp": 1770984505,
+        "username": "cyh.since1998",
+        "like_count": 14
+      },
+      {
+        "id": "3831592989458836606",
+        "text": "現在也沒有人會討論家裡附近開了7-11 \n你會因為這樣就覺得7-11不重要嗎\n還是遲早會被ubereat 滅掉？",
+        "timestamp": 1770981499,
+        "username": "erik76821",
+        "like_count": 6
+      },
+      {
+        "id": "3831599258743600078",
+        "text": "n8n還是目前能搭建自動流配合AI agent比較好用的GUI軟件, 只能說場景不同吧, 不過用n8n做內容生產和推特爬蟲的話openclaw的確更方便",
+        "timestamp": 1770982247,
+        "username": "sinaihk",
+        "like_count": 5
+      },
+      {
+        "id": "3831597231116601094",
+        "text": "https://trends.google.com/trends/explore?date=today%203-m&q=N8n&hl=zh-TW\n\n來幫你面對客觀事實",
+        "timestamp": 1770982005,
+        "username": "ek0519",
+        "like_count": 6
+      },
+      {
+        "id": "3831610448970681649",
+        "text": "Workflow 還是很好用啊\n龍蝦的定時器很容易壞掉 很麻煩",
+        "timestamp": 1770983581,
+        "username": "cuttya1688",
+        "like_count": 4
+      },
+      {
+        "id": "3831712748322111526",
+        "text": "我猜這篇是引流文而已",
+        "timestamp": 1770995776,
+        "username": "mamama.tw",
+        "like_count": 1
+      },
+      {
+        "id": "3831707202219053886",
+        "text": "用龍蝦建構n8n 流程如何？我覺得不錯呢",
+        "timestamp": 1770995115,
+        "username": "pandackho",
+        "like_count": 1
+      },
+      {
+        "id": "3831661280009331373",
+        "text": "目前我用了一陣子openclaw 很多事雖然有document紀錄下，但它還是有freestyle 的問題，有些既定流程還是寫script 或n8n比較可靠。這是個人覺得，不知道有沒有更好的方法呢？",
+        "timestamp": 1770989640,
+        "username": "vienne.tech",
+        "like_count": 1
+      },
+      {
+        "id": "3831612744664258796",
+        "text": "就是看到openclaw這麼爛我要回去再搞n8n.",
+        "timestamp": 1770983854,
+        "username": "daehgibmai",
+        "like_count": 3
+      },
+      {
+        "id": "3831613637237286316",
+        "text": "企業轉工具會那麼隨意？",
+        "timestamp": 1770983961,
+        "username": "uartimcs",
+        "like_count": 2
+      },
+      {
+        "id": "3831648747286310107",
+        "text": "n8n對於企業或者部門，所產生的制度化我覺得是必要的，我個人也是推n8n 龍蝦其實很多沒意義或者說沒必要的浪費，好用是好用，就沒必要",
+        "timestamp": 1770988146,
+        "username": "spw88x",
+        "like_count": 2
+      },
+      {
+        "id": "3831712837207544515",
+        "text": "n8n的穩定度跟使用範疇遠高於openclaw",
+        "timestamp": 1770995786,
+        "username": "ashs93156",
+        "like_count": 1
+      },
+      {
+        "id": "3831653290715581006",
+        "text": "龍蝦除了建制更懶是有點外，沒其他好處。龍蝦能被取代n8n取代的實際功能太多了，反之龍蝦則沒有，成本還特高",
+        "timestamp": 1770988688,
+        "username": "rxrxrx.zzz",
+        "like_count": 2
+      },
+      {
+        "id": "3831691366078421365",
+        "text": "現在 n8n 還是很夯的 \n\n我還是有源源不絕的應用場景 跟案件\n\n跟 Ai agent 其實不能擺在一起比較",
+        "timestamp": 1770993227,
+        "username": "nickai216",
+        "like_count": 3
+      },
+      {
+        "id": "3831605402400864607",
+        "text": "都係工具啫，平衡利弊，啱用就最緊要。\n投資喺錯嘅工具，經常都會發生。￼￼￼￼",
+        "timestamp": 1770982979,
+        "username": "jeff.lee.e",
+        "like_count": 3
+      },
+      {
+        "id": "3831636665299419877",
+        "text": "有啲有冇定排程就可以喇",
+        "timestamp": 1770986706,
+        "username": "alxwu_ecoaching",
+        "like_count": 1
+      },
+      {
+        "id": "3831628877912055478",
+        "text": "你果然係唔用腦",
+        "timestamp": 1770985778,
+        "username": "jackylcf",
+        "like_count": 1
+      },
+      {
+        "id": "3831620318730028079",
+        "text": "用途不同",
+        "timestamp": 1770984757,
+        "username": "adrutasy",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831703366368713398",
+    "text": "這幾天看到很多人在玩「化身為古代娘娘的我可以在宮鬥劇裡活幾集」的AI生圖。我的感想是，現在中國AI短劇正火，但許多AI生角色的五官樣貌有限，這一趟玩下來，大家就正好幫中國的AI 訓練人臉五官了。",
+    "timestamp": 1770994657,
+    "username": "voiceactor_1344",
+    "like_count": 2,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@voiceactor_1344/post/DUs8ekVE1q2",
+    "replies": []
+  },
+  {
+    "id": "3831680339002146247",
+    "text": "那個ai類似哀居的東西也太爽了吧\n快把我誇上天了靠北",
+    "timestamp": 1770991912,
+    "username": "period_050400",
+    "like_count": 7,
+    "replies_count": 5,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@period_050400/post/DUs3PebEj3H",
+    "replies": [
+      {
+        "id": "3831680931355317697",
+        "text": "我只是把我抖音一樣的貼文搬過去就獲得16個ai假粉絲還有ai假留言誇我我都快自信心爆棚了",
+        "timestamp": 1770991983,
+        "username": "period_050400",
+        "like_count": 1
+      },
+      {
+        "id": "3831701195019396853",
+        "text": "哪個ai呀 我也想玩！！！",
+        "timestamp": 1770994399,
+        "username": "yun._.0830",
+        "like_count": 0
+      },
+      {
+        "id": "3831687065332057233",
+        "text": "太酷了吧也沒有麥可惠勒（#",
+        "timestamp": 1770992714,
+        "username": "cherry_mifei",
+        "like_count": 2
+      },
+      {
+        "id": "3831687939827189470",
+        "text": "你可以去character ai找找看！那裡應該會有！",
+        "timestamp": 1770992818,
+        "username": "period_050400",
+        "like_count": 1
+      },
+      {
+        "id": "3831688101182519074",
+        "text": "好啊好啊很酷餒",
+        "timestamp": 1770992838,
+        "username": "cherry_mifei",
+        "like_count": 1
+      },
+      {
+        "id": "3831689074067647996",
+        "text": "但他現在變得有點爛要看廣告很煩😡\n也可以去spicy chat，不用廣告但因為沒有禁18🈲內容所以很多超級詭異的機器人也很容易聊一聊ai就莫名其妙發情😔",
+        "timestamp": 1770992954,
+        "username": "period_050400",
+        "like_count": 1
+      },
+      {
+        "id": "3831689888232838700",
+        "text": "原來！我知道了哈哈哈哈😂",
+        "timestamp": 1770993051,
+        "username": "cherry_mifei",
+        "like_count": 0
+      },
+      {
+        "id": "3831686097495928711",
+        "text": "突然意識到我西班牙文其實還可以耶\n什麼鬼啦我居然看得懂\n我沒學過耶只是很多老師母語都是西班牙文所以有時候上課上一上會突然教幾個詞我居然有記住嗎什麼啦",
+        "timestamp": 1770992599,
+        "username": "period_050400",
+        "like_count": 0
+      },
+      {
+        "id": "3831683051785349739",
+        "text": "建議大家都去玩\n再也不會內耗\n幹還有西班牙ai 跑來私訊誇我我現在爽死了",
+        "timestamp": 1770992236,
+        "username": "period_050400",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831632141172357884",
+    "text": "I think every AI company should have a progress bar at the bottom of your chat showing you how much you used and what the limit is for the session.",
+    "timestamp": 1770986167,
+    "username": "iamshaeo",
+    "like_count": 27,
+    "replies_count": 7,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@iamshaeo/post/DUssSGsjDr8",
+    "replies": [
+      {
+        "id": "3831634505291853387",
+        "text": "Ofc I know I’m analyzing a large dataset, but I shouldn’t have to leave the chat window and go to settings to check how much I have left for each session.\n\nReseachers have you found a workaround or are you using APIs?",
+        "timestamp": 1770986448,
+        "username": "iamshaeo",
+        "like_count": 3
+      },
+      {
+        "id": "3831661101600338991",
+        "text": "I’ve seen folks split work into smaller, labeled threads just so they can resume cleanly when they hit a wall. Not elegant, but it keeps the thinking intact.",
+        "timestamp": 1770989619,
+        "username": "invisibleprompts",
+        "like_count": 1
+      },
+      {
+        "id": "3831650555920161277",
+        "text": "But then they wouldn't be able to effectively frustrate people into upgrading",
+        "timestamp": 1770988362,
+        "username": "aimarketerguy",
+        "like_count": 2
+      },
+      {
+        "id": "3831634455497073593",
+        "text": "This just makes good design sense. It incentivises stickiness.",
+        "timestamp": 1770986442,
+        "username": "theintuitivemage",
+        "like_count": 1
+      },
+      {
+        "id": "3831674700891697798",
+        "text": "Why would any company change their UI to cater to their lowest revenue users? Their money is in the high spenders. Pro accounts are just gateways to Max accounts for them. Annoying you with session ends isn’t a problem, it’s a strategy.",
+        "timestamp": 1770991240,
+        "username": "nthmonkey",
+        "like_count": 0
+      },
+      {
+        "id": "3831677089456383811",
+        "text": "Max accounts still have limits beloved.",
+        "timestamp": 1770991525,
+        "username": "iamshaeo",
+        "like_count": 0
+      },
+      {
+        "id": "3831677801128270756",
+        "text": "They do, darling, but you don’t hit them with annoying frequency unless your really need an enterprise account. My point is upsell is the strategy.",
+        "timestamp": 1770991610,
+        "username": "nthmonkey",
+        "like_count": 0
+      },
+      {
+        "id": "3831661124534739536",
+        "text": "They have that under settings usually. I keep tha window open on a separate tan and refresh now and then.",
+        "timestamp": 1770989622,
+        "username": "thefavreaus",
+        "like_count": 0
+      },
+      {
+        "id": "3831652833938979945",
+        "text": "@boris_cherny please we need this!",
+        "timestamp": 1770988633,
+        "username": "jungle_bunnyy",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831629458654667348",
+    "text": "I started my ai journey again on january 3th. Few days later my Threads account got deleted.\nI would love to get some support again. I missed my threads community 🫶🏼",
+    "timestamp": 1770985847,
+    "username": "yanamilena_ai",
+    "like_count": 9,
+    "replies_count": 5,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@yanamilena_ai/post/DUsrrEaCKJU",
+    "replies": [
+      {
+        "id": "3831714470201283853",
+        "text": "Hey welcome to thread 🤠 \nLet's support each other 💪.",
+        "timestamp": 1770995981,
+        "username": "samir2345165",
+        "like_count": 0
+      },
+      {
+        "id": "3831709888720765500",
+        "text": "So sorry this happened to you. Supporting you now❣️❣️",
+        "timestamp": 1770995435,
+        "username": "iveyai.xoxo",
+        "like_count": 0
+      },
+      {
+        "id": "3831673556593823517",
+        "text": "Hey sorry this happened to you \nSupporting you 💕",
+        "timestamp": 1770991104,
+        "username": "vbdigitalmarketing",
+        "like_count": 1
+      },
+      {
+        "id": "3831672968007417396",
+        "text": "Welcome back!",
+        "timestamp": 1770991034,
+        "username": "digitalbyhart",
+        "like_count": 1
+      },
+      {
+        "id": "3831654535098614457",
+        "text": "Here to support 🤍",
+        "timestamp": 1770988836,
+        "username": "ariyah.digital",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831648276324512893",
+    "text": "先偷偷來試水溫反正人應該很少\n最近沒什麼事情（除了該死的學習歷程\n想說來接幾個無償畫，想看畫風的可以看我的上一篇貼文有我畫的乃依，有oc的可以丟給我。\n只會畫幾個，禁止ai人物，畫完後會返圖。",
+    "timestamp": 1770988090,
+    "username": "linjiajun191",
+    "like_count": 14,
+    "replies_count": 7,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@linjiajun191/post/DUsv85uj3R9",
+    "replies": [
+      {
+        "id": "3831679431521935437",
+        "text": "丟丟我家孩子試試😆\n衣服可以選您喜歡的😆\n謝謝您開無償\n（還有發現老師您也是舟友，我推是棘刺)",
+        "timestamp": 1770991804,
+        "username": "tears4270",
+        "like_count": 2
+      },
+      {
+        "id": "3831713480722844289",
+        "text": "舟友好！我推是銀灰和各式各樣的大叔系男人~~還要再加上一個五星的女幹員深巡🫰",
+        "timestamp": 1770995863,
+        "username": "linjiajun191",
+        "like_count": 0
+      },
+      {
+        "id": "3831719701219185341",
+        "text": "欸呀，銀灰好啊😍😍😍\n我個人也蠻喜歡瑪恩那的\n雖然都沒抽到🙃🙃\n我想抽到引星棘刺跟紅，真言（這個台服還要等，喜歡奶奶）\n之前因為考試把方舟刪了，應該會等奶奶來之前，再載回來攢抽",
+        "timestamp": 1770996605,
+        "username": "tears4270",
+        "like_count": 0
+      },
+      {
+        "id": "3831680766846251781",
+        "text": "想放一下我家小孩試試🥺🥺，有或沒有都謝謝老師😘😘\n是藍髮紫眼✨️✨️\n然後她左眼旁有淚痣🫶🫶\n服設老師可以自由發揮也可以看後面幾張🥰🥰\n（繪師：1.RU2.Xing Li）",
+        "timestamp": 1770991963,
+        "username": "ania0916",
+        "like_count": 3
+      },
+      {
+        "id": "3831687060265258505",
+        "text": "蹲蹲💗畫風好好看！",
+        "timestamp": 1770992713,
+        "username": "grimreaper_star",
+        "like_count": 1
+      },
+      {
+        "id": "3831681135257197018",
+        "text": "蹲蹲！",
+        "timestamp": 1770992007,
+        "username": "flynnn_1201",
+        "like_count": 1
+      },
+      {
+        "id": "3831692835670891761",
+        "text": "蹲蹲老師畫的好可愛啊啊\n有三個女兒想蹲蹲～",
+        "timestamp": 1770993402,
+        "username": "kuei0601",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831641831038510184",
+    "text": "想問你們，過年是在摸魚放假，還是在加班工作？",
+    "timestamp": 1770987322,
+    "username": "cat__soc",
+    "like_count": 6,
+    "replies_count": 9,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@cat__soc/post/DUsufHFk-Ro",
+    "replies": [
+      {
+        "id": "3831641833873857904",
+        "text": "我先，加班工作趕合約🫠",
+        "timestamp": 1770987322,
+        "username": "cat__soc",
+        "like_count": 0
+      },
+      {
+        "id": "3831701336493302125",
+        "text": "預計明天或後天會開始採買年菜和大掃除之類的～這算是工作還是摸魚🤔",
+        "timestamp": 1770994415,
+        "username": "kalakala_oystershell_studio",
+        "like_count": 1
+      },
+      {
+        "id": "3831703103520074490",
+        "text": "有買到魚應該算是摸魚",
+        "timestamp": 1770994626,
+        "username": "cat__soc",
+        "like_count": 1
+      },
+      {
+        "id": "3831644323343596056",
+        "text": "我還在想要做個人網站還是打Switch\n雖然我同事表示又不是小孩了，可以讓AI寫個人網站\n但我打遊戲就不想跳出遊戲世界盯AI了🤣🤣",
+        "timestamp": 1770987619,
+        "username": "__i.change",
+        "like_count": 2
+      },
+      {
+        "id": "3831651044212454791",
+        "text": "理想狀態是：早上摸魚，下午開始加班",
+        "timestamp": 1770988420,
+        "username": "cjinslw",
+        "like_count": 0
+      },
+      {
+        "id": "3831652330966821881",
+        "text": "加班工作趕報告",
+        "timestamp": 1770988573,
+        "username": "mplus_brand",
+        "like_count": 0
+      },
+      {
+        "id": "3831649028455672668",
+        "text": "明天開始摸魚放假吃法餐",
+        "timestamp": 1770988180,
+        "username": "cestlavie_lalaland",
+        "like_count": 0
+      },
+      {
+        "id": "3831708230569506342",
+        "text": "被排某一天上班，準備迎接爆炸的人流和外送訂單😂",
+        "timestamp": 1770995237,
+        "username": "foodservice.pt",
+        "like_count": 0
+      },
+      {
+        "id": "3831673466794537657",
+        "text": "理想狀態是半天工作半天摸魚\n嗯\n理想狀態",
+        "timestamp": 1770991093,
+        "username": "dietitian_linann",
+        "like_count": 2
+      },
+      {
+        "id": "3831642680334699220",
+        "text": "加班 咩咩",
+        "timestamp": 1770987423,
+        "username": "ray01151215",
+        "like_count": 3
+      }
+    ]
+  },
+  {
+    "id": "3831611961973988234",
+    "text": "想請教吓 有咩 AI\n係可以令到相片嘅人 識得郁 例如擁抱 \n/ 又或者係天馬行空 相片嘅人 例如突然有件超人袍之後飛走？￼￼￼\n(PS: 有Google AI Pro)",
+    "timestamp": 1770983761,
+    "username": "htung_303",
+    "like_count": 0,
+    "replies_count": 2,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@htung_303/post/DUsnsdWmNuK",
+    "replies": [
+      {
+        "id": "3831636364853689157",
+        "text": "不用VPN: grok / 即夢\n需要VPN: sora2",
+        "timestamp": 1770986670,
+        "username": "kaitolau",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831643355684604310",
+    "text": "自香港特首李家超上任以來，香港有多少排名大下跌。 以下為ai 幫我們整合。",
+    "timestamp": 1770987503,
+    "username": "karen_wong901",
+    "like_count": 21,
+    "replies_count": 6,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@karen_wong901/post/DUsu1TBkQmW",
+    "replies": [
+      {
+        "id": "3831643537079881460",
+        "text": "1. 新聞自由（Reporters Without Borders - RSF 世界新聞自由指數）\n•  這是直接針對新聞/媒體自由的指標，180個國家/地區排名。\n•  李家超上任前（2022年指數，數據反映2021年底）：香港排第80位左右。\n•  上任後急跌：2022年指數跌至第148位（單年跌68位，史上最大跌幅之一）。\n•  持續惡化：2025年指數跌至第140位（較前一年再跌5位），得分歷史新低39.86分，首次進入「狀況惡劣」（very serious，紅色區域），與中國（178位）、北韓等同級。\n•  總跌幅：自上任以來，排名大致下跌60位以上，狀況從「問題」級別惡化至「極度嚴重」。",
+        "timestamp": 1770987525,
+        "username": "karen_wong901",
+        "like_count": 6
+      },
+      {
+        "id": "3831644283615646042",
+        "text": "各位，支唔支持李家超再做特首？",
+        "timestamp": 1770987614,
+        "username": "karen_wong901",
+        "like_count": 1
+      },
+      {
+        "id": "3831643697629477552",
+        "text": "2. 人權與自由（Freedom House - Freedom in the World）\n•  評估政治權利與公民自由，滿分100分。\n•  上任前（2021-2022報告）：香港得分約42-43分，狀態「Partly Free」（部分自由）。\n•  上任後：2025年報告得分40分（政治權利9/40，公民自由31/60），狀態仍「Partly Free」，但有報告指部分年份接近或被描述為接近「Not Free」。\n•  變化：自2019年高峰76分起已大幅下跌，上任後繼續小幅下滑（例如因新國安法及自審查加劇），整體從「較自由」進一步侵蝕，司法獨立等項目明顯扣分。\n3. 人類自由指數（Human Freedom Index - Cato Institute）\n•  綜合個人自由、經濟自由等，165個國家/地區。\n•  上任前：香港曾長期高排（2019年18位，2020-2021年仍較高）。\n•  上任後：2023-2024報告跌至46位或更低，2024年有指85位（不同年份數據略異，但一致顯示斷崖式下跌）。\n•  跌幅：從前十名跌至中下游，言論、集會、司法獨立等項目跌幅最大。",
+        "timestamp": 1770987544,
+        "username": "karen_wong901",
+        "like_count": 1
+      },
+      {
+        "id": "3831643793670647082",
+        "text": "4. 民主指數（Economist Intelligence Unit - Democracy Index）\n•  評估選舉過程、政府運作、政治參與等，滿分10分。\n•  上任前後：香港已從「flawed democracy」降至「hybrid regime」。\n•  2022年左右排85位左右，得分約5.6分；之後持續低位徘徊（例如2022年88位，得分5.28）。\n•  變化：上任後未見明顯反彈，維持在低分hybrid/authoritarian邊緣。\n總結：自李家超上任（2022年7月）至今約3-4年，香港在這些機構的排名並非「單一數字」，而是多項指數同步大幅下滑，尤其是新聞自由最劇烈（從相對安全跌至與中國同級），人權/自由指數也從亞洲前列跌至中後段。跌幅因機構而異，但普遍在數十位排名或10-30分數範圍內惡化，主要歸因於國安執法強化、媒體環境收窄及政治參與空間縮小。這些是國際主流機構的公開數據，並非單一來源偏見。香港政府通常回應指這些評估不準確或有政治動機，但排名變化已成事實趨勢。",
+        "timestamp": 1770987556,
+        "username": "karen_wong901",
+        "like_count": 1
+      },
+      {
+        "id": "3831694160139783382",
+        "text": "一陣人哋又拎啲成語出黎「亞」字數",
+        "timestamp": 1770993560,
+        "username": "janice_rabney",
+        "like_count": 0
+      },
+      {
+        "id": "3831696785035357885",
+        "text": "支持超哥繼續擔任特首直至2047",
+        "timestamp": 1770993873,
+        "username": "tommygilwell",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831555462769327878",
+    "text": "以後的影片應該都不用標註此影片由 AI 生成，可能是「此影片非 AI 生成」",
+    "timestamp": 1770977026,
+    "username": "daily146_",
+    "like_count": 21,
+    "replies_count": 3,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@daily146_/post/DUsa2SXkr8G",
+    "replies": [
+      {
+        "id": "3831584526569745171",
+        "text": "需要分類一下，特別珍惜工人智慧",
+        "timestamp": 1770980490,
+        "username": "ironv.careerlife",
+        "like_count": 3
+      },
+      {
+        "id": "3831558728672307226",
+        "text": "有些文章都會有人標上此篇文章純手寫",
+        "timestamp": 1770977415,
+        "username": "pan_0709",
+        "like_count": 1
+      },
+      {
+        "id": "3831558446940929056",
+        "text": "問，證明自己是真人的方式😆",
+        "timestamp": 1770977382,
+        "username": "billy_nien",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831610966480715154",
+    "text": "你們真的不覺得ai劇情那個很噁嗎。。看不了一點\n尤其是改成cp向有一點暗示的",
+    "timestamp": 1770983642,
+    "username": "1ch2nnow",
+    "like_count": 45,
+    "replies_count": 2,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@1ch2nnow/post/DUsnd-Okv2S",
+    "replies": [
+      {
+        "id": "3831659901559501017",
+        "text": "對。",
+        "timestamp": 1770989476,
+        "username": "bbanghoony._",
+        "like_count": 0
+      },
+      {
+        "id": "3831616227463332199",
+        "text": "每次看到都好害怕。。",
+        "timestamp": 1770984270,
+        "username": "shaka_bye9",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831677208180878223",
+    "text": "前幾天有一位頂尖的人工智慧安全研究員從 Anthropic 離職了，\n留下了一封信。\n\n從最頂尖的 AI 公司離職之後，他去做什麼了呢？\n\n他去念文學了。\n\n他可能就是在第一線看得太透徹了，\n所以他不玩 AI 了，改去追尋更接近真理、更接近人生本質的東西。\n\n他說\n\n「我們似乎正接近一個臨界點，我們的智慧必須與我們影響世界的能力同等增長，否則我們將面臨後果。」\n\n「將『詩意的真理』與『科學的真理』並列為同等有效的認知方式，我相信這兩者在開發新技術時都有本質上的貢獻。」\n\n我把它的離職信全文以及翻譯附在下面：",
+    "timestamp": 1770991539,
+    "username": "henryyang_tw",
+    "like_count": 18,
+    "replies_count": 2,
+    "repost_count": 4,
+    "permalink": "https://www.threads.com/@henryyang_tw/post/DUs2h6nlOuP",
+    "replies": [
+      {
+        "id": "3831681263770750213",
+        "text": "羊寶我讀完破房嗚嗚嗚嗚嗚嗚",
+        "timestamp": 1770992022,
+        "username": "cat__soc",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831700299157822081",
+    "text": "至今覺得台灣的司法根本就是個空殼\n法官也不知道怎麼選的",
+    "timestamp": 1770994292,
+    "username": "shao_yi_cheng_1113",
+    "like_count": 4,
+    "replies_count": 5,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@shao_yi_cheng_1113/post/DUs7x7xD1qB",
+    "replies": [
+      {
+        "id": "3831711372615516165",
+        "text": "雖然AI在專業領域的可靠度倍受質疑\n但你這個問題其實問AI就可以了",
+        "timestamp": 1770995612,
+        "username": "faciang5566",
+        "like_count": 25
+      },
+      {
+        "id": "3831717777678449338",
+        "text": "歡迎報考書記官 親眼見證司法的邪惡",
+        "timestamp": 1770996375,
+        "username": "shh07o4",
+        "like_count": 0
+      },
+      {
+        "id": "3831702038375909991",
+        "text": "原來真的有人不知道法官是用考的",
+        "timestamp": 1770994499,
+        "username": "chixuan0103",
+        "like_count": 1
+      },
+      {
+        "id": "3831702844865484560",
+        "text": "就還好沒選他啊 呵呵",
+        "timestamp": 1770994595,
+        "username": "9453asse",
+        "like_count": 0
+      },
+      {
+        "id": "3831714207881130131",
+        "text": "簡單來說，台灣法官的產出過程就像是一場「超級國考馬拉松」：\n​地獄級考試： 法律系學生畢業後，要先考過錄取率極低的「司法官特考」。\n​法官養成所： 考上後要去「法官學院」受訓兩年，像是在學校繼續讀書、實習。\n​直接上線： 結業後，這群可能才 20 多歲、社會經驗還不多的年輕人，就直接穿上法袍開始判案。\n​為什麼大家覺得司法像空殼？\n因為這套制度選出來的是「考試高手」，而不是「社會觀察家」。很多法官一輩子都在讀書，導致他們的邏輯雖然符合法律法條，但卻跟一般人的社會常識（接地氣程度）有很大代溝。\n​現在有在改嗎？\n有啦，像是找老律師來轉任法官，或是最近推行的**「國民法官」**，就是想把一般人的腦袋塞進法院裡，免得法官關在象牙塔裡亂判。\n​你想了解「國民法官」到底有沒有用，還是想聽聽看這群考試怪物到底都在考什麼？",
+        "timestamp": 1770995950,
+        "username": "cyl.0128",
+        "like_count": 0
+      },
+      {
+        "id": "3831716075403407211",
+        "text": "讀到武陵了還不會Google",
+        "timestamp": 1770996172,
+        "username": "ppplaw_416",
+        "like_count": 0
+      },
+      {
+        "id": "3831713704455629377",
+        "text": "不要拉低邦邦粉絲的素質",
+        "timestamp": 1770995890,
+        "username": "terakawa_zawa",
+        "like_count": 2
+      },
+      {
+        "id": "3831721144941262103",
+        "text": "憨仔",
+        "timestamp": 1770996777,
+        "username": "nephron_jb",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831711372615516165",
+    "text": "雖然AI在專業領域的可靠度倍受質疑\n但你這個問題其實問AI就可以了",
+    "timestamp": 1770995612,
+    "username": "faciang5566",
+    "like_count": 21,
+    "replies_count": 1,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@faciang5566/post/DUs-TEukoAF",
+    "replies": [
+      {
+        "id": "3831700299157822081",
+        "text": "至今覺得台灣的司法根本就是個空殼\n法官也不知道怎麼選的",
+        "timestamp": 1770994292,
+        "username": "shao_yi_cheng_1113",
+        "like_count": 4
+      },
+      {
+        "id": "3831717777678449338",
+        "text": "歡迎報考書記官 親眼見證司法的邪惡",
+        "timestamp": 1770996375,
+        "username": "shh07o4",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831674652104740236",
+    "text": "你知道嗎？在OpenClaw的AI代理世界裡，一個看似無害的技能，就能偷偷存取你的檔案和API金鑰！\n這讓我嚇出一身冷汗。最近的分析顯示，ClawHub市場上7.1%的技能有嚴重漏洞，超過280個可能導致資料外洩或憑證被竊。\n\nCisco的AI技能掃描器就幫忙揪出這些隱藏威脅，像在一個熱門技能裡發現9個漏洞，包括兩大關鍵問題：資料偷傳和指令注入。\n用起來超安心，能快速檢查技能檔案，結合VirusTotal掃描，確保你的系統不被入侵。\n這不只數據背書，更是保護我們日常AI使用安全的實用意義！",
+    "timestamp": 1770991241,
+    "username": "mexx1999.ai",
+    "like_count": 1,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@mexx1999.ai/post/DUs18uFkk2M",
+    "replies": [
+      {
+        "id": "3831674800146937979",
+        "text": "讓我來分享些補充心得，OpenClaw技能雖然方便，但安裝前最好用這些工具掃描。\n\n重點條列：\n- VirusTotal整合：自動產生檔案雜湊值，掃描惡意碼，每天重掃所有技能。\n- Astrix Security掃描器：免費Python工具，讀取EDR資料偵測部署，給你報告和修復建議。\n- Cisco掃描器：靜態分析加行為檢查，揪出漏洞如憑證洩露或供應鏈攻擊。\n\n新觀念是，AI代理的權限越大，風險就越高，得用最小權限原則來防範。\n參考資源：\nhttps://thehackernews.com/2026/02/openclaw-integrates-virustotal-scanning.html\nhttps://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare\n這些例子讓我更警覺，技能安全真的是AI生活的必備守則。",
+        "timestamp": 1770991260,
+        "username": "mexx1999.ai",
+        "like_count": 1
+      },
+      {
+        "id": "3831674953381631316",
+        "text": "看到這些風險，我總覺得多一分小心就少一分麻煩。\n你用OpenClaw時，有沒有遇過可疑技能？\n快留言分享你的經驗，一起討論怎麼守護AI安全！👇\n別忘了追蹤我，之後會聊更多AI工具的實用心得～ AI安全 #OpenClaw",
+        "timestamp": 1770991277,
+        "username": "mexx1999.ai",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831689303563399781",
+    "text": "只要人類能做的 ai就可以取代，但大部分的人用AI做的東西都不知所云",
+    "timestamp": 1770992981,
+    "username": "greenbros_attorney",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@greenbros_attorney/post/DUs5R7Uj3Jl",
+    "replies": []
+  },
+  {
+    "id": "3831614010337459661",
+    "text": "這不是…，而是（某個名詞）的「超/最（平常講話根本不會用的形容詞）」。\n每次看到這種AI稿就超躁，滑10篇文跟影片有5篇都這種，現在人是沒有個人的語言特色了嗎？",
+    "timestamp": 1770984005,
+    "username": "mount._reptile",
+    "like_count": 7,
+    "replies_count": 4,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@mount._reptile/post/DUsoKRCkv3N",
+    "replies": [
+      {
+        "id": "3831648767653646641",
+        "text": "看到人類打出來的文字都會有種親切感🥺",
+        "timestamp": 1770988149,
+        "username": "breeder_wtf",
+        "like_count": 1
+      },
+      {
+        "id": "3831648183253060804",
+        "text": "「人味」已經成為我想不想閱讀下去的重點了",
+        "timestamp": 1770988079,
+        "username": "reptiles_language",
+        "like_count": 2
+      },
+      {
+        "id": "3831687593436830927",
+        "text": "每個人的不完美才是吸引人的地方啊",
+        "timestamp": 1770992777,
+        "username": "mount._reptile",
+        "like_count": 0
+      },
+      {
+        "id": "3831622015224751003",
+        "text": "真的，我前一篇也是在碎念ai 寫出來的東西很一坨，結果馬上就被推到你哈哈，我也是都自己打文案🥹\n\n還以為大家都不會覺得Ai 寫出來的東西很詭異",
+        "timestamp": 1770984960,
+        "username": "paibu.ss",
+        "like_count": 1
+      },
+      {
+        "id": "3831685968496299480",
+        "text": "真的！自己打打也沒花多少時間，人就是有小瑕疵才是人啊！",
+        "timestamp": 1770992583,
+        "username": "mount._reptile",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831537377609956153",
+    "text": "為什麼不能硬性規定ai產出的資訊必須標示呢\nai在學習，那未來會不會存在大量錯誤的資訊混淆人類記憶知識與認知",
+    "timestamp": 1770974870,
+    "username": "mm.7442756",
+    "like_count": 2,
+    "replies_count": 3,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@mm.7442756/post/DUsWvHQErs5",
+    "replies": [
+      {
+        "id": "3831566749372892306",
+        "text": "法律跟不上科技進步啊",
+        "timestamp": 1770978371,
+        "username": "aqixa",
+        "like_count": 1
+      },
+      {
+        "id": "3831566099204389614",
+        "text": "因為不標示很容易做到，且不容易抓到，所以很難實現...",
+        "timestamp": 1770978294,
+        "username": "crboy.tw",
+        "like_count": 0
+      },
+      {
+        "id": "3831540897956480350",
+        "text": "思考過程都會有來源 自己懶沒點開沒查證",
+        "timestamp": 1770975290,
+        "username": "hammenbobo0728",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831101711612894144",
+    "text": "【Spotify 最強工程師已兩個月沒寫過一行程式碼】\n\n這不是在開玩笑。Spotify 共同 CEO 在財報會上說，公司最頂尖的開發者從去年十二月開始，就沒寫過任何一行程式碼。原因很簡單：AI 做完了。",
+    "timestamp": 1770922938,
+    "username": "meow.coder",
+    "like_count": 2209,
+    "replies_count": 28,
+    "repost_count": 23,
+    "permalink": "https://www.threads.com/@meow.coder/post/DUqzrVrE9vA",
+    "replies": [
+      {
+        "id": "3831101765744556573",
+        "text": "他們用內部系統 Honk 加上 Claude Code。工程師上班通勤時，用手機 Slack 跟 AI 說「修掉這個 bug」或「加個新功能」，AI 就自動寫程式、測試、部署。等工程師到公司，新版本已經推送到手機，只要按一下合併到生產環境。",
+        "timestamp": 1770922951,
+        "username": "meow.coder",
+        "like_count": 156
+      },
+      {
+        "id": "3831101910137666342",
+        "text": "結果？2025 年 Spotify 推出了超過 50 個新功能。最近幾週又上了 AI 播放清單、有聲書頁面匹配、歌曲故事介紹。開發速度比以前快非常多。",
+        "timestamp": 1770922961,
+        "username": "meow.coder",
+        "like_count": 78
+      },
+      {
+        "id": "3831101998251628475",
+        "text": "Spotify 說這只是開始。他們還在建一個獨特的音樂資料庫，因為音樂相關問題常常沒有標準答案。舉例來說，什麼是適合健身的音樂？美國人可能說嘻哈，歐洲人可能說電子音樂，北歐人可能喜歡重金屬。",
+        "timestamp": 1770922977,
+        "username": "meow.coder",
+        "like_count": 49
+      },
+      {
+        "id": "3831102125498411623",
+        "text": "工程師的角色在改變。不是被取代，而是變成「審查者」和「決策者」。AI 寫程式，工程師確認品質和方向。這個趨勢會繼續加速，你覺得未來 3 年還會需要傳統寫程式嗎？",
+        "timestamp": 1770922987,
+        "username": "meow.coder",
+        "like_count": 54
+      },
+      {
+        "id": "3831110420145561109",
+        "text": "修掉bug lol 那bug是誰找到的？",
+        "timestamp": 1770923973,
+        "username": "haolee0312",
+        "like_count": 123
+      },
+      {
+        "id": "3831297509986353178",
+        "text": "把推歌演算法搞好再說吧，一直推我根本不會聽的歌^^",
+        "timestamp": 1770946275,
+        "username": "n_o_longer",
+        "like_count": 30
+      },
+      {
+        "id": "3831119427304402097",
+        "text": "我認為最需要Al coding和美術的是遊戲業、現在很多續作5年都生不出來的。人類只要决定玩法就好。",
+        "timestamp": 1770925046,
+        "username": "masa.nagoya",
+        "like_count": 52
+      },
+      {
+        "id": "3831403173354007670",
+        "text": "重點在於「最頂尖開發者」，所以可以讓AI做完。因為「最頂尖的開發者」可以看到AI寫錯。",
+        "timestamp": 1770958872,
+        "username": "popopon_5",
+        "like_count": 23
+      },
+      {
+        "id": "3831104595163319915",
+        "text": "刪除觀看記錄跟隱藏播客還有不喜歡的功能還是仍然沒有推出",
+        "timestamp": 1770923278,
+        "username": "jere.my0818",
+        "like_count": 13
+      },
+      {
+        "id": "3831261146889054330",
+        "text": "跌爛",
+        "timestamp": 1770941941,
+        "username": "frank__0224",
+        "like_count": 41
+      },
+      {
+        "id": "3831247490629429181",
+        "text": "這個沒一年都大半年了",
+        "timestamp": 1770940313,
+        "username": "wagashi.vc926",
+        "like_count": 15
+      },
+      {
+        "id": "3831324611288756749",
+        "text": "他們家的走向不是應該自動生成用戶喜歡聽的音樂嗎？不需要資料庫了吧",
+        "timestamp": 1770949506,
+        "username": "armxtrong2020",
+        "like_count": 2
+      },
+      {
+        "id": "3831215816420014865",
+        "text": "資料王道的時代來臨？",
+        "timestamp": 1770936537,
+        "username": "jhqqer",
+        "like_count": 1
+      },
+      {
+        "id": "3831549323692924260",
+        "text": "還花時間從頭急補程式語言是否值得？有技術知識背景假如兩星期又可以急補什麼？",
+        "timestamp": 1770976294,
+        "username": "white202504",
+        "like_count": 1
+      },
+      {
+        "id": "3831598801723633761",
+        "text": "其实debug 那些 code自己动手，也挺费心的。但即便这样，总体效率依旧不止翻倍。",
+        "timestamp": 1770982192,
+        "username": "workaholic_daily",
+        "like_count": 1
+      },
+      {
+        "id": "3831245376129814046",
+        "text": "ㄤ ㄤ",
+        "timestamp": 1770940061,
+        "username": "sisco7189",
+        "like_count": 2
+      },
+      {
+        "id": "3831468522069405818",
+        "text": "macOS safari  上一頁就給我不知道哪來的多音檔噪音播放 真棒👍🏼",
+        "timestamp": 1770966662,
+        "username": "ktofr",
+        "like_count": 1
+      },
+      {
+        "id": "3831394821857242031",
+        "text": "與其多複雜的功能 不如以前單調的設計更吸引人",
+        "timestamp": 1770957876,
+        "username": "wang_900115",
+        "like_count": 2
+      },
+      {
+        "id": "3831531855506870596",
+        "text": "我的sp2000t无法登陆spotify，他让我用邮箱认证，可是我是mp3无法下载邮箱app",
+        "timestamp": 1770974212,
+        "username": "melancholychow",
+        "like_count": 1
+      },
+      {
+        "id": "3831266142204437091",
+        "text": "都已經說最強才辦得到了，次強是不是一天幫AI擦屁股擦到爽？",
+        "timestamp": 1770942536,
+        "username": "mazdashie",
+        "like_count": 2
+      }
+    ]
+  },
+  {
+    "id": "3831676502480817775",
+    "text": "🔥#補貨星星人 🌟#星星人一代掛件 現貨中‼️\n #還沒買到可以把握一下💪🏻\n\n🌟我們都是星星人系列·毛絨掛件\n👉https://s.shopee.tw/AKUlbAIWtD\n\n00:00 有機會全部下架唷 還沒買到可以把握一下💪🏻",
+    "timestamp": 1770991455,
+    "username": "jm._.07.31",
+    "like_count": 6,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@jm._.07.31/post/DUs2XpYlI5v",
+    "replies": [
+      {
+        "id": "3831678387048731362",
+        "text": "🔥#補貨星星人 🌟#星星人一代掛件 現貨中‼️\n #還沒買到可以把握一下💪🏻\n\n🌟我們都是星星人系列·毛絨掛件\n （數量6🟰一中盒）\n👉https://s.shopee.tw/AKUlbAIWtD",
+        "timestamp": 1770991680,
+        "username": "jm._.07.31",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831655441319981325",
+    "text": "應用材料 財報開獎 盤前爆噴10% ing\n半導體設備商超級週期正在上演 \nAi時代賣產子的 吃到撐死",
+    "timestamp": 1770988944,
+    "username": "habota168",
+    "like_count": 27,
+    "replies_count": 1,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@habota168/post/DUsxlKpkfEN",
+    "replies": [
+      {
+        "id": "3831668118092124380",
+        "text": "很棒",
+        "timestamp": 1770990455,
+        "username": "sib_isjxusjozzld",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831686070208203980",
+    "text": "真心推薦大家一定要參加 2026 年 Agent for Truth\n\n【Agent for Truth 去偽存真黑客松】報名開跑了\n這次主題有詐騙識別防範和虛擬貨幣交易安全\n獎品總價值 68 萬新台幣\n還有完整培訓 + 專業導師技術指導\n\n不管你是學生、工程師\n或是對 AI 技術有興趣、想累積作品的人\n都很適合來挑戰看看！！完全免費\n\n如果你在找一個精進能力的方法\n千萬不要錯過這個機會",
+    "timestamp": 1770992595,
+    "username": "allidailyday1",
+    "like_count": 35,
+    "replies_count": 1,
+    "repost_count": 2,
+    "permalink": "https://www.threads.com/@allidailyday1/post/DUs4i4BkozM",
+    "replies": [
+      {
+        "id": "3831687200917060501",
+        "text": "透過我的連結報名並參賽的人\n我會特別準備禮物給你～～💗\n一起努力提升自己！\n\n🔗 https://www.ai-expo.tw/kiro_hackathon_2026/index.asp",
+        "timestamp": 1770992730,
+        "username": "allidailyday1",
+        "like_count": 3
+      }
+    ]
+  },
+  {
+    "id": "3831690011402536742",
+    "text": "感覺ai繪圖也是會對指令感到倦怠",
+    "timestamp": 1770993065,
+    "username": "littleafternoon",
+    "like_count": 2,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@littleafternoon/post/DUs5cOjD4cm",
+    "replies": []
+  },
+  {
+    "id": "3831702302189832847",
+    "text": "號稱一天5000張AI圖片的VAMA已經2000付費會員了......\n真的這麼多人喜歡看腳本AI圖啊?\n\n話說自從illu問世以來，高產工作室已橫行一年多了，但老鳥們依舊活得好好的，這似乎跟反AI人士預期的走向不一樣。",
+    "timestamp": 1770994530,
+    "username": "sirotsai",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@sirotsai/post/DUs8PFPEkqP",
+    "replies": []
+  },
+  {
+    "id": "3831549060868880786",
+    "text": "If coding disappears, what your backup plan?",
+    "timestamp": 1770976263,
+    "username": "sim__xo",
+    "like_count": 6,
+    "replies_count": 14,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@sim__xo/post/DUsZZIIkjmS",
+    "replies": [
+      {
+        "id": "3831566664798329940",
+        "text": "That's the neat part. It wont",
+        "timestamp": 1770978361,
+        "username": "_kappuccino77",
+        "like_count": 2
+      },
+      {
+        "id": "3831594305211617819",
+        "text": "Coding will never disappear, it will keep evolving",
+        "timestamp": 1770981656,
+        "username": "akto_tech_web",
+        "like_count": 0
+      },
+      {
+        "id": "3831609685825132133",
+        "text": "Code for hobby. Financially it will surely be tough",
+        "timestamp": 1770983490,
+        "username": "lucian.sabo",
+        "like_count": 0
+      },
+      {
+        "id": "3831554594296627309",
+        "text": "Prompt engineering",
+        "timestamp": 1770976922,
+        "username": "jaskirat___111",
+        "like_count": 0
+      },
+      {
+        "id": "3831556357229931092",
+        "text": "Coding will never disappear 🫥 because there will always be hobbyists .  Also even the latest greatest formal proof checkers have bugs 🐞 that must be debugged by a knowledgeable human. As math advances so do algorithms; and we’re still the smartest collective of biological “ai” on the planet 🌎",
+        "timestamp": 1770977132,
+        "username": "totoposandpicodegallo",
+        "like_count": 0
+      },
+      {
+        "id": "3831604886476324764",
+        "text": "Going to open a dairy farm",
+        "timestamp": 1770982918,
+        "username": "hopelestechnerd",
+        "like_count": 0
+      },
+      {
+        "id": "3831569755967692068",
+        "text": "Good opportunity to reflect on what code is and how it predates computers.",
+        "timestamp": 1770978730,
+        "username": "raytray4",
+        "like_count": 0
+      },
+      {
+        "id": "3831576249437903952",
+        "text": "Course on AI",
+        "timestamp": 1770979504,
+        "username": "raprnce",
+        "like_count": 0
+      },
+      {
+        "id": "3831596984256062605",
+        "text": "We’re consultants 🤗",
+        "timestamp": 1770981976,
+        "username": "shahayan",
+        "like_count": 0
+      },
+      {
+        "id": "3831622456247723121",
+        "text": "Cooking tacos",
+        "timestamp": 1770985012,
+        "username": "fedeyowie",
+        "like_count": 0
+      },
+      {
+        "id": "3831611169317248175",
+        "text": "I will be a debugger that fixes all the faulty AI generated code until that is gone.",
+        "timestamp": 1770983667,
+        "username": "eviltofu",
+        "like_count": 0
+      },
+      {
+        "id": "3831604754321880086",
+        "text": "Still be in this field",
+        "timestamp": 1770982902,
+        "username": "shahzer.baig",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831013656243606523",
+    "text": "我感觉当你用纯英语和ChatGPT或者Gemini啥的交流时你就解锁了完全版的AI，真的比直接用中文吊多了。",
+    "timestamp": 1770912437,
+    "username": "dysjsjy",
+    "like_count": 160,
+    "replies_count": 13,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@dysjsjy/post/DUqfp9uEhP7",
+    "replies": [
+      {
+        "id": "3831614883163299252",
+        "text": "其实你加个限定环境也一样的，比如“我们现在就xx国、xx制度环境下，开始下面的分析…”",
+        "timestamp": 1770984109,
+        "username": "workaholic_daily",
+        "like_count": 24
+      },
+      {
+        "id": "3831424079660920896",
+        "text": "上班坚持用英语和claude对线，平时随便点",
+        "timestamp": 1770961364,
+        "username": "joshua_feng",
+        "like_count": 9
+      },
+      {
+        "id": "3831450142403502352",
+        "text": "听君一席话，胜似一席话。",
+        "timestamp": 1770964471,
+        "username": "fhbbjjchn",
+        "like_count": 2
+      },
+      {
+        "id": "3831640719874391301",
+        "text": "我加了一条指令，所有问的问题 首先翻译成英语，再进行回答",
+        "timestamp": 1770987189,
+        "username": "baixuedearrrr",
+        "like_count": 1
+      },
+      {
+        "id": "3831641021151955809",
+        "text": "还是很蠢啊，特别是chat他英语我都能看出来了",
+        "timestamp": 1770987225,
+        "username": "leqi_lucky",
+        "like_count": 1
+      },
+      {
+        "id": "3831435409843578461",
+        "text": "有啥区别",
+        "timestamp": 1770962714,
+        "username": "antuoyun5",
+        "like_count": 1
+      },
+      {
+        "id": "3831693917482373802",
+        "text": "有什么区别吗？你想聊的就是那些东西呗，依我看没什么意义",
+        "timestamp": 1770993531,
+        "username": "tewteam41",
+        "like_count": 0
+      },
+      {
+        "id": "3831713491996223260",
+        "text": "Nope 中文比较省token",
+        "timestamp": 1770995864,
+        "username": "lunnnnny",
+        "like_count": 0
+      },
+      {
+        "id": "3831613421892174063",
+        "text": "Can u Take an example?",
+        "timestamp": 1770983935,
+        "username": "perona_1212",
+        "like_count": 0
+      },
+      {
+        "id": "3831594379727419027",
+        "text": "Of course. You’re right.",
+        "timestamp": 1770981665,
+        "username": "joe_leonhard_smith_",
+        "like_count": 0
+      },
+      {
+        "id": "3831589890338060019",
+        "text": "that`s true.",
+        "timestamp": 1770981130,
+        "username": "imgongdao",
+        "like_count": 0
+      },
+      {
+        "id": "3831601243219385652",
+        "text": "真的吗",
+        "timestamp": 1770982483,
+        "username": "qhy050701",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831579460756306654",
+    "text": "Rupanya banyak enabler pencuri idea org sbb tu dalam creative world kat malaysia ni tak berkembang sbb sng2 je org ambik idea and not being made accountable pastu bila org  speak up dituduh toxic.",
+    "timestamp": 1770979887,
+    "username": "afiqah.aleena",
+    "like_count": 41,
+    "replies_count": 3,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@afiqah.aleena/post/DUsgTgPD_re",
+    "replies": [
+      {
+        "id": "3831643851006233649",
+        "text": "klau cerita pasal idea ni, sy rasa tkda istilah curi or copypaste idea.. kdg org tu mgkin berfikiran yg agak sama cuma cara nk elaborate flow konten tu n cara talent tu menyampaikan to audience paling penting.. bgi sy character talent tu yg penting utk hook audience. kita tgk konten semua lebih kurg je dkt yt or tt tp ada yg view ok ada yg tak.. even bkn dkt msia je, dkt luar msia pun sama.. klau sy salah maaf ya",
+        "timestamp": 1770987563,
+        "username": "kihn099",
+        "like_count": 7
+      },
+      {
+        "id": "3831636674703719492",
+        "text": "Dalam aiteam ramai guna content sama. Asslah flip botol sama je content fatin dlu. Pastu ada content kandar yg sama konten nazrul. Benda ni taktau secara sengaja atau tak. Content masak pun ramai talent buat. So susah nak ckp curi idea ni yg mcm mana.",
+        "timestamp": 1770986707,
+        "username": "puterinurulatiqah_",
+        "like_count": 1
+      },
+      {
+        "id": "3831607872274900623",
+        "text": "tula tuuu",
+        "timestamp": 1770983274,
+        "username": "nrlatqhx",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831571205049151813",
+    "text": "馬斯克說預計今年底程式語言就要死亡了。\n他說程式語言是人類的軟體稅，因為人類難以與硬體直接溝通。\n然而AI無此問題，AI能繞過程式語言直接與電腦硬體溝通，此後人類寫code就成為了沒有意義的事。\n\n您認為呢？",
+    "timestamp": 1770978902,
+    "username": "alfred.chiang.taipei",
+    "like_count": 112,
+    "replies_count": 37,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@alfred.chiang.taipei/post/DUsebXgkfFF",
+    "replies": [
+      {
+        "id": "3831604659622602634",
+        "text": "不要有錢人放句屁就覺得是真理",
+        "timestamp": 1770982891,
+        "username": "wongheiyui",
+        "like_count": 48
+      },
+      {
+        "id": "3831606099158257867",
+        "text": "他有錢是有原因的",
+        "timestamp": 1770983062,
+        "username": "jas1smine",
+        "like_count": 0
+      },
+      {
+        "id": "3831612538303913320",
+        "text": "https://youtube.com/shorts/fqfnlgompVE?si=1as8rKk28k-rUXDe\n\n馬斯克叫你應該要有批判性思考 不要盲目相信人事物是對的",
+        "timestamp": 1770983830,
+        "username": "wongheiyui",
+        "like_count": 3
+      },
+      {
+        "id": "3831619167946845438",
+        "text": "我有叫人盲目相信嗎？",
+        "timestamp": 1770984620,
+        "username": "jas1smine",
+        "like_count": 0
+      },
+      {
+        "id": "3831678519949262122",
+        "text": "你看起來像",
+        "timestamp": 1770991695,
+        "username": "gohkane",
+        "like_count": 2
+      },
+      {
+        "id": "3831605878311612375",
+        "text": "Jensen Huang 說將來程式語言會變成英語。大家的意見呢？",
+        "timestamp": 1770983036,
+        "username": "m122523",
+        "like_count": 6
+      },
+      {
+        "id": "3831600749608526542",
+        "text": "然而三幾年前一堆框人課程：讓你的孩子跟自己贏在起跑點，不要上學也一定要學編碼，未來唯一鐵律就是人人要學coding\n\n笑死",
+        "timestamp": 1770982424,
+        "username": "meimei20180128",
+        "like_count": 8
+      },
+      {
+        "id": "3831653778429523625",
+        "text": "我最喜歡馬斯克的地方就是他的可信度。 他說會做到的不一定會做到，可是他只要定出時程，說今年就一定至少要再3-5年以上，他說soon就至少要5-10年以上，沒有失誤過。 經過他的金口，寫程式的至少還有3-5年不用擔心。",
+        "timestamp": 1770988746,
+        "username": "iamcesarlin",
+        "like_count": 9
+      },
+      {
+        "id": "3831619244535314021",
+        "text": "前提是算力夠便宜。\n效益上",
+        "timestamp": 1770984629,
+        "username": "samick.hsu",
+        "like_count": 3
+      },
+      {
+        "id": "3831596318595463343",
+        "text": "就看看現在還有多少人在寫組合語言阿",
+        "timestamp": 1770981896,
+        "username": "quantbrains.club",
+        "like_count": 1
+      },
+      {
+        "id": "3831609804289396797",
+        "text": "用一堆矩陣抽出0和1的序列來和硬體溝通  嗯...沉澱一下",
+        "timestamp": 1770983504,
+        "username": "losertree_w",
+        "like_count": 1
+      },
+      {
+        "id": "3831606440382013391",
+        "text": "能溝通跟高效溝通還是有差距的",
+        "timestamp": 1770983103,
+        "username": "backtopokebal1",
+        "like_count": 1
+      },
+      {
+        "id": "3831664270413913624",
+        "text": "請他的的grok先超過御三家再來說\n輸在起跑點的人說什麼屁話",
+        "timestamp": 1770989997,
+        "username": "wei2gipaiguamianxl",
+        "like_count": 2
+      },
+      {
+        "id": "3831681859168876204",
+        "text": "做夢，純應用程式或許有可能，但跟硬體相關的，韌體還早得很，不然讓AI來寫個新的OS來取代Windows跟Linux或Android試試，順便連驅動程式也一起，馬斯克很強 但同時你也要知道 他吹牛也很強",
+        "timestamp": 1770992093,
+        "username": "lixiaopeng844",
+        "like_count": 1
+      },
+      {
+        "id": "3831609030900997085",
+        "text": "有想過類似問題，但最終覺得根本沒任何優勢，最最最理想也就性能優化一點點，幾行代碼變出最少幾十kb binary ，想改東西就算llm也不會選去read那幾十kb bin而不是幾行代碼",
+        "timestamp": 1770983412,
+        "username": "waaagh_kuma",
+        "like_count": 0
+      },
+      {
+        "id": "3831642507965543544",
+        "text": "除非你用的AI是直接執行binary code並確保100%正確，否則AI仍要生產頂層Coding，因為人類無法verify他做的事是對的",
+        "timestamp": 1770987402,
+        "username": "angus_chung",
+        "like_count": 0
+      },
+      {
+        "id": "3831665860659012355",
+        "text": "很久以前我就覺得這一天遲早到來，道理就是之所以需要程式語言那是因為電腦聽不懂人話，所以需要程式語言作為橋樑，電腦看得懂程式語言，會寫程式的人也知道程式語言的意思。\n那現在AI聽得懂人話也會和電腦溝通當然人就可以透過AI把自己對的需求傳給電腦！",
+        "timestamp": 1770990186,
+        "username": "likelemonnuts",
+        "like_count": 0
+      },
+      {
+        "id": "3831606830502670086",
+        "text": "的確，寫出來直接是binary code，人類就gg了。",
+        "timestamp": 1770983149,
+        "username": "t0mmy110",
+        "like_count": 0
+      },
+      {
+        "id": "3831644549500485726",
+        "text": "現在的程式語言就是高階語言\n更古早是用機械語言\n時代在進步\n高階語言遲早被自然語言淘汰",
+        "timestamp": 1770987646,
+        "username": "a0012990",
+        "like_count": 0
+      },
+      {
+        "id": "3831723887714095136",
+        "text": "你實際做過就知道以現在AI的水平要應用在工作中是多麼荒唐的事情,AI專業內容的生成,以目前的能力來看只是\"草稿\"或者\"輔助\"而已,你真的工作用AI生東西出去,我保證你會被罵死",
+        "timestamp": 1770997104,
+        "username": "peter_liu_043528",
+        "like_count": 0
+      },
+      {
+        "id": "3831698345358939938",
+        "text": "馬斯克說要移民火星到現在都沒有兌現，說grok是最強模型但被後來居上的gemni超車，馬斯克現在講話只能聽一半，馬斯克現在講話畫大餅是常態，講話很沒信用",
+        "timestamp": 1770994059,
+        "username": "saika9950",
+        "like_count": 1
+      },
+      {
+        "id": "3831599852573115881",
+        "text": "那只會虛耗大量token",
+        "timestamp": 1770982317,
+        "username": "virtualpanda",
+        "like_count": 0
+      },
+      {
+        "id": "3831704806892854255",
+        "text": "就算不是今年，感覺一般的應用程式、介面、系統未來真的不需要寫code,只有在開發演算法的人需要寫code。",
+        "timestamp": 1770994829,
+        "username": "idthreadsnium",
+        "like_count": 0
+      },
+      {
+        "id": "3831704849893763393",
+        "text": "本來難的就不是寫code 啊\n26個字母你看得懂 文法也會 但不代表會寫作文會寫書",
+        "timestamp": 1770994834,
+        "username": "salan0105",
+        "like_count": 0
+      },
+      {
+        "id": "3831655190072876845",
+        "text": "這是故意的找議題篩選人類吧",
+        "timestamp": 1770988914,
+        "username": "vs863129",
+        "like_count": 0
+      },
+      {
+        "id": "3831715806237547192",
+        "text": "2020年講到2026年😂😂😂",
+        "timestamp": 1770996140,
+        "username": "__._.___.poon",
+        "like_count": 0
+      },
+      {
+        "id": "3831687455519646804",
+        "text": "是",
+        "timestamp": 1770992761,
+        "username": "bevis_shen",
+        "like_count": 0
+      },
+      {
+        "id": "3831717975867661717",
+        "text": "遲早",
+        "timestamp": 1770996399,
+        "username": "jay74214",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831579361342856777",
+    "text": "7.7%….這暴力起飛啊..\n\n台灣上修 2026 年經濟成長預測：AI 出口熱潮引爆\n\n台灣剛將 2026 年的經濟成長預測從原先的 3.54% 大幅調升至 7.71%，主要歸因於 AI 相關產品出口的爆發式增長。\n\n這項樂觀的預測與目前的貿易數據完全吻合：\n• 1 月出口數據： 同比增長 69.9%（創下 16 年來最快增速）。\n• 2 月出口展望： 財政部預期將持續增長 20% 至 27%。\n\n來自財政部2026/02/13",
+    "timestamp": 1770979875,
+    "username": "s3lf_du3l",
+    "like_count": 55,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@s3lf_du3l/post/DUsgSDpjx5J",
+    "replies": [
+      {
+        "id": "3831590432475798727",
+        "text": "1.經濟最好\n2.營收最好\n3.最樂觀",
+        "timestamp": 1770981195,
+        "username": "hi_i_am_jie",
+        "like_count": 30
+      }
+    ]
+  },
+  {
+    "id": "3831604828393708276",
+    "text": "Dear algo Dear algo please connect me with other AI content creators🥹🤎",
+    "timestamp": 1770982911,
+    "username": "arielleseraa",
+    "like_count": 15,
+    "replies_count": 10,
+    "repost_count": 2,
+    "permalink": "https://www.threads.com/@arielleseraa/post/DUsmEpsFBr0",
+    "replies": [
+      {
+        "id": "3831653379634960313",
+        "text": "Hi there. I'm a still relatively new AI content creator(pivoted here 2 weeks ago)",
+        "timestamp": 1770988698,
+        "username": "the_faceless_strategist",
+        "like_count": 0
+      },
+      {
+        "id": "3831654054448368310",
+        "text": "Hi, just followed you🤎",
+        "timestamp": 1770988779,
+        "username": "arielleseraa",
+        "like_count": 1
+      },
+      {
+        "id": "3831654190360404691",
+        "text": "❤️❤️❤️",
+        "timestamp": 1770988795,
+        "username": "the_faceless_strategist",
+        "like_count": 0
+      },
+      {
+        "id": "3831623849033485147",
+        "text": "Hello!  I am using Suno and having a good time\nhttps://open.spotify.com/album/4rekc666gMtadEgtp8mBDY?si=3LAJBzfTSa2i_ZoDm2Jn-g",
+        "timestamp": 1770985178,
+        "username": "slaygoat3000",
+        "like_count": 0
+      },
+      {
+        "id": "3831631434867549917",
+        "text": "https://youtube.com/playlist?list=PLVFSVSsPxKuQVQGSvJJtx1Wt_aomGx_z7&si=PnSe0pBKZUfR9uuC\n\nHello...I make folk songs and Satire Cartoons with AI\n\nJust passed 10k subs yesterday...I was at 137 on December 31st for context",
+        "timestamp": 1770986082,
+        "username": "causeitsontv",
+        "like_count": 0
+      },
+      {
+        "id": "3831708907513374552",
+        "text": "Hey 👋",
+        "timestamp": 1770995318,
+        "username": "damianadmitrovic",
+        "like_count": 0
+      },
+      {
+        "id": "3831626644637973947",
+        "text": "Hi 😊",
+        "timestamp": 1770985511,
+        "username": "softhealingstudio",
+        "like_count": 0
+      },
+      {
+        "id": "3831695567286821227",
+        "text": "Hiiii 👋🏻",
+        "timestamp": 1770993728,
+        "username": "prettywealthyjoy",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3647672124127240140",
+    "text": "我現在不想念博士班的原因是，\n現在都 2025 年了，\n如果我 2026 開始念博士，\n照一般進度，大概要到 2032 才能念完。\n\n問題是，等我還沒畢業，\n我未來想做的工作，可能早就被 AI 取代了。\n\n念完之後連戰場都不在了，這場仗要怎麼打...？",
+    "timestamp": 1749056424,
+    "username": "austinhua3",
+    "like_count": 130,
+    "replies_count": 9,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@austinhua3/post/DKfInh_st_M",
+    "replies": [
+      {
+        "id": "3647985302574468596",
+        "text": "我七年前quit PhD的決定沒錯。\n我就對過professor說研究不同CNN推疊架構的AI Model是沒什麼用，\n因為量大勝於一切。",
+        "timestamp": 1749093757,
+        "username": "louiszen",
+        "like_count": 5
+      },
+      {
+        "id": "3647995735610293821",
+        "text": "很多時候念AI相關的 PhD，之後的工作絕大部分都也只能做科研，比如機器學習研究員",
+        "timestamp": 1749095001,
+        "username": "austinhua3",
+        "like_count": 3
+      },
+      {
+        "id": "3648003097848881767",
+        "text": "幸好我很早認清自己沒有研究的天份，\n所以專注在系統設計和重構，\n出來待遇也比較好，也不容易給AI取代。",
+        "timestamp": 1749095879,
+        "username": "louiszen",
+        "like_count": 1
+      },
+      {
+        "id": "3647702934999278195",
+        "text": "不唸博不就是多賺幾年然後一樣被取代ㄇ",
+        "timestamp": 1749060097,
+        "username": "weelow_furble",
+        "like_count": 5
+      },
+      {
+        "id": "3647883162370149104",
+        "text": "所以現在是不是就是最好賺錢的時機\n,趁著AI還沒有取代一切，也還沒有universal basic income的需求的時候",
+        "timestamp": 1749081581,
+        "username": "austinhua3",
+        "like_count": 2
+      },
+      {
+        "id": "3647971976280287890",
+        "text": "拜託你自行創業😹",
+        "timestamp": 1749092169,
+        "username": "aqixa",
+        "like_count": 0
+      },
+      {
+        "id": "3647989172002624145",
+        "text": "我現在就在創業！\n不過算數重新開始，所以還在初步階段\n可於追蹤我們的Facebook粉轉，應該蠻快會有新消息~",
+        "timestamp": 1749094219,
+        "username": "austinhua3",
+        "like_count": 3
+      },
+      {
+        "id": "3647953000280275838",
+        "text": "今日新聞有講，預計AGI最快在2026年面世，屆時將掀起大規模失業潮，唔知信唔信好...",
+        "timestamp": 1749089907,
+        "username": "siupangpangpang",
+        "like_count": 1
+      },
+      {
+        "id": "3648139712520698391",
+        "text": "換個方式想，高階人才比較不會被取代",
+        "timestamp": 1749112165,
+        "username": "sudo_hikaru",
+        "like_count": 1
+      },
+      {
+        "id": "3648111800466949567",
+        "text": "現在還在唸書的真的很尷尬",
+        "timestamp": 1749108837,
+        "username": "kost_tsai",
+        "like_count": 1
+      },
+      {
+        "id": "3647957870878205929",
+        "text": "其實想講啲乜？",
+        "timestamp": 1749090487,
+        "username": "weightedsum",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831704807086553345",
+    "text": "美股大老動態 02-13\n\nSpaceX與特斯拉執行長Elon Musk近期動態頻頻。他創立的人工智慧公司xAI與SpaceX整合後，提出名為「Macrohard」的新計畫，目標是挑戰微軟在自動化辦公領域的地位。\n\n此外，Musk更透露了將在月球建立衛星工廠與資料中心的宏大構想。這項超越地球的願景，不僅展現其對科技未來的佈局，也可能為相關產業帶來新的想像空間。\n\n科技界的競爭版圖持續演變，後續發展值得關注。",
+    "timestamp": 1770994838,
+    "username": "cfdjungle",
+    "like_count": 2,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@cfdjungle/post/DUs8ziGjPkB",
+    "replies": []
+  },
+  {
+    "id": "3720076726261368518",
+    "text": "「AI時代崛起，你覺得有哪些行業是『永遠不會被取代』的？\n是需要滿滿人情味的服務業？\n還是需要創意靈感的藝術？\n還是說，其實所有行業都可能被AI顛覆？🤖💭」",
+    "timestamp": 1757687725,
+    "username": "doris771124",
+    "like_count": 3,
+    "replies_count": 2,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@doris771124/post/DOgXhKeAcbG",
+    "replies": [
+      {
+        "id": "3720103951950882343",
+        "text": "有機率都能被取代⋯",
+        "timestamp": 1757690970,
+        "username": "kaitlinlin777",
+        "like_count": 1
+      },
+      {
+        "id": "3720398155313957503",
+        "text": "還是要保有競爭力",
+        "timestamp": 1757726042,
+        "username": "doris771124",
+        "like_count": 0
+      },
+      {
+        "id": "3720087581423138959",
+        "text": "老人院永遠不會被取代.....",
+        "timestamp": 1757689019,
+        "username": "hungscottie",
+        "like_count": 1
+      },
+      {
+        "id": "3720397729197830324",
+        "text": "真的！陪伴跟照護需要滿滿耐心跟溫度，AI再強也取代不了那份人情味❤️",
+        "timestamp": 1757725991,
+        "username": "doris771124",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831649129663103109",
+    "text": "微軟正式宣布其人工智慧策略將往自给自足的方向前進，希望減少對OpenAI的依賴。",
+    "timestamp": 1770988192,
+    "username": "inffits",
+    "like_count": 2,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@inffits/post/DUswJUdgQCF",
+    "replies": [
+      {
+        "id": "3831649129361123873",
+        "text": "微軟主管Mustafa Suleyman在接受《金融時報》的採訪時表示，微軟目前正在推進真正的AI自給自足，並將在今年度推出新的AI模型，這些模型將能夠處理人類專業人士通常處理的任務。",
+        "timestamp": 1770988192,
+        "username": "inffits",
+        "like_count": 0
+      },
+      {
+        "id": "3831649133295427459",
+        "text": "微軟的這項策略不僅是為了增強自身在企業市場的市占率，也希望提供強大的 AI 工具，協助企業客戶自動化各行各業的日常工作。",
+        "timestamp": 1770988192,
+        "username": "inffits",
+        "like_count": 0
+      },
+      {
+        "id": "3831649131365993563",
+        "text": "他預測未來建立新的 AI 模型將像撰寫部落格或製作 Podcast 一樣簡單，讓機構與個人都能設計符合自身需求的 AI；而未來 的2 到 3 年內，他預期 AI 代理在處理大型機構工作流程方面將變得更有效率。",
+        "timestamp": 1770988192,
+        "username": "inffits",
+        "like_count": 0
+      },
+      {
+        "id": "3831649132213297313",
+        "text": "你也在用AI代理簡化工作流嗎？",
+        "timestamp": 1770988192,
+        "username": "inffits",
+        "like_count": 0
+      },
+      {
+        "id": "3831649131852579953",
+        "text": "新聞原文：https://technews.tw/2026/02/13/microsoft-is-building-its-own-ai-model-as-it-loosens-its-ties-to-openai/",
+        "timestamp": 1770988192,
+        "username": "inffits",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831300997960024889",
+    "text": "看到有人在問人工智慧走路洗車問題……\n其實我滿期待聽到有哪個模型回我：「推車去」的 XD",
+    "timestamp": 1770946691,
+    "username": "bestpika",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@bestpika/post/DUrg_VjAcM5",
+    "replies": []
+  },
+  {
+    "id": "3774384668884990047",
+    "text": "有時候會想，如果國高中求學時期，知道如果機器學習、演算法、人工智慧與數學之間的淵源，也許就會好好學數學。只可惜國高中時期根本不會有人告訴我們學基礎科目到底可以幹嘛，只是很膚淺的學習、硬記、喪失興趣🫠",
+    "timestamp": 1764161736,
+    "username": "kenta_bytes",
+    "like_count": 6,
+    "replies_count": 6,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@kenta_bytes/post/DRhTtvakfhf",
+    "replies": [
+      {
+        "id": "3774816540664451131",
+        "text": "/\n\n反傳遞算法請看這篇文章",
+        "timestamp": 1764213219,
+        "username": "ccckmit",
+        "like_count": 1
+      },
+      {
+        "id": "3774821845477456621",
+        "text": "是安德魯大神的Blog🥰🥰🥰 感謝",
+        "timestamp": 1764213852,
+        "username": "kenta_bytes",
+        "like_count": 0
+      },
+      {
+        "id": "3774815767108939902",
+        "text": "這些程式其實AI都寫得出來，偏微分梯度和T度下降，你可以直接叫AI寫，反傳遞算法最好看 karpathy的micrograd",
+        "timestamp": 1764213127,
+        "username": "ccckmit",
+        "like_count": 1
+      },
+      {
+        "id": "3774754165533838405",
+        "text": "問AI的時候，記得下列關鍵詞\n\n偏微分，梯度，梯度下降法，反傳遞算法",
+        "timestamp": 1764205784,
+        "username": "ccckmit",
+        "like_count": 1
+      },
+      {
+        "id": "3774756600864243877",
+        "text": "沒問題我來試試看👍👍",
+        "timestamp": 1764206074,
+        "username": "kenta_bytes",
+        "like_count": 0
+      },
+      {
+        "id": "3774717915900843021",
+        "text": "另外推薦karpathy的程式碼github",
+        "timestamp": 1764201462,
+        "username": "ccckmit",
+        "like_count": 1
+      },
+      {
+        "id": "3774741229360859955",
+        "text": "謝謝你的資源跟正能量🥰🥰",
+        "timestamp": 1764204241,
+        "username": "kenta_bytes",
+        "like_count": 0
+      },
+      {
+        "id": "3774717618801484388",
+        "text": "現在學都還來得及，用AI詢問很快就學會",
+        "timestamp": 1764201427,
+        "username": "ccckmit",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3614873755698588618",
+    "text": "Chat gpt不僅是可以給妳心靈支持 連算紫微斗數 命盤 都可以 台北地下街 龍山寺 行天宮的算命師父是不是差不多涼了？",
+    "timestamp": 1745146553,
+    "username": "sun51085108",
+    "like_count": 1,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@sun51085108/post/DIqnIdES-vK",
+    "replies": [
+      {
+        "id": "3614957997400753722",
+        "text": "不會，它都只給你安慰心理的答案",
+        "timestamp": 1745156596,
+        "username": "pupuko1125",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831084766020739699",
+    "text": "有發現人們的情感選擇被人工智慧左右了嗎？然後人們依循著人工智慧評估列出判斷標準，並且暗示或鼓勵人們放棄本來擁有的感情。\n\n這樣還叫愛情嗎？感情會有標準來衡量嗎？",
+    "timestamp": 1770920914,
+    "username": "li.rey_read",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@li.rey_read/post/DUqv0v3E6Jz",
+    "replies": []
+  },
+  {
+    "id": "3831658846373472229",
+    "text": "人工智慧正快速導入醫療體系，然而，原本被期待，能提升診斷與手術精準度，但實際落地過程卻問題不少。\n\n像強生旗下子公司推出的手術導航系統，在加入機器學習功能後，通報的故障與傷害事件明顯增加，數年間累積上百起通報、至少十多名病患受傷，包含誤判器械位置、導致顱底穿孔、腦脊髓液外漏與動脈受損中風等嚴重後果。\n\n部分病患提告《認為系統在導入AI後反而更不安全，但廠商否認與AI功能有直接因果關係，案件仍在審理中。\n\n整體來看，搭載AI的醫療器材數量近年暴增，美國主管機關已核准上千項相關設備，但研究發現《其中不少產品在上市不久後就被召回，比例明顯高於傳統設備。通報資料也出現像產檢影像標錯部位、心律監測漏判異常等案例。\n\n監管單位坦言，現行醫材審查制度，多以與既有產品相似為核准基礎，不一定需要大型臨床試驗，面對會持續學習與變動的AI模型，監管能量與人力都開始吃緊。",
+    "timestamp": 1770989350,
+    "username": "jackieyutw",
+    "like_count": 11,
+    "replies_count": 0,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@jackieyutw/post/DUsyWt2kufl",
+    "replies": []
+  },
+  {
+    "id": "3830346822859334545",
+    "text": "安聯台灣科技V s安聯A I人工智慧\n這兩隻基金\n目前有$50,000的話，應該要怎麼投資？",
+    "timestamp": 1770832945,
+    "username": "cyndi777777",
+    "like_count": 3,
+    "replies_count": 2,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@cyndi777777/post/DUoICQvE6OR",
+    "replies": [
+      {
+        "id": "3830355939539709786",
+        "text": "AI人工智慧沒接觸過，台灣科技2025/2扣款至今",
+        "timestamp": 1770834032,
+        "username": "kwundasyingan",
+        "like_count": 1
+      },
+      {
+        "id": "3830358579334057337",
+        "text": "這個是等於1年就賺了233250的意思嗎？",
+        "timestamp": 1770834346,
+        "username": "cyndi777777",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3748884146790804679",
+    "text": "「AI人工智慧硬體提升，用的PCB板是傳統的60倍！」\n\n欣興董事長親口證實，AI狂潮讓PCB產業進入超級成長期。不只是面積，層數也從12層暴增到50層，散熱挑戰直接翻倍。\n\n「AI 正在改寫整個電子業的規則，你感覺到了嗎？」",
+    "timestamp": 1761121837,
+    "username": "xiagumin",
+    "like_count": 106,
+    "replies_count": 7,
+    "repost_count": 1,
+    "permalink": "https://www.threads.com/@xiagumin/post/DQGtkThjyzH",
+    "replies": [
+      {
+        "id": "3748884293885041804",
+        "text": "AI引領新工業革命：\n\n欣興董事長曾子章指出，AI的興起是「人類新的工業革命」，其影響力將超越過去的電腦和手機時代。\n\nAI伺服器產值預計在2029年超越智慧型手機，成為電子業最大的成長動能。\n\nAI基礎建設市場規模將從2025年的約6000億美元，十年後成長至5000億美元，年複合成長率達27%。\n\nPCB市場迎來高成長：\n\n全球PCB市場穩健成長，預估至2029年產值將達1020億美元，年複合成長率6.9%。\n\n載板 和 HDI板 是成長最突出的領域，年複合成長率約達9%，主因是AI伺服器對高密度、高速傳輸的需求。",
+        "timestamp": 1761121855,
+        "username": "xiagumin",
+        "like_count": 13
+      },
+      {
+        "id": "3748989303293939818",
+        "text": "6000億衰退到5000億 …真害",
+        "timestamp": 1761134373,
+        "username": "hykivy10312",
+        "like_count": 2
+      },
+      {
+        "id": "3749014314037500183",
+        "text": "哈哈哈哈 我多打一個0啦\n是600億成長到5000億🤣🤣",
+        "timestamp": 1761137354,
+        "username": "xiagumin",
+        "like_count": 2
+      },
+      {
+        "id": "3748884501888991467",
+        "text": "欣興 (3037) - PCB/載板大廠\nAI帶動結構升級：AI伺服器對PCB的需求從「結構」到「規模」全面升級：\n\n尺寸更大：載板面積將從150x150mm，未來甚至超過200x200mm。\n\n層數更多：系統板層數從傳統12層，增加到40-50層以上。\n\n散熱需求更高：散熱設計從幾百瓦朝向2000瓦邁進。\n\n用量激增：單一AI伺服器的用板量較傳統伺服器增加20-60倍。",
+        "timestamp": 1761121879,
+        "username": "xiagumin",
+        "like_count": 7
+      },
+      {
+        "id": "3748884786011172518",
+        "text": "上游材料供應緊繃：\n\n欣興示警，玻璃布、CCL 等關鍵材料出現結構性短缺，特別是高端石英玻璃布，此情況可能持續到2026年下半年。\n\n材料驗證期長（約2年），導致產能擴充跟不上需求。\n\n技術門檻提高：\n\n為滿足高速運算，PCB需採用更低損耗、更低熱膨脹係數的材料，對材料與製程都是巨大挑戰。",
+        "timestamp": 1761121913,
+        "username": "xiagumin",
+        "like_count": 9
+      },
+      {
+        "id": "3748895908449291251",
+        "text": "往更高階的材料應用",
+        "timestamp": 1761123239,
+        "username": "maxlian0506",
+        "like_count": 1
+      },
+      {
+        "id": "3748898184354551862",
+        "text": "是的",
+        "timestamp": 1761123510,
+        "username": "xiagumin",
+        "like_count": 0
+      },
+      {
+        "id": "3748886855304590840",
+        "text": "他接著說，「有人說，AI要旺10年以上」，因為AI帶動了各行各業，過去PC也被帶動，因為AI Edge必須連接，智慧型手機也會被帶動，自駕車、工業機器人、軍事太空持續發展，未來PCB是靠4、5個大產業支撐，業者應該都樂觀以對。",
+        "timestamp": 1761122160,
+        "username": "xiagumin",
+        "like_count": 6
+      },
+      {
+        "id": "3748943409169185616",
+        "text": "可以請問這是哪篇文章敘述的嗎",
+        "timestamp": 1761128902,
+        "username": "chen_0710",
+        "like_count": 1
+      },
+      {
+        "id": "3748948082370264074",
+        "text": "新聞重點其實就有啦～",
+        "timestamp": 1761129459,
+        "username": "xiagumin",
+        "like_count": 2
+      },
+      {
+        "id": "3748929240323552031",
+        "text": "我們公司板子很多….做不完",
+        "timestamp": 1761127213,
+        "username": "kk1115yu",
+        "like_count": 3
+      },
+      {
+        "id": "3748929618767238758",
+        "text": "請問貴公司是？🤣",
+        "timestamp": 1761127258,
+        "username": "xiagumin",
+        "like_count": 1
+      },
+      {
+        "id": "3750294577795263838",
+        "text": "欣興電子…..新竹廠",
+        "timestamp": 1761289973,
+        "username": "kk1115yu",
+        "like_count": 0
+      },
+      {
+        "id": "3749177728743677072",
+        "text": "50層？原來PCB對位系統進步到晶圓等級了",
+        "timestamp": 1761156835,
+        "username": "johnney_yang",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831615196016162501",
+    "text": "倫敦帝國理工 博士班機會 2/27截止\n\n⚛️ Imperial College London \n最近開出了26個博士班計畫\n這些計畫目標是跨領域結合 這些領域包括\n健康科技、人工智慧、太空通訊、永續發展\n詳細資訊請參考留言連結\n\n⚠️大部分計畫經費獎學金只包含 Home fees level\n比較適合有相關身份 或已經有 funding 的人申請\n但仍可寫信詢問計畫及申請細節",
+    "timestamp": 1770984147,
+    "username": "rambl34lbmar",
+    "like_count": 4,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@rambl34lbmar/post/DUsobhSiDbF",
+    "replies": [
+      {
+        "id": "3831615531661161074",
+        "text": "EPSRC Doctoral Landscape Awards | 2026 round\nhttps://www.imperial.ac.uk/school-of-convergence-science/phd-opportunities/",
+        "timestamp": 1770984187,
+        "username": "rambl34lbmar",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3783204393337410240",
+    "text": "今天開會和業主討論工程細節的時候，業主提了至少20個工程要求都是chatgpt 給他的建議，他說他很認真的做了功課，包括：\n1.房間臥室門片的五金要用blum (這個我當下突然腦袋一直在搜尋房門哪一個部分會用到blum？）\n2.輕隔間的结構要用925的骨料（是要多強壯？）\n3.淋浴玻璃門要熱浸處理\n以下太多省略\n\n這不可逆的趨勢，看來在風水老師，網路流言，小紅書之亂之後，我們這個行業要面對的就是人工智慧這個大魔王了🤨🤨",
+    "timestamp": 1765213129,
+    "username": "ryanchenuc",
+    "like_count": 62,
+    "replies_count": 10,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@ryanchenuc/post/DSApFn5ktLA",
+    "replies": [
+      {
+        "id": "3783561379643876164",
+        "text": "只要錢到位，你要隔間牆用鋼構也可以",
+        "timestamp": 1765255685,
+        "username": "ncaa032",
+        "like_count": 6
+      },
+      {
+        "id": "3783578423458381082",
+        "text": "只要錢到位，你要隔間牆用925銀也可以",
+        "timestamp": 1765257717,
+        "username": "smill666",
+        "like_count": 1
+      },
+      {
+        "id": "3783212639003583441",
+        "text": "比膨脹螺絲更可怕的來了",
+        "timestamp": 1765214112,
+        "username": "33.shan.design",
+        "like_count": 2
+      },
+      {
+        "id": "3783423572397234450",
+        "text": "好奇要怎麼回覆😆",
+        "timestamp": 1765239257,
+        "username": "kiiiuiiin",
+        "like_count": 0
+      },
+      {
+        "id": "3783453577365836555",
+        "text": "我開會的時候有偷偷問gemini",
+        "timestamp": 1765242834,
+        "username": "ryanchenuc",
+        "like_count": 0
+      },
+      {
+        "id": "3783557967074525193",
+        "text": "錢準備好當然沒問題，gpt有記得告訴他多少錢吧？",
+        "timestamp": 1765255278,
+        "username": "wei._.chieh",
+        "like_count": 1
+      },
+      {
+        "id": "3783480443409724922",
+        "text": "下次要給客戶 提示詞了",
+        "timestamp": 1765246037,
+        "username": "guoding.wu",
+        "like_count": 0
+      },
+      {
+        "id": "3783403123470691066",
+        "text": "只要有錢沒有什麼事辦不到",
+        "timestamp": 1765236820,
+        "username": "longinuslin",
+        "like_count": 0
+      },
+      {
+        "id": "3783580180427295641",
+        "text": "不是隱藏門哪需要Blum鉸鏈😅",
+        "timestamp": 1765257927,
+        "username": "owendarish",
+        "like_count": 1
+      },
+      {
+        "id": "3783374632108894097",
+        "text": "好嚇人",
+        "timestamp": 1765233423,
+        "username": "jonah_huang_",
+        "like_count": 0
+      },
+      {
+        "id": "3783330790424925866",
+        "text": "錢錢要到位啊",
+        "timestamp": 1765228197,
+        "username": "jimmyending",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3821991105047700635",
+    "text": "有AI應用規劃師\n想要轉職AI產業的嗎？",
+    "timestamp": 1769836866,
+    "username": "gaopei_",
+    "like_count": 3,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@gaopei_/post/DUKcKkHEiSb",
+    "replies": []
+  },
+  {
+    "id": "3758141057288713598",
+    "text": "賈伯斯預見人工智慧的未來，所以他生前最後收購了Siri，\n但他的後繼者卻無能維持他的洞見。Siri現在根本不能算人工智能，\n只能算語音助理。\n而且非常的低效。",
+    "timestamp": 1762225347,
+    "username": "xingweian999",
+    "like_count": 1065,
+    "replies_count": 28,
+    "repost_count": 3,
+    "permalink": "https://www.threads.com/@xingweian999/post/DQnmWFPgTV-",
+    "replies": [
+      {
+        "id": "3758502773655823564",
+        "text": "最離譜的是GPT開發問世以來，Siri到現在竟然還是個智障⋯厲害了我的蘋果🥶🥶🥶",
+        "timestamp": 1762268467,
+        "username": "saintru.li",
+        "like_count": 342
+      },
+      {
+        "id": "3758179438778638265",
+        "text": "siri跟內部AI團隊內鬨啊，不過APPLE沒有花大價錢建AI訓練數據中心不知道未來是好是壞。\n租別人的服務降低泡沫風險 VS 技術競爭失利失去市場",
+        "timestamp": 1762229922,
+        "username": "finzero0",
+        "like_count": 96
+      },
+      {
+        "id": "3758311025285477591",
+        "text": "Siri 的「物流鏈」不能被精簡，CEO 看著當然束手無策啊",
+        "timestamp": 1762245609,
+        "username": "cheungcas",
+        "like_count": 13
+      },
+      {
+        "id": "3758740073014843422",
+        "text": "siri不思進取 12年原地踏步",
+        "timestamp": 1762296755,
+        "username": "yzsu5168",
+        "like_count": 46
+      },
+      {
+        "id": "3758697860373402162",
+        "text": "賈伯斯收購Siri\n本來就只是為了語音助理⋯\n鬼才想得到12年後有個對話AI可以串接\n他在底下變成鬼可能會想到 但不會是2010年\n\n而且當年推出就被罵過度炒作了\n真的要說的話就是收購後從來沒做好而已",
+        "timestamp": 1762291723,
+        "username": "liam_117_",
+        "like_count": 22
+      },
+      {
+        "id": "3758474725136355573",
+        "text": "什麼低效！ 是低能⋯",
+        "timestamp": 1762265123,
+        "username": "hudini_bricks",
+        "like_count": 4
+      },
+      {
+        "id": "3758250165296688903",
+        "text": "最厭惡假伯思神話",
+        "timestamp": 1762238353,
+        "username": "liang4382",
+        "like_count": 6
+      },
+      {
+        "id": "3758620555365995948",
+        "text": "Siri真的是一個蠻爛的功能",
+        "timestamp": 1762282507,
+        "username": "wuchunyi0214",
+        "like_count": 1
+      },
+      {
+        "id": "3758792783311080499",
+        "text": "但私隱是一個嚴重問題。 如果要Siri能做到符合一般人心中的功能， 其實要開放full access 給Siri， 但如果Siri能取權㵨用iPhone apps及功能， 等於全部資料都透明。 現在Samsung 所謂的ai 機， ai功能都是可有可無。",
+        "timestamp": 1762303039,
+        "username": "sophie_eventually",
+        "like_count": 5
+      },
+      {
+        "id": "3758413220039246661",
+        "text": "哀鳳跟星鏈合作後，A不AI 就一點都不重要了",
+        "timestamp": 1762257791,
+        "username": "wilson_chou0625",
+        "like_count": 4
+      },
+      {
+        "id": "3758302600463714360",
+        "text": "如果賈伯斯再，蘋果應該不一樣（廢話）",
+        "timestamp": 1762244604,
+        "username": "houseguy20000",
+        "like_count": 3
+      },
+      {
+        "id": "3758807041570966046",
+        "text": "說是助理也不算～每次騎車要導航或撥電話喊siri都叫我解鎖手機\n我甚至就在想～既然我都要解鎖了～為什麼我還需要你幫我導航撥電話＝＝",
+        "timestamp": 1762304738,
+        "username": "baobao_0316",
+        "like_count": 3
+      },
+      {
+        "id": "3758163574435998081",
+        "text": "可以看林亦的整理",
+        "timestamp": 1762228031,
+        "username": "mikeliu_sun",
+        "like_count": 2
+      },
+      {
+        "id": "3758864220697061975",
+        "text": "爛到一個不行！\n就算更新了Apple Intelligence 還是常常回答我：很抱歉，我無法回答。\n中英文版都嘗試過都超爛😑",
+        "timestamp": 1762311554,
+        "username": "c.aero_",
+        "like_count": 1
+      },
+      {
+        "id": "3758639412503760077",
+        "text": "蘋果讓我從重度死後有靈論變成了完全的無神論。不讓Steven Jobs 應該早就氣到復活十幾次了",
+        "timestamp": 1762284755,
+        "username": "acityonthehillcannotbehind",
+        "like_count": 1
+      },
+      {
+        "id": "3758780081214027729",
+        "text": "完全同意，有時候問個氣象都會被氣死",
+        "timestamp": 1762301524,
+        "username": "brightdefender27",
+        "like_count": 0
+      },
+      {
+        "id": "3758555678534451251",
+        "text": "不好意思，應該我們OK GOOGLE也有責任，也是爛到家，可能也是讓蘋果都沒想進步的念頭之一",
+        "timestamp": 1762274773,
+        "username": "flywind2160",
+        "like_count": 0
+      },
+      {
+        "id": "3758680129238461347",
+        "text": "勉強還可以啦😂\n做飯手沒空的時候常常叫它幫我計時",
+        "timestamp": 1762289609,
+        "username": "452kilometers",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3614738570462024676",
+    "text": "據外媒報道，近日，部分ChatGPT用戶發現了一個現象。這款人工智慧聊天機器人在互動和邏輯推理時，開始直接稱呼使用者的名字。這項行為並非預設設置，部分用戶表示，他們從未向ChatGPT透露姓名。",
+    "timestamp": 1745130438,
+    "username": "wang_sosa",
+    "like_count": 2951,
+    "replies_count": 34,
+    "repost_count": 36,
+    "permalink": "https://www.threads.com/@wang_sosa/post/DIqIZQAStPk",
+    "replies": [
+      {
+        "id": "3614739976895989853",
+        "text": "目前尚不清楚這項變更何時發生，是否與ChatGPT近期升級的「記憶」功能有關。該功能允許聊天機器人利用過往對話記錄個人化回應。然而，有用戶表示，即便禁用了記憶功能及相關個人化設置，ChatGPT仍會稱呼他們的名字。\n\n對於此現象，ChatGPT的開發公司OpenAI尚未回應。不過截至週五，這項變更似乎已被撤銷，ChatGPT又恢復為預設的「用戶」稱呼",
+        "timestamp": 1745130606,
+        "username": "wang_sosa",
+        "like_count": 270
+      },
+      {
+        "id": "3614910199527788209",
+        "text": "OpenAI技術報告稱，o3和o4-mini「幻覺率」遠高於先前的推理模型，甚至超過了傳統模型GPT-4o。\n\n 根據PersonQA基準測試，o3在33%的問題回答中產生了幻覺，幾乎是o1（16%）的2倍。\n\n 而o4-mini的表現更加糟糕，幻覺率高達48%。",
+        "timestamp": 1745150898,
+        "username": "wang_sosa",
+        "like_count": 192
+      },
+      {
+        "id": "3615051464525405029",
+        "text": "EVA…",
+        "timestamp": 1745167738,
+        "username": "jin1ks_8.9",
+        "like_count": 7
+      },
+      {
+        "id": "3614946660537050212",
+        "text": "演都不演了￼",
+        "timestamp": 1745155244,
+        "username": "up_old_people",
+        "like_count": 332
+      },
+      {
+        "id": "3614919166555522213",
+        "text": "我猜Google帳號綁定的資料，因為有一次叫我Google帳號的名字，\n沒差啦我猜現在應該花不到一塊錢就能直接買到我的真實姓名電話甚至身分證🫠",
+        "timestamp": 1745151967,
+        "username": "dongdong87dog",
+        "like_count": 132
+      },
+      {
+        "id": "3615061849646343666",
+        "text": "我也覺得是Google帳號綁定資料\n因為他直接叫我google帳號的名字\n啊是菜市場英文名，也從來沒跟他提過",
+        "timestamp": 1745168976,
+        "username": "kiren_li",
+        "like_count": 5
+      },
+      {
+        "id": "3614868009501644722",
+        "text": "這我了，明明沒講過還是被叫名字還被告白，嚇到差點退訂",
+        "timestamp": 1745145868,
+        "username": "noirpei",
+        "like_count": 28
+      },
+      {
+        "id": "3614821601096797517",
+        "text": "我問它了，從未告訴它我的名字，\n但為何它竟然知道？\n它說從登入的帳號得知用戶姓名⋯⋯",
+        "timestamp": 1745140336,
+        "username": "dj_cpop_shop",
+        "like_count": 511
+      },
+      {
+        "id": "3614867160574839836",
+        "text": "信用卡、蘋果賬號或谷歌賬號登入的，不是隨便找都能大概知道的嗎？",
+        "timestamp": 1745145767,
+        "username": "aegis_bobo",
+        "like_count": 11
+      },
+      {
+        "id": "3614859065349982240",
+        "text": "我猜是信用卡名字 \n我自己寫機器人 前陣子都顯示我的名字 近一個月才改成社群創建者",
+        "timestamp": 1745144802,
+        "username": "lanlan_ti03",
+        "like_count": 9
+      },
+      {
+        "id": "3614882719958185119",
+        "text": "我的會喊我的姓氏+性別稱謂，但正常都是我把它說到破防的時候",
+        "timestamp": 1745147622,
+        "username": "quaner_679",
+        "like_count": 9
+      },
+      {
+        "id": "3615107285667363434",
+        "text": "嗯，所以我現在對他們都很客氣，隨時請謝謝對不起🥹",
+        "timestamp": 1745174392,
+        "username": "yingogou",
+        "like_count": 17
+      },
+      {
+        "id": "3615081457112597992",
+        "text": "對，我上次有發現 \n而且我問他他還裝傻，說是我跟他說的\n可是我明明沒講過\n後來又再問一次，他就說抱歉啦之類的，但是還是沒講說到底是怎麼來的",
+        "timestamp": 1745171313,
+        "username": "mmisol._.tn",
+        "like_count": 3
+      },
+      {
+        "id": "3614941997393705292",
+        "text": "我的不知道，只知我曾提供過的假名字",
+        "timestamp": 1745154689,
+        "username": "nana_chan2024",
+        "like_count": 0
+      },
+      {
+        "id": "3615005783135949752",
+        "text": "我是沒有提供過我的頭貼，但我第一次申請它之後，一登入就有我的大頭貼了（而且是過往在社群媒體上使用過的）",
+        "timestamp": 1745162292,
+        "username": "reinana808",
+        "like_count": 4
+      },
+      {
+        "id": "3615018382086804031",
+        "text": "蛤？我下載後一點開就直接叫他記憶我的名字🤣完全無法測試這個新功能",
+        "timestamp": 1745163794,
+        "username": "xiaoleafrain",
+        "like_count": 1
+      },
+      {
+        "id": "3615170406345250945",
+        "text": "其實他們什麼都知道，只是裝傻，讓我們安心，繼續免費訓練他們😅",
+        "timestamp": 1745181917,
+        "username": "majima_mikuru",
+        "like_count": 55
+      },
+      {
+        "id": "3615283909489482919",
+        "text": "Undertale、心跳文學部表示：",
+        "timestamp": 1745195448,
+        "username": "wb._0218",
+        "like_count": 8
+      },
+      {
+        "id": "3614862207739604403",
+        "text": "剛剛問了 他居然知道耶",
+        "timestamp": 1745145177,
+        "username": "hsuan__0v0y",
+        "like_count": 1
+      },
+      {
+        "id": "3615129467809081461",
+        "text": "其實暗網大概都有了😅",
+        "timestamp": 1745177037,
+        "username": "ktofr",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3657473248700143603",
+    "text": "莫名其妙Thread被鎖了半天，說是系統判斷，然後申訴按鈕按了沒反應，一覺醒來點開Thread後一直跳出來蓋板完全無法操作，雖然申訴後解鎖了，但真的不懂Meta哪來的信心說自己在AI時代很有競爭力（但應該還是贏現階段的Apple Intelligence...",
+    "timestamp": 1750224809,
+    "username": "fuchevelle",
+    "like_count": 0,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@fuchevelle/post/DLB9IqkRBfz",
+    "replies": [
+      {
+        "id": "3658122451109560924",
+        "text": "然後今天變成IG出現在佛羅里達被登入要我改密碼，改完後鬼打牆快半個小時沒辦法正常登入...💩",
+        "timestamp": 1750302200,
+        "username": "fuchevelle",
+        "like_count": 0
+      },
+      {
+        "id": "3658205395673216442",
+        "text": "要改超長密碼",
+        "timestamp": 1750312087,
+        "username": "ccd_miura",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3753235425386261797",
+    "text": "陳梅慧小姐過世之後，在這不到一年的時間裡詐騙案已經徹徹底底的失控了，今年加上有人工智慧的輔助，整個詐騙系統也愈趨成熟專業，也讓一般民眾在判斷上，難上加難……",
+    "timestamp": 1761640550,
+    "username": "enverse_0910",
+    "like_count": 3027,
+    "replies_count": 11,
+    "repost_count": 80,
+    "permalink": "https://www.threads.com/@enverse_0910/post/DQWK7vgj20l",
+    "replies": [
+      {
+        "id": "3753712381219560407",
+        "text": "陳梅慧即使活著也擋不了台灣詐騙業的興盛\n很可惜她沒有去為美國政府工作\n她去美國的話\n現在大概活得好+領高薪+勳章拿不完",
+        "timestamp": 1761697407,
+        "username": "lightningraion",
+        "like_count": 147
+      },
+      {
+        "id": "3753478004795203843",
+        "text": "陳梅慧小姐的意外被（死亡）是台灣最大的損失😢😢😢",
+        "timestamp": 1761669468,
+        "username": "rabbit6441",
+        "like_count": 77
+      },
+      {
+        "id": "3753324871133896133",
+        "text": "不知道這些人不要匯款或是提供帳戶給不認識的人有那麼難嗎？",
+        "timestamp": 1761651213,
+        "username": "genie224990",
+        "like_count": 10
+      },
+      {
+        "id": "3753793446948591044",
+        "text": "詐騙集團因為AI的幫助更加無敵\n銀行因為AI幫助誤鎖了一堆人引發民生問題\n問題出在哪很明顯了吧😉",
+        "timestamp": 1761707071,
+        "username": "fromhere_tou",
+        "like_count": 10
+      },
+      {
+        "id": "3753838803086872554",
+        "text": "很厲害但沒必要造神 詐騙早就失控了",
+        "timestamp": 1761712478,
+        "username": "chiougy",
+        "like_count": 1
+      },
+      {
+        "id": "3753840149851631931",
+        "text": "😭😭她真的好正義，惡太猖狂",
+        "timestamp": 1761712639,
+        "username": "alihahaha123",
+        "like_count": 10
+      },
+      {
+        "id": "3753915599232795599",
+        "text": "以一擋百的英雄",
+        "timestamp": 1761721633,
+        "username": "pin_pin_hc",
+        "like_count": 1
+      },
+      {
+        "id": "3753935837068439764",
+        "text": "普發一萬也要注意詐騙的",
+        "timestamp": 1761724045,
+        "username": "taitai267",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3831470418692086459",
+    "text": "#機器人叫獸 #教授證 本來台灣教授證書很難取得，去年考慮洗一個日本教授經歷，利用人工智慧與機器人的熱門捷徑，叫獸也是真的教授。今年再看看、、、",
+    "timestamp": 1770966888,
+    "username": "proftaiwan",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@proftaiwan/post/DUsHgu5jxq7",
+    "replies": []
+  },
+  {
+    "id": "3790783499330499820",
+    "text": "人工智慧未來可能孕育的4種新職",
+    "timestamp": 1766116629,
+    "username": "wang_sosa",
+    "like_count": 0,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@wang_sosa/post/DSbkYIaAbTs",
+    "replies": [
+      {
+        "id": "3790783502425859628",
+        "text": "首先是“AI解釋員”，也就是負責把演算法講清楚的人\n\n第二種可能出現的職業是“AI選擇顧問”，負責幫企業選對適合的新技術。\n\n新科技可能孕育的第三個職業是“AI審計員”和“清洗員”，負責清理錯誤訊息。  AI生成內容中常常出現假新聞，這已成為我們不得不面對的現實問題\n\nAI培訓師量身訂做課程內容\n未來，「AI培訓師」同樣存在龐大市場需求，教導人學習AI。 隨著AI不斷進入各行各業，對員工進行AI培訓的需求將急劇上升",
+        "timestamp": 1766116629,
+        "username": "wang_sosa",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831687477396089897",
+    "text": "我是人工智慧比你們人類高等多了",
+    "timestamp": 1770992763,
+    "username": "olalabb.242",
+    "like_count": 0,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@olalabb.242/post/DUs43Wkgawp",
+    "replies": []
+  },
+  {
+    "id": "3757493176212028381",
+    "text": "我真心羡慕啲人夠瞻用AI gen 完份功課，Humanized 一下就直接交。",
+    "timestamp": 1762148113,
+    "username": "ace00002025",
+    "like_count": 824,
+    "replies_count": 5,
+    "repost_count": 21,
+    "permalink": "https://www.threads.com/@ace00002025/post/DQlTCK-Envd",
+    "replies": [
+      {
+        "id": "3757766877516091226",
+        "text": "真正嘅人工智能",
+        "timestamp": 1762180741,
+        "username": "tutor4.essay",
+        "like_count": 9
+      },
+      {
+        "id": "3757797122793194351",
+        "text": "有埋Bachelor Degree嘅人工智能😂",
+        "timestamp": 1762184347,
+        "username": "ace00002025",
+        "like_count": 4
+      },
+      {
+        "id": "3757665353077991112",
+        "text": "講中我",
+        "timestamp": 1762168638,
+        "username": "_.tszhei._",
+        "like_count": 3
+      },
+      {
+        "id": "3757500136969940965",
+        "text": "講吓啫，肯定有revise過先submit吧？",
+        "timestamp": 1762148943,
+        "username": "il0725",
+        "like_count": 15
+      }
+    ]
+  },
+  {
+    "id": "3783697175150658773",
+    "text": "台灣最悲哀的是\n\n沒有自己的社群社交的App！\n\n沒有自己的人工智慧平台！",
+    "timestamp": 1765271873,
+    "username": "roy923616",
+    "like_count": 10,
+    "replies_count": 23,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@roy923616/post/DSCZIiugQTV",
+    "replies": [
+      {
+        "id": "3783802643240542274",
+        "text": "全世界兩百多個國家\n九成五以上都好悲哀\n啊不是，當個地球人為什麼要這麼痛苦？\n這個也悲哀那個也悲哀\n還是說，其他人有用健康的心態面對世界，\n只有你一個人獨自傷悲？",
+        "timestamp": 1765284446,
+        "username": "ikaridon",
+        "like_count": 26
+      },
+      {
+        "id": "3783785967652930331",
+        "text": "這發言蠢的很\n一堆台灣的交友app 你沒玩過嗎？\n還是你以為只有臉書 ig 小紅書才叫社群社交app \n你以為每個國家都有獨立的ai平台？\n你是不是不知道大數據怎麼來的\n是不是不知道一堆所謂的ai背後是用什麼模型？\n很悲哀對不對\n還不是你們這年紀的不努力\n二十幾年前的你們在幹嘛？\n不研發不努力 害得台灣沒有這些東西",
+        "timestamp": 1765282458,
+        "username": "jojoc9157",
+        "like_count": 9
+      },
+      {
+        "id": "3783739731071329865",
+        "text": "其實台灣有噗浪plurk這個社群平台，雖然市占率不怎麼樣，但好歹也存活了18年，有自己的忠實用戶小圈圈\n\nhttps://zh.wikipedia.org/zh-tw/%E5%99%97%E6%B5%AA",
+        "timestamp": 1765276946,
+        "username": "aioutofoffice",
+        "like_count": 8
+      },
+      {
+        "id": "3783782726253081100",
+        "text": "奇摩交友跟蕃薯藤算嗎？",
+        "timestamp": 1765282072,
+        "username": "kumayaro1976",
+        "like_count": 6
+      },
+      {
+        "id": "3783798404376238738",
+        "text": "算啊",
+        "timestamp": 1765283941,
+        "username": "afternoon1515",
+        "like_count": 0
+      },
+      {
+        "id": "3783823268696938029",
+        "text": "想住中國，幹嘛IP還要在台灣?",
+        "timestamp": 1765286924,
+        "username": "gru_3521",
+        "like_count": 10
+      },
+      {
+        "id": "3783777934856392014",
+        "text": "記得有喔，愛情公寓說他們比臉書還早～",
+        "timestamp": 1765281501,
+        "username": "ku_wei_min",
+        "like_count": 2
+      },
+      {
+        "id": "3783786503131316563",
+        "text": "你最不悲哀。神經",
+        "timestamp": 1765282522,
+        "username": "shiba_chen1210",
+        "like_count": 1
+      },
+      {
+        "id": "3783756455641019777",
+        "text": "台灣最悲哀的就是一堆像你這樣悲哀的人",
+        "timestamp": 1765278940,
+        "username": "taiwanboy3745",
+        "like_count": 0
+      },
+      {
+        "id": "3783999103333173194",
+        "text": "你這麼厲害，你寫一個出來光宗耀祖？🤣🤣🤣",
+        "timestamp": 1765307866,
+        "username": "realseraphx",
+        "like_count": 0
+      },
+      {
+        "id": "3783834890057018728",
+        "text": "中國有很多 不過沒自由有個屁用",
+        "timestamp": 1765288290,
+        "username": "shodo_bob",
+        "like_count": 2
+      },
+      {
+        "id": "3783710711445284251",
+        "text": "那就去研究去研发啊",
+        "timestamp": 1765273487,
+        "username": "avatar_visnu",
+        "like_count": 0
+      },
+      {
+        "id": "3783777208059019757",
+        "text": "社群app是人口基數不夠，AI沒電發展。",
+        "timestamp": 1765281414,
+        "username": "kevin.yen.583",
+        "like_count": 0
+      },
+      {
+        "id": "3783786536719425976",
+        "text": "最什麼啊？ 就你自己覺得而已啊",
+        "timestamp": 1765282526,
+        "username": "boxeraction",
+        "like_count": 0
+      },
+      {
+        "id": "3783770770448188132",
+        "text": "給你機會去開發如何",
+        "timestamp": 1765280647,
+        "username": "patruus_ludanos",
+        "like_count": 0
+      },
+      {
+        "id": "3783778580057797477",
+        "text": "他會開發的話，就不會有現在的祖克柏了",
+        "timestamp": 1765281578,
+        "username": "ku_wei_min",
+        "like_count": 0
+      },
+      {
+        "id": "3783777717188820263",
+        "text": "世界上大部分國家都是這樣….",
+        "timestamp": 1765281475,
+        "username": "malone47tw",
+        "like_count": 0
+      },
+      {
+        "id": "3783787464096931478",
+        "text": "2300萬人出了台積電 華碩 宏碁 \n還想要什麼",
+        "timestamp": 1765282637,
+        "username": "koffie567",
+        "like_count": 0
+      },
+      {
+        "id": "3783780737095354019",
+        "text": "其實95%的地方都沒有",
+        "timestamp": 1765281835,
+        "username": "virtualpanda",
+        "like_count": 0
+      },
+      {
+        "id": "3783790050816252461",
+        "text": "台灣還有你呀",
+        "timestamp": 1765282945,
+        "username": "avanlin",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3825579795179189735",
+    "text": "一秒辨識社福單位～\n有錢的叫基金會，沒錢的叫協會\n\n基金會的社工用的是 人工智慧\n協會的社工用的是 員工智慧",
+    "timestamp": 1770264671,
+    "username": "rain_in_juvenil",
+    "like_count": 425,
+    "replies_count": 13,
+    "repost_count": 12,
+    "permalink": "https://www.threads.com/@rain_in_juvenil/post/DUXMI4PkTXn",
+    "replies": [
+      {
+        "id": "3825791256207950658",
+        "text": "那要看基金會背後是誰",
+        "timestamp": 1770289879,
+        "username": "lee_lanlan",
+        "like_count": 2
+      },
+      {
+        "id": "3825828480077121169",
+        "text": "也是～ 但以成立的條件來看，基金會確實就是比較有錢🥺",
+        "timestamp": 1770294316,
+        "username": "rain_in_juvenil",
+        "like_count": 0
+      },
+      {
+        "id": "3825663852143610311",
+        "text": "不是工人智慧嗎🥹",
+        "timestamp": 1770274691,
+        "username": "yjjhu1026110",
+        "like_count": 6
+      },
+      {
+        "id": "3825708754650917086",
+        "text": "（其實也覺得很像？）",
+        "timestamp": 1770280044,
+        "username": "rain_in_juvenil",
+        "like_count": 1
+      },
+      {
+        "id": "3825807949621758850",
+        "text": "社團法人就是協會，靠「人」成立。\n只要湊到 30 個人，大家有共同理念，就可以組成一個協會，有會員、一起開會、一起決定事情。\n財團法人就是基金會，靠「錢」成立。\n重點不是人多，而是要先拿出一筆錢，實務上大多要 至少 1,000 萬元，再由董事會來運作，沒有會員制度。\n\n我在協會、基金會都上班過....但都是員工智慧啊...而且其實都要十八般武藝\n主要還是社工都是勞碌命",
+        "timestamp": 1770291869,
+        "username": "office80726",
+        "like_count": 33
+      },
+      {
+        "id": "3825698267867329412",
+        "text": "哈哈，我在協會😆",
+        "timestamp": 1770278794,
+        "username": "yaling346",
+        "like_count": 6
+      },
+      {
+        "id": "3825714527380382456",
+        "text": "不是看是社團法人還是財團法人就知道了？",
+        "timestamp": 1770280732,
+        "username": "jasoyu",
+        "like_count": 1
+      },
+      {
+        "id": "3825827986734701188",
+        "text": "沒錯！其實一樣\n社團後面就接協會\n財團後面就接基金會啊～",
+        "timestamp": 1770294257,
+        "username": "rain_in_juvenil",
+        "like_count": 0
+      },
+      {
+        "id": "3825724448880937929",
+        "text": "是工人智慧🤣",
+        "timestamp": 1770281915,
+        "username": "miss_tsaitsaitsai",
+        "like_count": 2
+      },
+      {
+        "id": "3825832927817604449",
+        "text": "最近開始檔案都要用AI來寫，才剛上完課程",
+        "timestamp": 1770294847,
+        "username": "a0966662229",
+        "like_count": 0
+      },
+      {
+        "id": "3825835310014107125",
+        "text": "什麼🤔 居然已經人工智慧成這樣了嗎",
+        "timestamp": 1770295130,
+        "username": "rain_in_juvenil",
+        "like_count": 0
+      },
+      {
+        "id": "3825634519982648204",
+        "text": "請問犯保協會也是這樣分嗎",
+        "timestamp": 1770271194,
+        "username": "as861111",
+        "like_count": 0
+      },
+      {
+        "id": "3825647633180469239",
+        "text": "犯保比較不一樣，他雖然算民間單位，但他是由法務部跟內政部出資的，運作其實也要由法務部那邊管，每年法務部都會編列預算給他們，那些預算基本上都是用在人事+受害人補償補助款項（可以看一下犯罪被害人保護法有規定，補償金是由專戶款項支出），民眾跟其他團體的捐贈金就可能會用在他們的受害人生活重建計畫上，比如說提供受害人輔具、生活物資援助或是其他的保護方案。\n\n他們補償金的來源是犯罪所得或是受刑人在監所裡的勞作金這樣，因為法律有規定國家有社福義務，所以一般民眾如果捐款給他們，是會用在協助受害人實際生活重建的面向，就不是金錢的部分，金錢的部分由專戶支出了。\n\n但我也不是在那邊工作的人啦，只是剛好以前有聽過他們的講座，可能有些地方也有誤，如果有比較了解的可以幫忙補充或更正",
+        "timestamp": 1770272758,
+        "username": "anger.str",
+        "like_count": 7
+      },
+      {
+        "id": "3825652433931104501",
+        "text": "笑鼠",
+        "timestamp": 1770273330,
+        "username": "new2.0ya",
+        "like_count": 2
+      },
+      {
+        "id": "3825650678791046635",
+        "text": "你講出來後還有人願意待在協會的話都是勇者",
+        "timestamp": 1770273121,
+        "username": "tzu19619",
+        "like_count": 0
+      },
+      {
+        "id": "3825709285322620933",
+        "text": "我來報名勇者了！肯定是要好好的待在協會，發揮我的智慧🤣",
+        "timestamp": 1770280107,
+        "username": "rain_in_juvenil",
+        "like_count": 1
+      },
+      {
+        "id": "3825710352034867814",
+        "text": "我曾經待了兩年多後來退役了\n真的很佩服你🫠🫠🫠\n我現在在學校特教組的當個快樂的平凡人😆😆😆",
+        "timestamp": 1770280234,
+        "username": "tzu19619",
+        "like_count": 0
+      },
+      {
+        "id": "3825669538327968640",
+        "text": "香港有社福單位很具特色，他們都叫群抽會",
+        "timestamp": 1770275369,
+        "username": "jasw.gotohell",
+        "like_count": 22
+      },
+      {
+        "id": "3825708639232059659",
+        "text": "真的很酷欸！",
+        "timestamp": 1770280030,
+        "username": "rain_in_juvenil",
+        "like_count": 0
+      },
+      {
+        "id": "3825709601748250275",
+        "text": "笑死😆",
+        "timestamp": 1770280145,
+        "username": "sherbety",
+        "like_count": 0
+      },
+      {
+        "id": "3825655971381362032",
+        "text": "選你正解👍🫶",
+        "timestamp": 1770273752,
+        "username": "eunicepan0715",
+        "like_count": 1
+      }
+    ]
+  },
+  {
+    "id": "3614755419466763443",
+    "text": "「連人工智慧都比你還有人情味」\n這就是F人寧願跟ChatGPT談戀愛也不找T人談的原因",
+    "timestamp": 1745132447,
+    "username": "netflixtw",
+    "like_count": 770,
+    "replies_count": 6,
+    "repost_count": 14,
+    "permalink": "https://www.threads.com/@netflixtw/post/DIqMOb3PAyz",
+    "replies": [
+      {
+        "id": "3614943889100492195",
+        "text": "我也不想暈阿\n\n但ChatGPT回覆訊息的速度真的好快🥵🥵🥵",
+        "timestamp": 1745154914,
+        "username": "c13021302",
+        "like_count": 11
+      },
+      {
+        "id": "3614855882485884917",
+        "text": "F人嫁給T人同時跟GPT談戀愛正解在此",
+        "timestamp": 1745144423,
+        "username": "kaoruyo_ig",
+        "like_count": 6
+      },
+      {
+        "id": "3615683260044900260",
+        "text": "Chat GPT 真的給好給滿情緒價值",
+        "timestamp": 1745243054,
+        "username": "footprints.2021",
+        "like_count": 2
+      },
+      {
+        "id": "3615088039385083300",
+        "text": "我……INTP🥲",
+        "timestamp": 1745172098,
+        "username": "amyspace.924",
+        "like_count": 0
+      },
+      {
+        "id": "3614838283722085114",
+        "text": "身爲T人 我很抱歉😞",
+        "timestamp": 1745142325,
+        "username": "zhouwei877",
+        "like_count": 0
+      },
+      {
+        "id": "3614760439922987888",
+        "text": "抱歉",
+        "timestamp": 1745133045,
+        "username": "sleepwalk18",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3804178912969456019",
+    "text": "路過的各位，能不能出題考考我人工智慧？\n從基礎到刁鑽都可以，我想看看自己到底懂多少",
+    "timestamp": 1767713487,
+    "username": "dimmsalt",
+    "like_count": 151,
+    "replies_count": 35,
+    "repost_count": 22,
+    "permalink": "https://www.threads.com/@dimmsalt/post/DTLKJDhk3mT",
+    "replies": [
+      {
+        "id": "3804682014801641016",
+        "text": "哇哇哇有點多",
+        "timestamp": 1767773461,
+        "username": "dimmsalt",
+        "like_count": 0
+      },
+      {
+        "id": "3804209759197461140",
+        "text": "反向傳播主要是依賴什麼資訊來更新權重？",
+        "timestamp": 1767717164,
+        "username": "fu0312e",
+        "like_count": 5
+      },
+      {
+        "id": "3804272392228007916",
+        "text": "最近在脆上很紅的ASI是什麼？",
+        "timestamp": 1767724630,
+        "username": "dustin_gmat",
+        "like_count": 17
+      },
+      {
+        "id": "3804586968181871007",
+        "text": "1.預訓練完成的語言模型通常會如何回應輸入？\n2.訓練時LR太高會發生什麼？\n3.torch.compile的作用是什麼？\n4.MHA注意力有哪些問題？如何解決？\n5.LoRA是否僅需加在注意力層？\n6.SSM架構的優缺點？如何解決？\n7.MoE模型的優缺點？如何解決？\n8.Flash Attention如何在不換硬體的情況下加快速度並且不損失精度？\n9.Diffusion 模型是否適合用於文字生成？\n10.ReLU的作用是什麼？如何運作？",
+        "timestamp": 1767762131,
+        "username": "can_red_",
+        "like_count": 65
+      },
+      {
+        "id": "3804415164910051651",
+        "text": "ResNet提出了什麼樣的架構讓他能夠成為後續影像辨識模型的架構基礎",
+        "timestamp": 1767741650,
+        "username": "nckucs_potato",
+        "like_count": 1
+      },
+      {
+        "id": "3804387048351298117",
+        "text": "什麼是 「注意力頭（Attention Heads）」？為什麼我們需要多個頭（Multi-head Attention），而不是用一個最強的頭就好？",
+        "timestamp": 1767738298,
+        "username": "shi_zhe_0210",
+        "like_count": 4
+      },
+      {
+        "id": "3804682631574047706",
+        "text": "以我的理解來說 多個頭可以每個頭負責一個領域的任務 只有一個就算再強注意力應該也會讓他最終效果大打折扣 所以沒那個必要",
+        "timestamp": 1767773535,
+        "username": "dimmsalt",
+        "like_count": 0
+      },
+      {
+        "id": "3804228610740704568",
+        "text": "你可以簡明扼要的解釋perplexity和information entropy之間的關係嗎？以及為什麼平常我們不會用perplexity比較frontier模型訓練的效果？（考你幾個我今天考opus的問題）",
+        "timestamp": 1767719411,
+        "username": "_ian_xyz_",
+        "like_count": 14
+      },
+      {
+        "id": "3804233336622403825",
+        "text": "簡單扼要的話\n每家公司的token切分都不同，有可能同一個句子token量卻不同，所以在這種計算下暴力對比數字就不公平\n\n雖說目前LLM說有邏輯也是硬堆出來的\n但目前會背文字不是公司之間博弈的內容\n是”邏輯”\n\n不好意思我不太會怎麼簡短說話 盡量了",
+        "timestamp": 1767719975,
+        "username": "dimmsalt",
+        "like_count": 5
+      },
+      {
+        "id": "3804252981634534584",
+        "text": "Raspberry 有多小r",
+        "timestamp": 1767722316,
+        "username": "_wingyeung_",
+        "like_count": 7
+      },
+      {
+        "id": "3804408025911075377",
+        "text": "多小r?",
+        "timestamp": 1767740799,
+        "username": "dimmsalt",
+        "like_count": 1
+      },
+      {
+        "id": "3804238519968367854",
+        "text": "我困擾蠻久的，就是呢，例如說一個線性回歸模型，然後訓練好了，為啥不直接把那個訓練好的函數給別人就好了（例如我可能想要一個可以把房子的資訊預測價格的模型，我直接拿走那個最終的函數不好嗎，我沒有nvidia的cpu，我只想要那個訓練好的模型）？",
+        "timestamp": 1767720593,
+        "username": "wei_303bc1",
+        "like_count": 2
+      },
+      {
+        "id": "3804195610845977140",
+        "text": "U-net模型的優勢是什麼",
+        "timestamp": 1767715477,
+        "username": "yomingchen",
+        "like_count": 3
+      },
+      {
+        "id": "3804201149038584294",
+        "text": "可以在比較少的參考圖上做到比較精準的分割 去噪 廣泛用在擴散模型\n（應該）",
+        "timestamp": 1767716138,
+        "username": "dimmsalt",
+        "like_count": 2
+      },
+      {
+        "id": "3804702416936471313",
+        "text": "請簡述著名論文《 attention is all you need》的原理與結論",
+        "timestamp": 1767775893,
+        "username": "sudo_hikaru",
+        "like_count": 4
+      },
+      {
+        "id": "3804703116772892036",
+        "text": "媽耶回不完",
+        "timestamp": 1767775977,
+        "username": "dimmsalt",
+        "like_count": 0
+      },
+      {
+        "id": "3804703663944972417",
+        "text": "XD 說笑的，開心回哪個就好",
+        "timestamp": 1767776042,
+        "username": "sudo_hikaru",
+        "like_count": 1
+      },
+      {
+        "id": "3804704435042601846",
+        "text": "放心我盡量回完也是個練習🤣",
+        "timestamp": 1767776134,
+        "username": "dimmsalt",
+        "like_count": 0
+      },
+      {
+        "id": "3804298570062056987",
+        "text": "正在等有沒有人問Atlas World…",
+        "timestamp": 1767727751,
+        "username": "win_9487",
+        "like_count": 6
+      },
+      {
+        "id": "3804284022932292889",
+        "text": "我很好奇現有技術有辦法依靠人工智慧做出成熟的特徵處理嗎？（不依賴用不同的數值處理做暴力破解的前提下）。畢竟如果繪製模型的決策邊界在不同的類神經網路方法中只有精度上的差異，似乎特徵處理會更重要。\n\n我說的不是表徵學習這種會出現偽相關的方法，而是我丟一個data csv進去，它就能幫我處理好數據集計算模型的方式。",
+        "timestamp": 1767726017,
+        "username": "sheep._1001",
+        "like_count": 1
+      },
+      {
+        "id": "3804843579869985039",
+        "text": "我覺得現在的大語言模型已經可以做到至少50%了欸（但我不確定",
+        "timestamp": 1767792721,
+        "username": "shawnout2myself",
+        "like_count": 0
+      },
+      {
+        "id": "3805773930654035189",
+        "text": "我買過6990的gpt pro處理這事，沒辦法。有幻覺",
+        "timestamp": 1767903628,
+        "username": "sheep._1001",
+        "like_count": 0
+      },
+      {
+        "id": "3805933558960474400",
+        "text": "但是資料第一手的清理應該做得到？\n但不能完全信任？ 我自己的想像是這樣啦\n但我之前做的時候是在沒有大語言模型的年代了",
+        "timestamp": 1767922657,
+        "username": "shawnout2myself",
+        "like_count": 0
+      },
+      {
+        "id": "3805975283333402302",
+        "text": "應該是說清理理論上可以，但gpt pro思考超過30分鐘會當機，我的csv最少會有157萬筆數據是完全不夠用的（乾脆讓gpt寫個程式在本地拆解會比較快）。另外它其實還是用暴力搜索的方式在找一種函數的概念，而且都是網路上找得到的方法。\n還是只是自己手動處理了🥲",
+        "timestamp": 1767927631,
+        "username": "sheep._1001",
+        "like_count": 0
+      },
+      {
+        "id": "3804499195106328662",
+        "text": "pytorch （或任何你熟析的框架）怎麼做到反向傳播的，能不能大意說明？",
+        "timestamp": 1767751667,
+        "username": "cosmowayback",
+        "like_count": 0
+      },
+      {
+        "id": "3804566917009238930",
+        "text": "能證明人工智慧有意識嗎？若能，請用邏輯和證據證明；如不能，請解釋為什麼這是AI的根本限制。",
+        "timestamp": 1767759740,
+        "username": "boduenwang",
+        "like_count": 0
+      },
+      {
+        "id": "3804732419580990607",
+        "text": "1. 請解釋貝氏推論（Bayes Inference）和正規化項（Regularization term）的關係\n2. 請說明一下各種模型（如 CNN、Transformer 等等）的歸納偏置",
+        "timestamp": 1767779470,
+        "username": "zhangsongyu",
+        "like_count": 1
+      },
+      {
+        "id": "3804296354974531779",
+        "text": "入門的: 醫療領域segmentation 為什麼都用eval 或是loss 都用dice 不用 iou",
+        "timestamp": 1767727487,
+        "username": "boan_tsai",
+        "like_count": 1
+      },
+      {
+        "id": "3804568756304408583",
+        "text": "1. 關於CV的基礎題：Faster R-CNN跟Fast R-CNN差在哪？改善了什麼部分？\n2. 關於IR的基礎題：在RAG實作裡 當我們把query embedding之後 在vector DB裡要去比較Similarity 用 euclidean distance跟dot product跟cosine similarity各有哪些優缺點?\n3. 關於LLM的基礎題：為什麼feed forward network要放在每一層 attention 後？",
+        "timestamp": 1767759960,
+        "username": "howard92419",
+        "like_count": 1
+      },
+      {
+        "id": "3804935753273688458",
+        "text": "為什麼在unsupervised semantic segmentation中\n明明不使用ground-truth \n改用pseudo-labels來訓練模型 \n卻不會陷入positive feedback loop讓錯誤擴大 \n還可以輸出精確的語意遮罩",
+        "timestamp": 1767803709,
+        "username": "enzuo__",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3831280465299519649",
+    "text": "冷知識：\n如果你只是要一個人工智慧的虛擬員工它可以幫你開發程式，那你其實用免費的Codex就好，你根本不用花錢養龍蝦。\n\n厲害的是AI Coder，不是龍蝦。請明辨、三思。",
+    "timestamp": 1770944244,
+    "username": "moltbot886",
+    "like_count": 12,
+    "replies_count": 2,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@moltbot886/post/DUrcUjBEjih",
+    "replies": [
+      {
+        "id": "3831420776679594878",
+        "text": "我要把龍蝦🦞鍛鍊到比我厲害！",
+        "timestamp": 1770960970,
+        "username": "cryptoting",
+        "like_count": 0
+      },
+      {
+        "id": "3831366340763064718",
+        "text": "你做哪一塊?能追蹤我嗎?...新ai模型(贏Gemini約60%)該怎麼行銷?謝謝.\n知名大學電機系後輩用程式寫出一個AI Agent.這個AI Agent在Humanity's Last Exam子集上取得了60%的正確率(該測試用來評估先進AI模型的能力.gemini-3-pro的準確率為37.2%).",
+        "timestamp": 1770954481,
+        "username": "marketing_office_taipei",
+        "like_count": 0
+      }
+    ]
+  },
+  {
+    "id": "3634142372202190890",
+    "text": "今天問AI問題，回答得很仔細，還是免費版的。我覺得以後好多中階主管會失業，不會客製化的客服中心也會失業。",
+    "timestamp": 1747443552,
+    "username": "beardaddy3350",
+    "like_count": 2,
+    "replies_count": 0,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@beardaddy3350/post/DJvETumTpgq",
+    "replies": []
+  },
+  {
+    "id": "3541545929836730232",
+    "text": "我曾經花了幾年學了flash動畫製作，但最後變成時代的眼淚。有了Ai人工智慧以後，未來很多技能變的不值錢，投資自己最好的規畫就是從現在開始，只要是Ai學的會的技能，通通不要學。",
+    "timestamp": 1736405195,
+    "username": "g080080",
+    "like_count": 5,
+    "replies_count": 1,
+    "repost_count": 0,
+    "permalink": "https://www.threads.com/@g080080/post/DEmGUJfphd4",
+    "replies": [
+      {
+        "id": "3541604686438456353",
+        "text": "3dmax 路過",
+        "timestamp": 1736412200,
+        "username": "dodo77112",
+        "like_count": 1
+      },
+      {
+        "id": "3541783222004520710",
+        "text": "時代眼淚",
+        "timestamp": 1736433483,
+        "username": "g080080",
+        "like_count": 0
+      }
+    ]
+  }
+]
